@@ -17,7 +17,11 @@ GPADS = [("J1", "2"), ("CIN1", "2"), ("CIN2", "2"), ("D1", "2"), ("CO1", "2"), (
 
 def limits(vin, vout):
     return dict(vout_min_V=vout*(1-LIM["vout_tolerance"]), vout_max_V=vout*(1+LIM["vout_tolerance"]), ripple_max_mV=1e3*vout*LIM["ripple_fraction_of_vout"], spike_max_V=next(r["spike_max_V"] for r in LIM["chip_rating"] if vin <= r["input_up_to_V"]))
-def number(t): m = re.fullmatch(r"([\d.]+)([ukMnm]?)", t); return float(m[1])*{"": 1, "u": 1e-6, "n": 1e-9, "m": 1e-3, "k": 1e3, "M": 1e6}[m[2]]
+def number(t):
+    m = re.fullmatch(r"(\d+)([kM])(\d+)", t)  # "31k6" means 31.6k
+    if m: t = f"{m[1]}.{m[3]}{m[2]}"
+    m = re.fullmatch(r"([\d.]+)([ukMnm]?)", t)
+    return float(m[1])*{"": 1, "u": 1e-6, "n": 1e-9, "m": 1e-3, "k": 1e3, "M": 1e6}[m[2]]
 def parts(cu):
     """Coil size and the output voltage set by the two sensing resistors (0.8 V reference, assumed), from the values written on the board."""
     v = {p["ref"]: p["value"] for p in cu["pads"]}; L = number(v["L1"]); return dict(L=L, dcr=4e3*L, vset=.8*(1+number(v["RT"])/number(v["RB"])))
