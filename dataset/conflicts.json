@@ -1,0 +1,266 @@
+[
+ {
+  "a": "TL-018",
+  "b": "TL-021",
+  "variable": "trace_spacing",
+  "note": "Wider spacing costs routing area and can force detours that lengthen parallel runs"
+ },
+ {
+  "a": "TL-018",
+  "b": "ECSS-041",
+  "variable": "trace_length",
+  "note": "Spacing for crosstalk versus shortest path"
+ },
+ {
+  "a": "TL-024",
+  "b": "MIX-002",
+  "variable": "trace_spacing",
+  "note": "Pair spacing versus wirelength and density"
+ },
+ {
+  "a": "TL-019",
+  "b": "MIX-005",
+  "variable": "trace_spacing",
+  "note": "Spacing demand versus density equalisation"
+ },
+ {
+  "a": "TL-018",
+  "b": "TL-019",
+  "variable": "trace_spacing",
+  "note": "Width-based and height-based spacing rules disagree unless w is about 1 to 1.5 h"
+ },
+ {
+  "a": "TL-062",
+  "b": "AMD-042",
+  "variable": "layer_choice",
+  "note": "Outer-layer routing (no vias, no stub) versus outermost stripline (shielded, longer via)"
+ },
+ {
+  "a": "TL-039",
+  "b": "TL-045",
+  "variable": "via_count",
+  "note": "Stitching vias shorten return paths; via budgets and routability push the other way"
+ },
+ {
+  "a": "TL-039",
+  "b": "TL-044",
+  "variable": "via_count",
+  "note": "More return vias versus antipad slots in the plane"
+ },
+ {
+  "a": "AMD-017",
+  "b": "TL-044",
+  "variable": "via_count",
+  "note": "More capacitor vias versus plane perforation"
+ },
+ {
+  "a": "TL-043",
+  "b": "TL-044",
+  "variable": "antipad_size",
+  "note": "Large antipads cut via capacitance but merge into plane slots"
+ },
+ {
+  "a": "TL-043",
+  "b": "TH-061",
+  "variable": "antipad_size",
+  "note": "Large antipad for signal vias versus tight clearance for ESD ground vias (different nets)"
+ },
+ {
+  "a": "TH-023",
+  "b": "TH-004",
+  "variable": "via_diameter",
+  "note": "Small drill limits solder wicking; large barrel lowers thermal resistance"
+ },
+ {
+  "a": "TH-023",
+  "b": "TH-061",
+  "variable": "via_diameter",
+  "note": "Small thermal drill versus large ESD ground drill"
+ },
+ {
+  "a": "TH-023",
+  "b": "ECSS-009",
+  "variable": "via_diameter",
+  "note": "Small drill raises aspect ratio"
+ },
+ {
+  "a": "AMD-024",
+  "b": "ECSS-009",
+  "variable": "via_length",
+  "note": "Via length and drill limits interact"
+ },
+ {
+  "a": "EMC-029",
+  "b": "TH-007",
+  "variable": "copper_area",
+  "note": "Small switch node for EMI versus copper for heat"
+ },
+ {
+  "a": "EMC-029",
+  "b": "TH-051",
+  "variable": "copper_area",
+  "note": "Minimum switch-node area versus wide switch-node copper"
+ },
+ {
+  "a": "TH-003",
+  "b": "TL-060",
+  "variable": "board_area",
+  "note": "Copper area for cooling versus compact loops"
+ },
+ {
+  "a": "TH-012",
+  "b": "EMC-011",
+  "variable": "component_distance",
+  "note": "Spreading heat sources versus clustering power parts"
+ },
+ {
+  "a": "TH-012",
+  "b": "MIX-002",
+  "variable": "component_distance",
+  "note": "Spreading heat sources versus short wirelength"
+ },
+ {
+  "a": "EMC-041",
+  "b": "EMC-028",
+  "variable": "component_distance",
+  "note": "Keep inductors away from sensitive parts versus tight converter loops"
+ },
+ {
+  "a": "EMC-035",
+  "b": "EMC-005",
+  "variable": "plane_continuity",
+  "note": "Single-point join of split grounds versus continuous or gridded ground"
+ },
+ {
+  "a": "EMC-007",
+  "b": "TL-035",
+  "variable": "plane_continuity",
+  "note": "Region partitioning creates boundaries that routes must not cross"
+ },
+ {
+  "a": "ECSS-016",
+  "b": "TL-035",
+  "variable": "plane_continuity",
+  "note": "Gridded planes for bonding versus solid reference planes"
+ },
+ {
+  "a": "ECSS-050",
+  "b": "TH-025",
+  "variable": "plane_continuity",
+  "note": "Thermal relief for solderability versus solid heat path"
+ },
+ {
+  "a": "MIX-054",
+  "b": "TH-025",
+  "variable": "plane_continuity",
+  "note": "Relief spokes versus solid thermal connection"
+ },
+ {
+  "a": "TH-026",
+  "b": "TH-035",
+  "variable": "solder_volume",
+  "note": "1:1 center-pad aperture versus 50 to 70% coverage"
+ },
+ {
+  "a": "ECSS-008",
+  "b": "TL-043",
+  "variable": "pad_size",
+  "note": "Keep non-functional pads for reliability versus remove them for impedance"
+ },
+ {
+  "a": "ECSS-005",
+  "b": "TL-028",
+  "variable": "pad_size",
+  "note": "Large pads for drill yield versus routing room"
+ },
+ {
+  "a": "ECSS-005",
+  "b": "MIX-028",
+  "variable": "pad_size",
+  "note": "Annular ring versus tracks between BGA pads"
+ },
+ {
+  "a": "AMD-037",
+  "b": "MIX-028",
+  "variable": "trace_width",
+  "note": "Wide traces for loss versus escape density"
+ },
+ {
+  "a": "EMC-038",
+  "b": "MIX-005",
+  "variable": "trace_width",
+  "note": "Ampacity width versus density"
+ },
+ {
+  "a": "TL-020",
+  "b": "AMD-037",
+  "variable": "dielectric_height",
+  "note": "Thin dielectric cuts crosstalk but forces narrow, lossier 50 ohm traces"
+ },
+ {
+  "a": "TL-061",
+  "b": "ECSS-020",
+  "variable": "dielectric_height",
+  "note": "Thin plane spacing versus insulation thickness"
+ },
+ {
+  "a": "AMD-020",
+  "b": "ECSS-013",
+  "variable": "dielectric_height",
+  "note": "50 to 75 um plane pairs versus two-ply minimum dielectric"
+ },
+ {
+  "a": "AMD-008",
+  "b": "MIX-012",
+  "variable": "decap_count",
+  "note": "Parallel capacitors cut inductance; each adds cost and area"
+ },
+ {
+  "a": "AMD-010",
+  "b": "AMD-009",
+  "variable": "decap_values",
+  "note": "Mixed values widen coverage but create anti-resonance"
+ },
+ {
+  "a": "AMD-014",
+  "b": "AMD-019",
+  "variable": "component_distance",
+  "note": "Rework keep-out versus minimum decoupling loop"
+ },
+ {
+  "a": "EMC-059",
+  "b": "MIX-055",
+  "variable": "component_distance",
+  "note": "Capacitor proximity versus courtyard clearance"
+ },
+ {
+  "a": "TL-050",
+  "b": "TL-018",
+  "variable": "trace_length",
+  "note": "Serpentine tuning adds length and self-coupling"
+ },
+ {
+  "a": "TL-027",
+  "b": "TL-033",
+  "variable": "trace_length",
+  "note": "Length matching adds uncoupled sections"
+ },
+ {
+  "a": "EMC-022",
+  "b": "TL-056",
+  "variable": "rise_time",
+  "note": "Slower edges cut emission but consume timing margin"
+ },
+ {
+  "a": "EMC-027",
+  "b": "TL-049",
+  "variable": "bend_angle",
+  "note": "Source measurements give rounded corners low EMI priority; other notes require obtuse bends"
+ },
+ {
+  "a": "MIX-012",
+  "b": "AMD-018",
+  "variable": "decap_count",
+  "note": "Fewer capacitors versus unshared vias per capacitor"
+ }
+]

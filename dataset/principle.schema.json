@@ -1,0 +1,229 @@
+{
+ "type": "object",
+ "required": [
+  "id",
+  "name",
+  "category",
+  "description",
+  "principle_type",
+  "physical_basis",
+  "mathematical_expression",
+  "variables",
+  "units",
+  "assumptions",
+  "applicability_conditions",
+  "exceptions",
+  "required_inputs",
+  "design_variables",
+  "constraint_type",
+  "evaluation_method",
+  "proxy_metrics",
+  "computational_cost",
+  "differentiable",
+  "incrementally_evaluable",
+  "dependencies",
+  "conflicting_principles",
+  "source",
+  "evidence_quality",
+  "validation_method",
+  "limitations"
+ ],
+ "additionalProperties": false,
+ "properties": {
+  "id": {
+   "type": "string",
+   "minLength": 1
+  },
+  "name": {
+   "type": "string",
+   "minLength": 1
+  },
+  "category": {
+   "enum": [
+    "component_placement",
+    "trace_routing",
+    "signal_integrity",
+    "power_integrity",
+    "emc",
+    "transmission_lines",
+    "impedance_control",
+    "crosstalk",
+    "grounding_return_paths",
+    "decoupling",
+    "layer_stackup",
+    "via_geometry",
+    "differential_pairs",
+    "timing",
+    "thermal",
+    "parasitics",
+    "manufacturing_assembly",
+    "mechanical",
+    "reliability",
+    "cost"
+   ]
+  },
+  "description": {
+   "type": "string",
+   "minLength": 1
+  },
+  "principle_type": {
+   "enum": [
+    "fundamental_physical",
+    "engineering_approximation",
+    "empirical_heuristic",
+    "manufacturing_requirement",
+    "device_specific"
+   ]
+  },
+  "physical_basis": {
+   "type": "string",
+   "minLength": 1
+  },
+  "mathematical_expression": {
+   "type": "string",
+   "minLength": 1
+  },
+  "variables": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "units": {
+   "type": "object"
+  },
+  "assumptions": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "applicability_conditions": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "exceptions": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "required_inputs": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "design_variables": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "constraint_type": {
+   "enum": [
+    "equality_constraint",
+    "inequality_constraint",
+    "optimization_objective",
+    "geometric_relationship",
+    "graph_constraint",
+    "differential_equation",
+    "analytical_approximation",
+    "empirical_model",
+    "probabilistic_constraint",
+    "simulation_based"
+   ]
+  },
+  "evaluation_method": {
+   "type": "string",
+   "minLength": 1
+  },
+  "proxy_metrics": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "computational_cost": {
+   "type": "string",
+   "minLength": 1
+  },
+  "differentiable": {
+   "type": "boolean"
+  },
+  "incrementally_evaluable": {
+   "type": "boolean"
+  },
+  "dependencies": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "conflicting_principles": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  },
+  "source": {
+   "type": "object",
+   "required": [
+    "title",
+    "authors",
+    "edition",
+    "chapter",
+    "page",
+    "section",
+    "url"
+   ],
+   "additionalProperties": false,
+   "properties": {
+    "title": {
+     "type": "string",
+     "minLength": 1
+    },
+    "authors": {
+     "type": "string",
+     "minLength": 1
+    },
+    "edition": {
+     "type": "string",
+     "minLength": 1
+    },
+    "chapter": {
+     "type": "string",
+     "minLength": 1
+    },
+    "page": {
+     "type": "string",
+     "minLength": 1
+    },
+    "section": {
+     "type": "string",
+     "minLength": 1
+    },
+    "url": {
+     "type": "string",
+     "minLength": 1
+    }
+   }
+  },
+  "evidence_quality": {
+   "type": "string",
+   "minLength": 1
+  },
+  "validation_method": {
+   "type": "string",
+   "minLength": 1
+  },
+  "limitations": {
+   "type": "array",
+   "items": {
+    "type": "string"
+   }
+  }
+ }
+}

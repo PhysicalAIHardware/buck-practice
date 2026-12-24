@@ -1,0 +1,22 @@
+{
+ "violating": {
+  "builtin:clearance": 3,
+  "TL-025": 1,
+  "TL-024": 1,
+  "ECSS-044": 1,
+  "TL-049": 2,
+  "builtin:track_width": 5,
+  "CANARY": 5,
+  "TL-027": 1,
+  "TL-031": 2,
+  "TL-045": 1,
+  "builtin:track_dangling": 5,
+  "builtin:via_dangling": 3
+ },
+ "compliant": {
+  "builtin:track_width": 4,
+  "CANARY": 4,
+  "builtin:track_dangling": 4,
+  "builtin:via_dangling": 1
+ }
+}

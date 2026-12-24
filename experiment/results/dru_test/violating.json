@@ -1,0 +1,560 @@
+{
+    "$schema": "https://schemas.kicad.org/drc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-23T23:46:47",
+    "ignored_checks": [
+        {
+            "description": "Footprint has no courtyard defined",
+            "key": "missing_courtyard"
+        },
+        {
+            "description": "Track endpoint not centered on via",
+            "key": "track_not_centered_on_via"
+        },
+        {
+            "description": "Tuning profile track geometries",
+            "key": "tuning_profile_track_geometries"
+        },
+        {
+            "description": "Footprint doesn't match symbol's footprint filters",
+            "key": "footprint_filters_mismatch"
+        },
+        {
+            "description": "Footprint component type doesn't match footprint pads",
+            "key": "footprint_type_mismatch"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.8",
+    "schematic_parity": [],
+    "source": "violating.kicad_pcb",
+    "unconnected_items": [],
+    "violations": [
+        {
+            "description": "Clearance violation (netclass 'HS_USB3' clearance 0.1000 mm; actual 0.0238 mm)",
+            "items": [
+                {
+                    "description": "Via [/TX_P] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 10.0
+                    },
+                    "uuid": "a0355f65-d65d-42a0-9990-89671a3de358"
+                },
+                {
+                    "description": "Track [/SIG] on F.Cu, length 95.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 9.6
+                    },
+                    "uuid": "e7c3bdc6-bb26-4c83-907d-fc9f274b54fd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'TL-025 Keep-out from other and periodic signals' clearance 0.7620 mm; actual 0.2476 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX_P] on F.Cu, length 100.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 10.0
+                    },
+                    "uuid": "dee84a07-9c6c-4b85-b0bf-bc010845feda"
+                },
+                {
+                    "description": "Track [/SIG] on F.Cu, length 95.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 9.6
+                    },
+                    "uuid": "e7c3bdc6-bb26-4c83-907d-fc9f274b54fd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'HS_USB3' clearance 0.1000 mm; actual 0.0238 mm)",
+            "items": [
+                {
+                    "description": "Via [/TX_P] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 10.0
+                    },
+                    "uuid": "39bd2a6f-b3d0-4644-bac1-ccf97ed6bf65"
+                },
+                {
+                    "description": "Track [/SIG] on F.Cu, length 95.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 9.6
+                    },
+                    "uuid": "e7c3bdc6-bb26-4c83-907d-fc9f274b54fd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (rule 'TL-024 Five-width spacing between differential pairs' clearance 0.7620 mm; actual 0.3476 mm)",
+            "items": [
+                {
+                    "description": "Track [/RX_P] on F.Cu, length 95.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 10.5
+                    },
+                    "uuid": "c07a0a57-b7c2-4de8-8707-77047eeb5e8c"
+                },
+                {
+                    "description": "Track [/TX_P] on F.Cu, length 100.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 10.0
+                    },
+                    "uuid": "dee84a07-9c6c-4b85-b0bf-bc010845feda"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Clearance violation (netclass 'HS_USB3' clearance 0.1000 mm; actual 0.0238 mm)",
+            "items": [
+                {
+                    "description": "Via [/TX_P] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 10.0
+                    },
+                    "uuid": "bd87ae61-a65a-4a6c-8664-52fd7a967e48"
+                },
+                {
+                    "description": "Track [/SIG] on F.Cu, length 95.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 9.6
+                    },
+                    "uuid": "e7c3bdc6-bb26-4c83-907d-fc9f274b54fd"
+                }
+            ],
+            "severity": "error",
+            "type": "clearance"
+        },
+        {
+            "description": "Board edge clearance violation (rule 'ECSS-044 Surface copper clearance to edges, holes and hardware' clearance 0.7000 mm; actual 0.3238 mm)",
+            "items": [
+                {
+                    "description": "Rectangle on Edge.Cuts",
+                    "pos": {
+                        "x": 0.0,
+                        "y": 0.0
+                    },
+                    "uuid": "1ece5639-eb45-4ef8-b04f-e2a1f44dd62a"
+                },
+                {
+                    "description": "Track [/TX_N] on F.Cu, length 55.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 0.4
+                    },
+                    "uuid": "09057832-2097-4195-85c9-35803bf6a6fb"
+                }
+            ],
+            "severity": "error",
+            "type": "copper_edge_clearance"
+        },
+        {
+            "description": "Track angle (rule 'TL-049 Obtuse bends instead of right angles' min angle 135.000°; actual 90.000°)",
+            "items": [
+                {
+                    "description": "Track [/TX_P] on F.Cu, length 10.0000 mm",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 10.0
+                    },
+                    "uuid": "cdd49afb-7b9a-4af0-a277-01737648e07f"
+                },
+                {
+                    "description": "Track [/TX_P] on F.Cu, length 100.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 10.0
+                    },
+                    "uuid": "dee84a07-9c6c-4b85-b0bf-bc010845feda"
+                }
+            ],
+            "severity": "error",
+            "type": "track_angle"
+        },
+        {
+            "description": "Track angle (rule 'TL-049 Obtuse bends instead of right angles' min angle 135.000°; actual 90.000°)",
+            "items": [
+                {
+                    "description": "Track [/TX_P] on F.Cu, length 100.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 10.0
+                    },
+                    "uuid": "dee84a07-9c6c-4b85-b0bf-bc010845feda"
+                },
+                {
+                    "description": "Track [/TX_P] on F.Cu, length 10.0000 mm",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 10.0
+                    },
+                    "uuid": "cdd49afb-7b9a-4af0-a277-01737648e07f"
+                }
+            ],
+            "severity": "error",
+            "type": "track_angle"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX_P] on F.Cu, length 10.0000 mm",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 10.0
+                    },
+                    "uuid": "cdd49afb-7b9a-4af0-a277-01737648e07f"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX_P] on F.Cu, length 100.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 10.0
+                    },
+                    "uuid": "dee84a07-9c6c-4b85-b0bf-bc010845feda"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX_N] on F.Cu, length 55.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 0.4
+                    },
+                    "uuid": "09057832-2097-4195-85c9-35803bf6a6fb"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/RX_P] on F.Cu, length 95.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 10.5
+                    },
+                    "uuid": "c07a0a57-b7c2-4de8-8707-77047eeb5e8c"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track width (board setup constraints min width 0.2000 mm; actual 0.1524 mm)",
+            "items": [
+                {
+                    "description": "Track [/SIG] on F.Cu, length 95.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 9.6
+                    },
+                    "uuid": "e7c3bdc6-bb26-4c83-907d-fc9f274b54fd"
+                }
+            ],
+            "severity": "error",
+            "type": "track_width"
+        },
+        {
+            "description": "Track segment length (rule 'CANARY' max length 0.0100 mm; actual 100.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX_P] on F.Cu, length 100.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 10.0
+                    },
+                    "uuid": "dee84a07-9c6c-4b85-b0bf-bc010845feda"
+                }
+            ],
+            "severity": "error",
+            "type": "track_segment_length"
+        },
+        {
+            "description": "Track segment length (rule 'CANARY' max length 0.0100 mm; actual 10.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX_P] on F.Cu, length 10.0000 mm",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 10.0
+                    },
+                    "uuid": "cdd49afb-7b9a-4af0-a277-01737648e07f"
+                }
+            ],
+            "severity": "error",
+            "type": "track_segment_length"
+        },
+        {
+            "description": "Track segment length (rule 'CANARY' max length 0.0100 mm; actual 95.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [/RX_P] on F.Cu, length 95.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 10.5
+                    },
+                    "uuid": "c07a0a57-b7c2-4de8-8707-77047eeb5e8c"
+                }
+            ],
+            "severity": "error",
+            "type": "track_segment_length"
+        },
+        {
+            "description": "Track segment length (rule 'CANARY' max length 0.0100 mm; actual 95.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [/SIG] on F.Cu, length 95.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 9.6
+                    },
+                    "uuid": "e7c3bdc6-bb26-4c83-907d-fc9f274b54fd"
+                }
+            ],
+            "severity": "error",
+            "type": "track_segment_length"
+        },
+        {
+            "description": "Track segment length (rule 'CANARY' max length 0.0100 mm; actual 55.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX_N] on F.Cu, length 55.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 0.4
+                    },
+                    "uuid": "09057832-2097-4195-85c9-35803bf6a6fb"
+                }
+            ],
+            "severity": "error",
+            "type": "track_segment_length"
+        },
+        {
+            "description": "Skew between tracks out of range (rule 'TL-027 Intra-pair length mismatch limit' max skew 0.1270 mm; actual -55.0000 mm; target net length 110.0000 mm (from /TX_P); actual 55.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX_N] on F.Cu, length 55.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 0.4
+                    },
+                    "uuid": "09057832-2097-4195-85c9-35803bf6a6fb"
+                }
+            ],
+            "severity": "error",
+            "type": "skew_out_of_range"
+        },
+        {
+            "description": "Track length out of range (rule 'TL-031 Maximum total trace length per serial interface' max length 88.9000 mm; actual 95.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [/RX_P] on F.Cu, length 95.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 10.5
+                    },
+                    "uuid": "c07a0a57-b7c2-4de8-8707-77047eeb5e8c"
+                }
+            ],
+            "severity": "error",
+            "type": "length_out_of_range"
+        },
+        {
+            "description": "Track length out of range (rule 'TL-031 Maximum total trace length per serial interface' max length 88.9000 mm; actual 110.0000 mm)",
+            "items": [
+                {
+                    "description": "Track [/TX_P] on F.Cu, length 10.0000 mm",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 10.0
+                    },
+                    "uuid": "cdd49afb-7b9a-4af0-a277-01737648e07f"
+                },
+                {
+                    "description": "Track [/TX_P] on F.Cu, length 100.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 10.0
+                    },
+                    "uuid": "dee84a07-9c6c-4b85-b0bf-bc010845feda"
+                }
+            ],
+            "severity": "error",
+            "type": "length_out_of_range"
+        },
+        {
+            "description": "Too many vias on a connection (rule 'TL-045 Via count limits per interface' max count 2; actual 3)",
+            "items": [
+                {
+                    "description": "Via [/TX_P] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 10.0
+                    },
+                    "uuid": "bd87ae61-a65a-4a6c-8664-52fd7a967e48"
+                }
+            ],
+            "severity": "error",
+            "type": "too_many_vias"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/TX_P] on F.Cu, length 10.0000 mm",
+                    "pos": {
+                        "x": 105.0,
+                        "y": 10.0
+                    },
+                    "uuid": "cdd49afb-7b9a-4af0-a277-01737648e07f"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/TX_P] on F.Cu, length 100.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 10.0
+                    },
+                    "uuid": "dee84a07-9c6c-4b85-b0bf-bc010845feda"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/TX_P] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 60.0,
+                        "y": 10.0
+                    },
+                    "uuid": "39bd2a6f-b3d0-4644-bac1-ccf97ed6bf65"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/TX_P] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 40.0,
+                        "y": 10.0
+                    },
+                    "uuid": "a0355f65-d65d-42a0-9990-89671a3de358"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Via is not connected or connected on only one layer",
+            "items": [
+                {
+                    "description": "Via [/TX_P] on F.Cu - B.Cu",
+                    "pos": {
+                        "x": 20.0,
+                        "y": 10.0
+                    },
+                    "uuid": "bd87ae61-a65a-4a6c-8664-52fd7a967e48"
+                }
+            ],
+            "severity": "warning",
+            "type": "via_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/TX_N] on F.Cu, length 55.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 0.4
+                    },
+                    "uuid": "09057832-2097-4195-85c9-35803bf6a6fb"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/RX_P] on F.Cu, length 95.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 10.5
+                    },
+                    "uuid": "c07a0a57-b7c2-4de8-8707-77047eeb5e8c"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        },
+        {
+            "description": "Track has unconnected end",
+            "items": [
+                {
+                    "description": "Track [/SIG] on F.Cu, length 95.0000 mm",
+                    "pos": {
+                        "x": 5.0,
+                        "y": 9.6
+                    },
+                    "uuid": "e7c3bdc6-bb26-4c83-907d-fc9f274b54fd"
+                }
+            ],
+            "severity": "warning",
+            "type": "track_dangling"
+        }
+    ]
+}

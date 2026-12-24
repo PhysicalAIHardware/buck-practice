@@ -1,0 +1,9104 @@
+{
+ "nodes": [
+  {
+   "id": "TL-001",
+   "kind": "principle",
+   "label": "Surface microstrip characteristic impedance",
+   "category": "impedance_control"
+  },
+  {
+   "id": "trace_width",
+   "kind": "design_variable",
+   "label": "trace_width"
+  },
+  {
+   "id": "dielectric_height",
+   "kind": "design_variable",
+   "label": "dielectric_height"
+  },
+  {
+   "id": "trace_thickness",
+   "kind": "design_variable",
+   "label": "trace_thickness"
+  },
+  {
+   "id": "dielectric_constant",
+   "kind": "design_variable",
+   "label": "dielectric_constant"
+  },
+  {
+   "id": "characteristic_impedance",
+   "kind": "physical_consequence",
+   "label": "characteristic_impedance"
+  },
+  {
+   "id": "reflection",
+   "kind": "physical_consequence",
+   "label": "reflection"
+  },
+  {
+   "id": "TL-002",
+   "kind": "principle",
+   "label": "Symmetric stripline characteristic impedance",
+   "category": "impedance_control"
+  },
+  {
+   "id": "TL-003",
+   "kind": "principle",
+   "label": "Trace width synthesis for a target impedance",
+   "category": "impedance_control"
+  },
+  {
+   "id": "TL-004",
+   "kind": "principle",
+   "label": "Edge-coupled microstrip differential impedance",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "trace_spacing",
+   "kind": "design_variable",
+   "label": "trace_spacing"
+  },
+  {
+   "id": "TL-005",
+   "kind": "principle",
+   "label": "Edge-coupled stripline differential impedance",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "TL-006",
+   "kind": "principle",
+   "label": "Microstrip propagation delay per length",
+   "category": "timing"
+  },
+  {
+   "id": "trace_length",
+   "kind": "design_variable",
+   "label": "trace_length"
+  },
+  {
+   "id": "propagation_delay",
+   "kind": "physical_consequence",
+   "label": "propagation_delay"
+  },
+  {
+   "id": "skew",
+   "kind": "physical_consequence",
+   "label": "skew"
+  },
+  {
+   "id": "TL-007",
+   "kind": "principle",
+   "label": "Stripline propagation delay per length",
+   "category": "timing"
+  },
+  {
+   "id": "TL-008",
+   "kind": "principle",
+   "label": "Guided wavelength and electrical length",
+   "category": "transmission_lines"
+  },
+  {
+   "id": "TL-009",
+   "kind": "principle",
+   "label": "Intrinsic capacitance and inductance per length",
+   "category": "parasitics"
+  },
+  {
+   "id": "TL-010",
+   "kind": "principle",
+   "label": "Impedance sensitivity from the LC line model",
+   "category": "impedance_control"
+  },
+  {
+   "id": "TL-011",
+   "kind": "principle",
+   "label": "Propagation delay of a capacitively loaded line",
+   "category": "timing"
+  },
+  {
+   "id": "via_count",
+   "kind": "design_variable",
+   "label": "via_count"
+  },
+  {
+   "id": "TL-012",
+   "kind": "principle",
+   "label": "Apparent impedance of a loaded line",
+   "category": "impedance_control"
+  },
+  {
+   "id": "TL-013",
+   "kind": "principle",
+   "label": "Maximum unterminated stub length",
+   "category": "transmission_lines"
+  },
+  {
+   "id": "stub_length",
+   "kind": "design_variable",
+   "label": "stub_length"
+  },
+  {
+   "id": "TL-014",
+   "kind": "principle",
+   "label": "Reflection coefficient at source and load",
+   "category": "signal_integrity"
+  },
+  {
+   "id": "TL-015",
+   "kind": "principle",
+   "label": "Parallel termination at the load",
+   "category": "signal_integrity"
+  },
+  {
+   "id": "component_distance",
+   "kind": "design_variable",
+   "label": "component_distance"
+  },
+  {
+   "id": "TL-016",
+   "kind": "principle",
+   "label": "Series RC termination capacitor floor",
+   "category": "signal_integrity"
+  },
+  {
+   "id": "TL-017",
+   "kind": "principle",
+   "label": "Series source termination",
+   "category": "signal_integrity"
+  },
+  {
+   "id": "TL-018",
+   "kind": "principle",
+   "label": "Width-normalised trace spacing for crosstalk",
+   "category": "crosstalk"
+  },
+  {
+   "id": "crosstalk",
+   "kind": "physical_consequence",
+   "label": "crosstalk"
+  },
+  {
+   "id": "TL-019",
+   "kind": "principle",
+   "label": "Spacing of at least three dielectric heights",
+   "category": "crosstalk"
+  },
+  {
+   "id": "TL-020",
+   "kind": "principle",
+   "label": "Low height above the reference plane",
+   "category": "crosstalk"
+  },
+  {
+   "id": "TL-021",
+   "kind": "principle",
+   "label": "Coupled length minimisation",
+   "category": "crosstalk"
+  },
+  {
+   "id": "parallel_run_length",
+   "kind": "design_variable",
+   "label": "parallel_run_length"
+  },
+  {
+   "id": "TL-022",
+   "kind": "principle",
+   "label": "Combined spacing and coupled-length crosstalk score",
+   "category": "crosstalk"
+  },
+  {
+   "id": "TL-023",
+   "kind": "principle",
+   "label": "Orthogonal routing on adjacent signal layers",
+   "category": "crosstalk"
+  },
+  {
+   "id": "TL-024",
+   "kind": "principle",
+   "label": "Five-width spacing between differential pairs",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "TL-025",
+   "kind": "principle",
+   "label": "Keep-out from other and periodic signals",
+   "category": "crosstalk"
+  },
+  {
+   "id": "radiated_emission",
+   "kind": "physical_consequence",
+   "label": "radiated_emission"
+  },
+  {
+   "id": "TL-026",
+   "kind": "principle",
+   "label": "Pair separation larger than twice the pair gap",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "TL-027",
+   "kind": "principle",
+   "label": "Intra-pair length mismatch limit",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "length_mismatch",
+   "kind": "design_variable",
+   "label": "length_mismatch"
+  },
+  {
+   "id": "common_mode_noise",
+   "kind": "physical_consequence",
+   "label": "common_mode_noise"
+  },
+  {
+   "id": "TL-028",
+   "kind": "principle",
+   "label": "Lane-to-lane skew limits for PCIe",
+   "category": "timing"
+  },
+  {
+   "id": "TL-029",
+   "kind": "principle",
+   "label": "CSI D-PHY skew as a fraction of unit interval",
+   "category": "timing"
+  },
+  {
+   "id": "TL-030",
+   "kind": "principle",
+   "label": "Interface impedance windows",
+   "category": "impedance_control"
+  },
+  {
+   "id": "TL-031",
+   "kind": "principle",
+   "label": "Maximum total trace length per serial interface",
+   "category": "trace_routing"
+  },
+  {
+   "id": "ac_loss",
+   "kind": "physical_consequence",
+   "label": "ac_loss"
+  },
+  {
+   "id": "wirelength",
+   "kind": "physical_consequence",
+   "label": "wirelength"
+  },
+  {
+   "id": "TL-032",
+   "kind": "principle",
+   "label": "Length compensation at the mismatched end",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "TL-033",
+   "kind": "principle",
+   "label": "Pair symmetry and short uncoupled breakout",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "TL-034",
+   "kind": "principle",
+   "label": "Routing angle relative to the glass weave",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "bend_angle",
+   "kind": "design_variable",
+   "label": "bend_angle"
+  },
+  {
+   "id": "TL-035",
+   "kind": "principle",
+   "label": "No routing across plane splits or voids",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "plane_continuity",
+   "kind": "design_variable",
+   "label": "plane_continuity"
+  },
+  {
+   "id": "loop_area",
+   "kind": "design_variable",
+   "label": "loop_area"
+  },
+  {
+   "id": "loop_inductance",
+   "kind": "physical_consequence",
+   "label": "loop_inductance"
+  },
+  {
+   "id": "TL-036",
+   "kind": "principle",
+   "label": "Clearance from plane voids",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "edge_clearance",
+   "kind": "design_variable",
+   "label": "edge_clearance"
+  },
+  {
+   "id": "TL-037",
+   "kind": "principle",
+   "label": "Clearance from the reference plane edge",
+   "category": "emc"
+  },
+  {
+   "id": "TL-038",
+   "kind": "principle",
+   "label": "Stitching capacitors at unavoidable split crossings",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "TL-039",
+   "kind": "principle",
+   "label": "Ground stitching vias at signal layer changes",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "TL-040",
+   "kind": "principle",
+   "label": "No overlap of unrelated planes",
+   "category": "power_integrity"
+  },
+  {
+   "id": "copper_area",
+   "kind": "design_variable",
+   "label": "copper_area"
+  },
+  {
+   "id": "TL-041",
+   "kind": "principle",
+   "label": "Via stub length limit",
+   "category": "via_geometry"
+  },
+  {
+   "id": "via_length",
+   "kind": "design_variable",
+   "label": "via_length"
+  },
+  {
+   "id": "fabrication_cost",
+   "kind": "physical_consequence",
+   "label": "fabrication_cost"
+  },
+  {
+   "id": "TL-042",
+   "kind": "principle",
+   "label": "Quarter-wave resonance of via stubs",
+   "category": "via_geometry"
+  },
+  {
+   "id": "TL-043",
+   "kind": "principle",
+   "label": "Large via antipad",
+   "category": "via_geometry"
+  },
+  {
+   "id": "antipad_size",
+   "kind": "design_variable",
+   "label": "antipad_size"
+  },
+  {
+   "id": "pad_size",
+   "kind": "design_variable",
+   "label": "pad_size"
+  },
+  {
+   "id": "TL-044",
+   "kind": "principle",
+   "label": "Avoid slots from merged via clearances",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "TL-045",
+   "kind": "principle",
+   "label": "Via count limits per interface",
+   "category": "via_geometry"
+  },
+  {
+   "id": "TL-046",
+   "kind": "principle",
+   "label": "Equal via count within a pair",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "TL-047",
+   "kind": "principle",
+   "label": "Small in-line parts with voided reference below",
+   "category": "signal_integrity"
+  },
+  {
+   "id": "TL-048",
+   "kind": "principle",
+   "label": "Partial void under ESD and EMI parts",
+   "category": "emc"
+  },
+  {
+   "id": "TL-049",
+   "kind": "principle",
+   "label": "Obtuse bends instead of right angles",
+   "category": "trace_routing"
+  },
+  {
+   "id": "TL-050",
+   "kind": "principle",
+   "label": "Bend segment length and jog leg spacing",
+   "category": "trace_routing"
+  },
+  {
+   "id": "TL-051",
+   "kind": "principle",
+   "label": "No stubs or test points on serial links",
+   "category": "signal_integrity"
+  },
+  {
+   "id": "TL-052",
+   "kind": "principle",
+   "label": "Connector entry layer that avoids pin stubs",
+   "category": "via_geometry"
+  },
+  {
+   "id": "TL-053",
+   "kind": "principle",
+   "label": "Match delay rather than length across layer types",
+   "category": "timing"
+  },
+  {
+   "id": "TL-054",
+   "kind": "principle",
+   "label": "Same-layer routing of a signal group",
+   "category": "timing"
+  },
+  {
+   "id": "TL-055",
+   "kind": "principle",
+   "label": "Matched clock fan-out from a driver",
+   "category": "timing"
+  },
+  {
+   "id": "TL-056",
+   "kind": "principle",
+   "label": "Metal delay and parasitic budget for a 96 MHz memory bus",
+   "category": "timing"
+  },
+  {
+   "id": "TL-057",
+   "kind": "principle",
+   "label": "Total capacitive load budget",
+   "category": "timing"
+  },
+  {
+   "id": "TL-058",
+   "kind": "principle",
+   "label": "Place timing-critical memories nearest the controller",
+   "category": "component_placement"
+  },
+  {
+   "id": "TL-059",
+   "kind": "principle",
+   "label": "Ground bounce from shared return inductance",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "TL-060",
+   "kind": "principle",
+   "label": "Minimum return loop area",
+   "category": "emc"
+  },
+  {
+   "id": "TL-061",
+   "kind": "principle",
+   "label": "Closely spaced power and ground plane pair",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "pdn_impedance",
+   "kind": "physical_consequence",
+   "label": "pdn_impedance"
+  },
+  {
+   "id": "TL-062",
+   "kind": "principle",
+   "label": "Outer-layer routing for high-speed pairs",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "TL-063",
+   "kind": "principle",
+   "label": "Keep-out around clock sources and noisy parts",
+   "category": "component_placement"
+  },
+  {
+   "id": "oscillator_stability",
+   "kind": "physical_consequence",
+   "label": "oscillator_stability"
+  },
+  {
+   "id": "TL-064",
+   "kind": "principle",
+   "label": "Constant trace width along the line",
+   "category": "impedance_control"
+  },
+  {
+   "id": "EMC-001",
+   "kind": "principle",
+   "label": "Trace length limit as a fraction of wavelength",
+   "category": "emc"
+  },
+  {
+   "id": "EMC-002",
+   "kind": "principle",
+   "label": "EMI net triage by switching rate",
+   "category": "emc"
+  },
+  {
+   "id": "EMC-003",
+   "kind": "principle",
+   "label": "Supply and RF trace length-to-width ratio of at most 3:1",
+   "category": "parasitics"
+  },
+  {
+   "id": "EMC-005",
+   "kind": "principle",
+   "label": "Ground grid on two-layer boards with no dead-end copper",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "EMC-007",
+   "kind": "principle",
+   "label": "Keep digital signals entirely over the digital ground region",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "EMC-008",
+   "kind": "principle",
+   "label": "Single-point supply distribution to avoid shared impedance",
+   "category": "power_integrity"
+  },
+  {
+   "id": "voltage_drop",
+   "kind": "physical_consequence",
+   "label": "voltage_drop"
+  },
+  {
+   "id": "EMC-009",
+   "kind": "principle",
+   "label": "Ferrite bead and capacitor PI filter ordering at the IC supply",
+   "category": "decoupling"
+  },
+  {
+   "id": "EMC-010",
+   "kind": "principle",
+   "label": "I/O pin noise filter: series resistor at the pin and capacitor side selection",
+   "category": "emc"
+  },
+  {
+   "id": "rise_time",
+   "kind": "design_variable",
+   "label": "rise_time"
+  },
+  {
+   "id": "EMC-011",
+   "kind": "principle",
+   "label": "Cluster power entry, regulator and microcontroller",
+   "category": "component_placement"
+  },
+  {
+   "id": "EMC-012",
+   "kind": "principle",
+   "label": "Functional zoning ordered by circuit speed",
+   "category": "component_placement"
+  },
+  {
+   "id": "EMC-013",
+   "kind": "principle",
+   "label": "Crystal keepout of 1 inch",
+   "category": "component_placement"
+  },
+  {
+   "id": "board_area",
+   "kind": "design_variable",
+   "label": "board_area"
+  },
+  {
+   "id": "EMC-014",
+   "kind": "principle",
+   "label": "Minimise oscillator and program-control input loops",
+   "category": "emc"
+  },
+  {
+   "id": "EMC-015",
+   "kind": "principle",
+   "label": "Local ground island beneath the microcontroller",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "EMC-016",
+   "kind": "principle",
+   "label": "Crosstalk scaling with parallel run and spacing",
+   "category": "crosstalk"
+  },
+  {
+   "id": "EMC-017",
+   "kind": "principle",
+   "label": "Conditions that trigger termination",
+   "category": "transmission_lines"
+  },
+  {
+   "id": "EMC-018",
+   "kind": "principle",
+   "label": "Ground return count in connectors and cables",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "EMC-019",
+   "kind": "principle",
+   "label": "Connector I/O capacitors to a wide chassis-bonded ground",
+   "category": "emc"
+  },
+  {
+   "id": "EMC-020",
+   "kind": "principle",
+   "label": "Enclosure slot length limit of 4 inches",
+   "category": "mechanical"
+  },
+  {
+   "id": "EMC-021",
+   "kind": "principle",
+   "label": "Differential-mode radiated field of a small current loop",
+   "category": "emc"
+  },
+  {
+   "id": "EMC-022",
+   "kind": "principle",
+   "label": "Bandwidth from edge rise time and edge slowing",
+   "category": "emc"
+  },
+  {
+   "id": "EMC-023",
+   "kind": "principle",
+   "label": "Image plane reduces effective loop area",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "layer_count",
+   "kind": "design_variable",
+   "label": "layer_count"
+  },
+  {
+   "id": "EMC-024",
+   "kind": "principle",
+   "label": "No plane cut beneath the high-current switching path",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "EMC-025",
+   "kind": "principle",
+   "label": "Input-capacitor loop area versus switch spike and emission",
+   "category": "emc"
+  },
+  {
+   "id": "EMC-026",
+   "kind": "principle",
+   "label": "Input LC filter between converter and long leads",
+   "category": "emc"
+  },
+  {
+   "id": "EMC-027",
+   "kind": "principle",
+   "label": "Rounded trace corners have low EMI priority",
+   "category": "trace_routing"
+  },
+  {
+   "id": "EMC-028",
+   "kind": "principle",
+   "label": "Input capacitor first and closest to VIN and PGND",
+   "category": "component_placement"
+  },
+  {
+   "id": "EMC-029",
+   "kind": "principle",
+   "label": "Minimise switch-node copper area",
+   "category": "emc"
+  },
+  {
+   "id": "EMC-030",
+   "kind": "principle",
+   "label": "RC snubber placed directly across SW and PGND",
+   "category": "component_placement"
+  },
+  {
+   "id": "EMC-031",
+   "kind": "principle",
+   "label": "Output capacitor closes the inductor-to-PGND loop",
+   "category": "component_placement"
+  },
+  {
+   "id": "EMC-032",
+   "kind": "principle",
+   "label": "Route the converter power stage without vias",
+   "category": "via_geometry"
+  },
+  {
+   "id": "EMC-033",
+   "kind": "principle",
+   "label": "Feedback trace separation from inductor and noisy copper",
+   "category": "trace_routing"
+  },
+  {
+   "id": "EMC-034",
+   "kind": "principle",
+   "label": "Feedback divider and small-signal parts at the IC pins",
+   "category": "component_placement"
+  },
+  {
+   "id": "EMC-035",
+   "kind": "principle",
+   "label": "Quiet and power grounds joined once at the thermal pad",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "EMC-037",
+   "kind": "principle",
+   "label": "Placement order for a buck converter",
+   "category": "component_placement"
+  },
+  {
+   "id": "routability",
+   "kind": "physical_consequence",
+   "label": "routability"
+  },
+  {
+   "id": "EMC-038",
+   "kind": "principle",
+   "label": "Power trace width of at least 15 mil per ampere",
+   "category": "trace_routing"
+  },
+  {
+   "id": "current_capacity",
+   "kind": "physical_consequence",
+   "label": "current_capacity"
+  },
+  {
+   "id": "dc_resistance",
+   "kind": "physical_consequence",
+   "label": "dc_resistance"
+  },
+  {
+   "id": "EMC-040",
+   "kind": "principle",
+   "label": "Switching loops circulate in the same direction",
+   "category": "component_placement"
+  },
+  {
+   "id": "EMC-041",
+   "kind": "principle",
+   "label": "Inductor type and distance to sensitive circuitry",
+   "category": "component_placement"
+  },
+  {
+   "id": "EMC-042",
+   "kind": "principle",
+   "label": "Ground plane between power and signal layers",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "EMC-043",
+   "kind": "principle",
+   "label": "External Miller clamp FET placed at the power transistor gate",
+   "category": "component_placement"
+  },
+  {
+   "id": "EMC-044",
+   "kind": "principle",
+   "label": "Commutation-loop inductance limits turn-off overshoot",
+   "category": "parasitics"
+  },
+  {
+   "id": "insulation_breakdown",
+   "kind": "physical_consequence",
+   "label": "insulation_breakdown"
+  },
+  {
+   "id": "EMC-045",
+   "kind": "principle",
+   "label": "Microstrip trace inductance",
+   "category": "parasitics"
+  },
+  {
+   "id": "EMC-046",
+   "kind": "principle",
+   "label": "Microstrip trace capacitance, impedance and delay from L and C",
+   "category": "impedance_control"
+  },
+  {
+   "id": "EMC-047",
+   "kind": "principle",
+   "label": "Plane-pair capacitance",
+   "category": "power_integrity"
+  },
+  {
+   "id": "EMC-048",
+   "kind": "principle",
+   "label": "Via inductance",
+   "category": "via_geometry"
+  },
+  {
+   "id": "via_diameter",
+   "kind": "design_variable",
+   "label": "via_diameter"
+  },
+  {
+   "id": "EMC-049",
+   "kind": "principle",
+   "label": "Via capacitance to a plane",
+   "category": "via_geometry"
+  },
+  {
+   "id": "EMC-050",
+   "kind": "principle",
+   "label": "Return current distribution beneath a trace",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "EMC-051",
+   "kind": "principle",
+   "label": "Place driver, connector and source resistor together",
+   "category": "component_placement"
+  },
+  {
+   "id": "EMC-052",
+   "kind": "principle",
+   "label": "Rail-to-rail capacitor and midpoint ground for differential drivers",
+   "category": "decoupling"
+  },
+  {
+   "id": "decap_count",
+   "kind": "design_variable",
+   "label": "decap_count"
+  },
+  {
+   "id": "EMC-056",
+   "kind": "principle",
+   "label": "Coplanar ground clearance and stitching pitch along traces",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "EMC-059",
+   "kind": "principle",
+   "label": "High-frequency bypass capacitor distance and layer",
+   "category": "decoupling"
+  },
+  {
+   "id": "EMC-060",
+   "kind": "principle",
+   "label": "Supply vias enter the capacitor before the IC pin",
+   "category": "decoupling"
+  },
+  {
+   "id": "EMC-061",
+   "kind": "principle",
+   "label": "Stray capacitance at the inverting input",
+   "category": "parasitics"
+  },
+  {
+   "id": "EMC-062",
+   "kind": "principle",
+   "label": "Clear all planes under sensitive amplifier nodes",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "EMC-063",
+   "kind": "principle",
+   "label": "Capacitive load pole at amplifier output",
+   "category": "parasitics"
+  },
+  {
+   "id": "AMD-001",
+   "kind": "principle",
+   "label": "PDN target impedance from ripple budget",
+   "category": "power_integrity"
+  },
+  {
+   "id": "AMD-002",
+   "kind": "principle",
+   "label": "Frequency-resolved transient current extraction",
+   "category": "power_integrity"
+  },
+  {
+   "id": "AMD-003",
+   "kind": "principle",
+   "label": "Substitute decoupling network impedance mask",
+   "category": "decoupling"
+  },
+  {
+   "id": "AMD-004",
+   "kind": "principle",
+   "label": "Bulk capacitor sharing across I/O banks",
+   "category": "decoupling"
+  },
+  {
+   "id": "AMD-005",
+   "kind": "principle",
+   "label": "Bulk capacitor consolidation by equal ESR and ESL",
+   "category": "decoupling"
+  },
+  {
+   "id": "AMD-006",
+   "kind": "principle",
+   "label": "Decoupling capacitor ESR window",
+   "category": "decoupling"
+  },
+  {
+   "id": "AMD-007",
+   "kind": "principle",
+   "label": "Smallest package or largest value capacitor selection",
+   "category": "decoupling"
+  },
+  {
+   "id": "AMD-008",
+   "kind": "principle",
+   "label": "Paralleling capacitors to divide inductance",
+   "category": "decoupling"
+  },
+  {
+   "id": "AMD-009",
+   "kind": "principle",
+   "label": "Mounted capacitor resonant frequency",
+   "category": "parasitics"
+  },
+  {
+   "id": "AMD-010",
+   "kind": "principle",
+   "label": "Anti-resonance peak avoidance between PDN stages",
+   "category": "power_integrity"
+  },
+  {
+   "id": "AMD-011",
+   "kind": "principle",
+   "label": "Capacitor placement within one fortieth of a wavelength",
+   "category": "decoupling"
+  },
+  {
+   "id": "AMD-012",
+   "kind": "principle",
+   "label": "Mid-frequency ceramics within two electrical inches",
+   "category": "component_placement"
+  },
+  {
+   "id": "AMD-013",
+   "kind": "principle",
+   "label": "Concentric placement priority around the device",
+   "category": "component_placement"
+  },
+  {
+   "id": "AMD-014",
+   "kind": "principle",
+   "label": "Component keep-out around a BGA for rework",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "solder_yield",
+   "kind": "physical_consequence",
+   "label": "solder_yield"
+  },
+  {
+   "id": "AMD-015",
+   "kind": "principle",
+   "label": "VREF capacitor per pin",
+   "category": "decoupling"
+  },
+  {
+   "id": "AMD-016",
+   "kind": "principle",
+   "label": "Capacitor vias abutting lands",
+   "category": "decoupling"
+  },
+  {
+   "id": "AMD-017",
+   "kind": "principle",
+   "label": "Side vias and doubled vias on capacitor lands",
+   "category": "via_geometry"
+  },
+  {
+   "id": "AMD-018",
+   "kind": "principle",
+   "label": "No via sharing between capacitors",
+   "category": "decoupling"
+  },
+  {
+   "id": "AMD-019",
+   "kind": "principle",
+   "label": "Decoupling loop area minimisation",
+   "category": "parasitics"
+  },
+  {
+   "id": "AMD-020",
+   "kind": "principle",
+   "label": "Plane pair spreading inductance",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "AMD-021",
+   "kind": "principle",
+   "label": "Interplane capacitance estimate",
+   "category": "power_integrity"
+  },
+  {
+   "id": "AMD-023",
+   "kind": "principle",
+   "label": "High transient supplies near the device surface",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "AMD-024",
+   "kind": "principle",
+   "label": "Capacitor board side follows plane depth",
+   "category": "decoupling"
+  },
+  {
+   "id": "AMD-025",
+   "kind": "principle",
+   "label": "VCC and GND via proximity",
+   "category": "via_geometry"
+  },
+  {
+   "id": "AMD-029",
+   "kind": "principle",
+   "label": "Ground rather than power as signal reference",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "AMD-031",
+   "kind": "principle",
+   "label": "Fly-by multi-drop topology with far-end termination",
+   "category": "signal_integrity"
+  },
+  {
+   "id": "AMD-032",
+   "kind": "principle",
+   "label": "Receiver stub length limit",
+   "category": "signal_integrity"
+  },
+  {
+   "id": "AMD-036",
+   "kind": "principle",
+   "label": "Low-loss laminate by length and data rate",
+   "category": "transmission_lines"
+  },
+  {
+   "id": "AMD-037",
+   "kind": "principle",
+   "label": "Widest practical trace for resistive loss",
+   "category": "trace_routing"
+  },
+  {
+   "id": "AMD-038",
+   "kind": "principle",
+   "label": "Impedance tolerance improves with trace width",
+   "category": "impedance_control"
+  },
+  {
+   "id": "AMD-039",
+   "kind": "principle",
+   "label": "Differential impedance and width to spacing limit",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "AMD-040",
+   "kind": "principle",
+   "label": "Avoid broadside-coupled pairs at 10 Gb/s",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "AMD-041",
+   "kind": "principle",
+   "label": "Route critical serial pairs first, straight and short",
+   "category": "trace_routing"
+  },
+  {
+   "id": "AMD-042",
+   "kind": "principle",
+   "label": "Outermost stripline layers for high-speed signals",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "AMD-044",
+   "kind": "principle",
+   "label": "Pair length matching at bends and transitions",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "AMD-045",
+   "kind": "principle",
+   "label": "Plane cutouts at differential bends",
+   "category": "impedance_control"
+  },
+  {
+   "id": "AMD-046",
+   "kind": "principle",
+   "label": "Reference plane clearing under SMT pads",
+   "category": "impedance_control"
+  },
+  {
+   "id": "AMD-047",
+   "kind": "principle",
+   "label": "GSSG differential via geometry with proportional scaling",
+   "category": "via_geometry"
+  },
+  {
+   "id": "AMD-050",
+   "kind": "principle",
+   "label": "Excess capacitance and inductance from TDR",
+   "category": "transmission_lines"
+  },
+  {
+   "id": "AMD-051",
+   "kind": "principle",
+   "label": "Return loss to excess capacitance conversion",
+   "category": "signal_integrity"
+  },
+  {
+   "id": "AMD-052",
+   "kind": "principle",
+   "label": "No P/N crossover vias",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "TH-001",
+   "kind": "principle",
+   "label": "Junction-to-ambient thermal budget",
+   "category": "thermal"
+  },
+  {
+   "id": "junction_temperature",
+   "kind": "physical_consequence",
+   "label": "junction_temperature"
+  },
+  {
+   "id": "thermal_resistance",
+   "kind": "physical_consequence",
+   "label": "thermal_resistance"
+  },
+  {
+   "id": "TH-002",
+   "kind": "principle",
+   "label": "Minimum board area per watt under natural convection",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-003",
+   "kind": "principle",
+   "label": "Minimum board area from target theta_JA and package theta_JC",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-004",
+   "kind": "principle",
+   "label": "Thermal resistance of a plated through via",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-005",
+   "kind": "principle",
+   "label": "Fill the exposed pad with a parallel thermal via array",
+   "category": "via_geometry"
+  },
+  {
+   "id": "TH-006",
+   "kind": "principle",
+   "label": "Lateral thermal resistance of a copper plane",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-007",
+   "kind": "principle",
+   "label": "Copper weight versus dissipated power",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "TH-008",
+   "kind": "principle",
+   "label": "Keep heat-spreading copper unbroken across the heat flow",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-009",
+   "kind": "principle",
+   "label": "Vertical thermal resistance between copper layers through FR-4",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "TH-010",
+   "kind": "principle",
+   "label": "Board surface to air thermal resistance",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-011",
+   "kind": "principle",
+   "label": "Attach the heat sink on the lowest-resistance side of the junction",
+   "category": "component_placement"
+  },
+  {
+   "id": "TH-012",
+   "kind": "principle",
+   "label": "Superpose temperature rise from multiple heat sources",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-013",
+   "kind": "principle",
+   "label": "Board thermal resistance lattice",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-014",
+   "kind": "principle",
+   "label": "Forced-convection heat transfer coefficient for a board",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-015",
+   "kind": "principle",
+   "label": "Natural-convection velocity over a warm board",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-016",
+   "kind": "principle",
+   "label": "Effect of buried planes on junction-to-ambient resistance",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "TH-017",
+   "kind": "principle",
+   "label": "Altitude derating of thermal resistance",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-018",
+   "kind": "principle",
+   "label": "Junction temperature with a top heat sink in parallel with the board path",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-019",
+   "kind": "principle",
+   "label": "Thermal interface resistance",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-020",
+   "kind": "principle",
+   "label": "Verify junction temperature with psi metrics, not theta_JC",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-021",
+   "kind": "principle",
+   "label": "Solderable thermal land under an exposed-pad package",
+   "category": "thermal"
+  },
+  {
+   "id": "solder_mask_opening",
+   "kind": "design_variable",
+   "label": "solder_mask_opening"
+  },
+  {
+   "id": "TH-022",
+   "kind": "principle",
+   "label": "Adequate thermal via count with diminishing returns",
+   "category": "via_geometry"
+  },
+  {
+   "id": "TH-023",
+   "kind": "principle",
+   "label": "Limit thermal via drill to avoid solder wicking",
+   "category": "via_geometry"
+  },
+  {
+   "id": "TH-024",
+   "kind": "principle",
+   "label": "Component-side solder mask cap as an option for open thermal vias",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "TH-025",
+   "kind": "principle",
+   "label": "Solid plane connection for thermal vias",
+   "category": "thermal"
+  },
+  {
+   "id": "TH-026",
+   "kind": "principle",
+   "label": "Scale center-pad stencil opening with stencil thickness",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "TH-027",
+   "kind": "principle",
+   "label": "Minimum soldered fraction of the exposed pad",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "TH-028",
+   "kind": "principle",
+   "label": "Non-solder-mask-defined perimeter lands",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "TH-029",
+   "kind": "principle",
+   "label": "QFN land toe and heel extension",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "TH-030",
+   "kind": "principle",
+   "label": "Fine-pitch QFN pad width window",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "TH-031",
+   "kind": "principle",
+   "label": "Clearance between center pad and lead lands",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "TH-032",
+   "kind": "principle",
+   "label": "Match board thermal pad to package exposed pad",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "TH-033",
+   "kind": "principle",
+   "label": "Stencil aperture area ratio",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "TH-034",
+   "kind": "principle",
+   "label": "Stencil aperture aspect ratio",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "TH-035",
+   "kind": "principle",
+   "label": "Segmented center-pad paste coverage",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "TH-036",
+   "kind": "principle",
+   "label": "Lead aperture reduction at fine pitch",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "TH-037",
+   "kind": "principle",
+   "label": "Routing and via keep-out at QFN pin 1",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "TH-043",
+   "kind": "principle",
+   "label": "Minimise high-current loop area and path length",
+   "category": "emc"
+  },
+  {
+   "id": "TH-044",
+   "kind": "principle",
+   "label": "Via current capacity",
+   "category": "via_geometry"
+  },
+  {
+   "id": "TH-045",
+   "kind": "principle",
+   "label": "Gate-drive trace width and length",
+   "category": "trace_routing"
+  },
+  {
+   "id": "TH-046",
+   "kind": "principle",
+   "label": "Pair high-side gate and switch-node traces",
+   "category": "trace_routing"
+  },
+  {
+   "id": "TH-047",
+   "kind": "principle",
+   "label": "Bulk capacitor at the power entry with multiple vias",
+   "category": "decoupling"
+  },
+  {
+   "id": "TH-051",
+   "kind": "principle",
+   "label": "Short, wide switch-node copper between FETs",
+   "category": "parasitics"
+  },
+  {
+   "id": "TH-052",
+   "kind": "principle",
+   "label": "Kelvin and differential routing of sense signals",
+   "category": "trace_routing"
+  },
+  {
+   "id": "TH-053",
+   "kind": "principle",
+   "label": "Shunt resistor position in the power path",
+   "category": "component_placement"
+  },
+  {
+   "id": "TH-054",
+   "kind": "principle",
+   "label": "ESD clamp voltage with parasitic inductance",
+   "category": "reliability"
+  },
+  {
+   "id": "TH-055",
+   "kind": "principle",
+   "label": "TVS close to the connector and protected IC far away",
+   "category": "component_placement"
+  },
+  {
+   "id": "TH-056",
+   "kind": "principle",
+   "label": "No stub between protected line and TVS",
+   "category": "trace_routing"
+  },
+  {
+   "id": "TH-057",
+   "kind": "principle",
+   "label": "Keep unprotected traces out of the connector-to-TVS zone",
+   "category": "emc"
+  },
+  {
+   "id": "TH-058",
+   "kind": "principle",
+   "label": "Limit corner sharpness on ESD and switching traces",
+   "category": "trace_routing"
+  },
+  {
+   "id": "TH-059",
+   "kind": "principle",
+   "label": "Reach the TVS pin before any via to the protected IC",
+   "category": "trace_routing"
+  },
+  {
+   "id": "TH-060",
+   "kind": "principle",
+   "label": "Low-inductance TVS ground connection",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "TH-061",
+   "kind": "principle",
+   "label": "Large ground via with tight plane clearance for ESD",
+   "category": "via_geometry"
+  },
+  {
+   "id": "TH-062",
+   "kind": "principle",
+   "label": "Chassis ground point next to TVS and connector",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "ECSS-001",
+   "kind": "principle",
+   "label": "Minimum track width and spacing versus copper thickness",
+   "category": "trace_routing"
+  },
+  {
+   "id": "ECSS-002",
+   "kind": "principle",
+   "label": "Etch-tolerance compensation of drawn width and spacing",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "ECSS-003",
+   "kind": "principle",
+   "label": "Confine fine-pitch tracks to short low-voltage escapes",
+   "category": "trace_routing"
+  },
+  {
+   "id": "ECSS-004",
+   "kind": "principle",
+   "label": "Centre tracks between array pads and exit before turning",
+   "category": "trace_routing"
+  },
+  {
+   "id": "ECSS-005",
+   "kind": "principle",
+   "label": "Internal annular ring and internal pad size",
+   "category": "via_geometry"
+  },
+  {
+   "id": "drill_yield",
+   "kind": "physical_consequence",
+   "label": "drill_yield"
+  },
+  {
+   "id": "ECSS-006",
+   "kind": "principle",
+   "label": "External annular ring and external pad size",
+   "category": "via_geometry"
+  },
+  {
+   "id": "ECSS-007",
+   "kind": "principle",
+   "label": "Pad diameter from annular ring, drill and finished hole",
+   "category": "via_geometry"
+  },
+  {
+   "id": "ECSS-008",
+   "kind": "principle",
+   "label": "Retain non-functional pads with limited removal",
+   "category": "via_geometry"
+  },
+  {
+   "id": "fatigue_life",
+   "kind": "physical_consequence",
+   "label": "fatigue_life"
+  },
+  {
+   "id": "mechanical_stress",
+   "kind": "physical_consequence",
+   "label": "mechanical_stress"
+  },
+  {
+   "id": "ECSS-009",
+   "kind": "principle",
+   "label": "Via aspect ratio limit",
+   "category": "via_geometry"
+  },
+  {
+   "id": "board_thickness",
+   "kind": "design_variable",
+   "label": "board_thickness"
+  },
+  {
+   "id": "ECSS-010",
+   "kind": "principle",
+   "label": "Board thickness and layer count ceilings by resin system",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "ECSS-011",
+   "kind": "principle",
+   "label": "Symmetric stackup about the mid-plane",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "ECSS-012",
+   "kind": "principle",
+   "label": "Homogeneous copper distribution and dummy fill",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "ECSS-013",
+   "kind": "principle",
+   "label": "Two-ply dielectric and thin-core restrictions between layers",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "ECSS-014",
+   "kind": "principle",
+   "label": "Worst-case dielectric thickness from tolerance and copper roughness",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "ECSS-015",
+   "kind": "principle",
+   "label": "Finished copper thickness for design calculations",
+   "category": "power_integrity"
+  },
+  {
+   "id": "ECSS-016",
+   "kind": "principle",
+   "label": "Gridded copper planes and their resistance penalty",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "ECSS-017",
+   "kind": "principle",
+   "label": "Minimum copper and dielectric feature size against slivers",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "ECSS-018",
+   "kind": "principle",
+   "label": "Voltage-dependent spacing between internal conductors",
+   "category": "reliability"
+  },
+  {
+   "id": "ECSS-019",
+   "kind": "principle",
+   "label": "External spacing with and without conformal coating",
+   "category": "reliability"
+  },
+  {
+   "id": "ECSS-020",
+   "kind": "principle",
+   "label": "Interlayer insulation versus voltage",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "ECSS-021",
+   "kind": "principle",
+   "label": "Conductor clearance to hole wall and board edge",
+   "category": "reliability"
+  },
+  {
+   "id": "ECSS-022",
+   "kind": "principle",
+   "label": "Hole-wall to hole-wall spacing and registration allowance",
+   "category": "via_geometry"
+  },
+  {
+   "id": "ECSS-023",
+   "kind": "principle",
+   "label": "Double-insulation spacing for critical nets",
+   "category": "reliability"
+  },
+  {
+   "id": "ECSS-024",
+   "kind": "principle",
+   "label": "Interlayer double insulation by three methods",
+   "category": "reliability"
+  },
+  {
+   "id": "ECSS-025",
+   "kind": "principle",
+   "label": "No large floating metal",
+   "category": "emc"
+  },
+  {
+   "id": "ECSS-026",
+   "kind": "principle",
+   "label": "Track temperature and temperature-rise limits",
+   "category": "thermal"
+  },
+  {
+   "id": "ECSS-027",
+   "kind": "principle",
+   "label": "Track ampacity in vacuum: closed-form fit",
+   "category": "thermal"
+  },
+  {
+   "id": "ECSS-028",
+   "kind": "principle",
+   "label": "Ampacity corrections for outer layers and thin boards",
+   "category": "thermal"
+  },
+  {
+   "id": "ECSS-029",
+   "kind": "principle",
+   "label": "Parallel tracks closer than 25 mm share heating",
+   "category": "thermal"
+  },
+  {
+   "id": "ECSS-030",
+   "kind": "principle",
+   "label": "Via current capacity by equivalent copper section",
+   "category": "via_geometry"
+  },
+  {
+   "id": "ECSS-031",
+   "kind": "principle",
+   "label": "Ampacity allowance for copper-anchored short necks",
+   "category": "thermal"
+  },
+  {
+   "id": "ECSS-032",
+   "kind": "principle",
+   "label": "Minimum copper weight for power distribution",
+   "category": "power_integrity"
+  },
+  {
+   "id": "ECSS-033",
+   "kind": "principle",
+   "label": "Redundant vias and minimal layer changes on critical nets",
+   "category": "reliability"
+  },
+  {
+   "id": "ECSS-034",
+   "kind": "principle",
+   "label": "Route controlled-impedance tracks on one layer without vias",
+   "category": "impedance_control"
+  },
+  {
+   "id": "ECSS-036",
+   "kind": "principle",
+   "label": "Constant spacing in differential pairs",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "ECSS-037",
+   "kind": "principle",
+   "label": "Differential pair escape in 1 mm pitch arrays",
+   "category": "differential_pairs"
+  },
+  {
+   "id": "ECSS-041",
+   "kind": "principle",
+   "label": "Shorten high-speed and noise-sensitive routes",
+   "category": "signal_integrity"
+  },
+  {
+   "id": "ECSS-042",
+   "kind": "principle",
+   "label": "Isolate highly sensitive signals by spacing or shielding",
+   "category": "crosstalk"
+  },
+  {
+   "id": "ECSS-044",
+   "kind": "principle",
+   "label": "Surface copper clearance to edges, holes and hardware",
+   "category": "mechanical"
+  },
+  {
+   "id": "ECSS-045",
+   "kind": "principle",
+   "label": "Component spacing and lead clearance",
+   "category": "component_placement"
+  },
+  {
+   "id": "ECSS-046",
+   "kind": "principle",
+   "label": "Component-free strip along board edges",
+   "category": "component_placement"
+  },
+  {
+   "id": "component_edge_distance",
+   "kind": "design_variable",
+   "label": "component_edge_distance"
+  },
+  {
+   "id": "ECSS-047",
+   "kind": "principle",
+   "label": "Pad-to-pad and body-to-pad spacing",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "ECSS-048",
+   "kind": "principle",
+   "label": "Minimum pad-to-via track length for SMT fan-out",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "ECSS-049",
+   "kind": "principle",
+   "label": "Track neck-down and length at soldered pads",
+   "category": "thermal"
+  },
+  {
+   "id": "ECSS-050",
+   "kind": "principle",
+   "label": "Thermal relief between component holes and planes",
+   "category": "thermal"
+  },
+  {
+   "id": "ECSS-051",
+   "kind": "principle",
+   "label": "Land pattern dimensions from component tolerances",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "ECSS-052",
+   "kind": "principle",
+   "label": "Area-array pad diameter by pitch",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "ECSS-053",
+   "kind": "principle",
+   "label": "Flex bend radius relative to thickness",
+   "category": "mechanical"
+  },
+  {
+   "id": "ECSS-054",
+   "kind": "principle",
+   "label": "Keep bends free of vias, corners and terminations",
+   "category": "mechanical"
+  },
+  {
+   "id": "ECSS-055",
+   "kind": "principle",
+   "label": "Flex edge clearance and reinforcement strip",
+   "category": "mechanical"
+  },
+  {
+   "id": "ECSS-056",
+   "kind": "principle",
+   "label": "Flex conductor insulation versus voltage",
+   "category": "reliability"
+  },
+  {
+   "id": "ECSS-057",
+   "kind": "principle",
+   "label": "Annular ring and pad size on flex layers",
+   "category": "via_geometry"
+  },
+  {
+   "id": "ECSS-058",
+   "kind": "principle",
+   "label": "Heat sink edge margins, webs and thickness",
+   "category": "thermal"
+  },
+  {
+   "id": "ECSS-059",
+   "kind": "principle",
+   "label": "Microvia aspect ratio, diameter, span and pad size",
+   "category": "via_geometry"
+  },
+  {
+   "id": "ECSS-060",
+   "kind": "principle",
+   "label": "Microvia-layer dielectric window",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "MIX-001",
+   "kind": "principle",
+   "label": "Smooth same-layer net-crossing penalty",
+   "category": "component_placement"
+  },
+  {
+   "id": "MIX-002",
+   "kind": "principle",
+   "label": "Orientation-aware smooth half-perimeter wirelength",
+   "category": "component_placement"
+  },
+  {
+   "id": "MIX-003",
+   "kind": "principle",
+   "label": "Scheduled multi-objective placement cost",
+   "category": "component_placement"
+  },
+  {
+   "id": "MIX-004",
+   "kind": "principle",
+   "label": "Routed pin-pair fraction as routability criterion",
+   "category": "component_placement"
+  },
+  {
+   "id": "MIX-005",
+   "kind": "principle",
+   "label": "Bin-based component density equalisation",
+   "category": "component_placement"
+  },
+  {
+   "id": "MIX-006",
+   "kind": "principle",
+   "label": "Max-margin separation of net convex hulls",
+   "category": "component_placement"
+  },
+  {
+   "id": "MIX-007",
+   "kind": "principle",
+   "label": "Spectral seed placement from the netlist graph",
+   "category": "component_placement"
+  },
+  {
+   "id": "MIX-008",
+   "kind": "principle",
+   "label": "Disjunctive non-overlap of rotatable rectangles",
+   "category": "component_placement"
+  },
+  {
+   "id": "MIX-009",
+   "kind": "principle",
+   "label": "Total half-perimeter wirelength plus net-length spread",
+   "category": "component_placement"
+  },
+  {
+   "id": "MIX-010",
+   "kind": "principle",
+   "label": "Component-centric reward: passives near their supply pin without overlap",
+   "category": "component_placement"
+  },
+  {
+   "id": "MIX-011",
+   "kind": "principle",
+   "label": "Passive-to-nearest-pin total wirelength",
+   "category": "component_placement"
+  },
+  {
+   "id": "MIX-012",
+   "kind": "principle",
+   "label": "Fewest decoupling capacitors that meet target impedance",
+   "category": "decoupling"
+  },
+  {
+   "id": "MIX-013",
+   "kind": "principle",
+   "label": "Step reward from frequency points brought under target impedance",
+   "category": "decoupling"
+  },
+  {
+   "id": "MIX-014",
+   "kind": "principle",
+   "label": "Pick capacitor whose resonance matches the worst impedance peak",
+   "category": "decoupling"
+  },
+  {
+   "id": "MIX-015",
+   "kind": "principle",
+   "label": "Crystal load capacitance including board stray",
+   "category": "parasitics"
+  },
+  {
+   "id": "MIX-016",
+   "kind": "principle",
+   "label": "Oscillator gain margin of at least five",
+   "category": "parasitics"
+  },
+  {
+   "id": "MIX-017",
+   "kind": "principle",
+   "label": "Frequency error from stray-capacitance variation",
+   "category": "parasitics"
+  },
+  {
+   "id": "MIX-018",
+   "kind": "principle",
+   "label": "Crystal and load capacitors close to the oscillator pins, symmetric",
+   "category": "component_placement"
+  },
+  {
+   "id": "MIX-019",
+   "kind": "principle",
+   "label": "Grounded guard ring around the crystal circuit",
+   "category": "emc"
+  },
+  {
+   "id": "MIX-020",
+   "kind": "principle",
+   "label": "Dedicated local ground area under the oscillator",
+   "category": "grounding_return_paths"
+  },
+  {
+   "id": "MIX-021",
+   "kind": "principle",
+   "label": "One 100 nF capacitor per VDD pin plus one bulk capacitor",
+   "category": "decoupling"
+  },
+  {
+   "id": "MIX-022",
+   "kind": "principle",
+   "label": "Core regulator output capacitors with bounded ESR",
+   "category": "power_integrity"
+  },
+  {
+   "id": "MIX-023",
+   "kind": "principle",
+   "label": "Memory bus trace length limit before termination",
+   "category": "trace_routing"
+  },
+  {
+   "id": "MIX-024",
+   "kind": "principle",
+   "label": "Memory bus length matching to the clock",
+   "category": "timing"
+  },
+  {
+   "id": "MIX-026",
+   "kind": "principle",
+   "label": "Isolate memory clock and address lanes from data",
+   "category": "crosstalk"
+  },
+  {
+   "id": "MIX-027",
+   "kind": "principle",
+   "label": "Ground plane adjacent to power plane and to each high-speed layer",
+   "category": "layer_stackup"
+  },
+  {
+   "id": "MIX-028",
+   "kind": "principle",
+   "label": "Tracks that fit between BGA pads",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "MIX-031",
+   "kind": "principle",
+   "label": "Two-inch boundary between lumped and transmission-line traces",
+   "category": "transmission_lines"
+  },
+  {
+   "id": "MIX-048",
+   "kind": "principle",
+   "label": "Path delay as the sum of track, via and die delays",
+   "category": "timing"
+  },
+  {
+   "id": "MIX-049",
+   "kind": "principle",
+   "label": "Minimum annular ring on pads and vias",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "MIX-050",
+   "kind": "principle",
+   "label": "Solder mask web and mask-to-copper clearance",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "MIX-051",
+   "kind": "principle",
+   "label": "Copper and component clearance to the board edge",
+   "category": "mechanical"
+  },
+  {
+   "id": "MIX-052",
+   "kind": "principle",
+   "label": "Minimum web between drilled holes",
+   "category": "manufacturing_assembly"
+  },
+  {
+   "id": "MIX-053",
+   "kind": "principle",
+   "label": "Creepage distance between nets at different potential",
+   "category": "reliability"
+  },
+  {
+   "id": "MIX-054",
+   "kind": "principle",
+   "label": "Thermal relief spokes for solderability",
+   "category": "thermal"
+  },
+  {
+   "id": "MIX-055",
+   "kind": "principle",
+   "label": "Courtyard clearance between footprints",
+   "category": "component_placement"
+  }
+ ],
+ "edges": [
+  {
+   "source": "trace_width",
+   "target": "TL-001",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "TL-001",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "trace_thickness",
+   "target": "TL-001",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "dielectric_constant",
+   "target": "TL-001",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TL-001",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "TL-002",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "TL-002",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "trace_thickness",
+   "target": "TL-002",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "dielectric_constant",
+   "target": "TL-002",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TL-002",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-002",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "TL-003",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TL-003",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-003",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "TL-003",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "TL-003",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TL-004",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "trace_width",
+   "target": "TL-004",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "TL-004",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TL-004",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-004",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "TL-004",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "TL-004",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TL-005",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "trace_width",
+   "target": "TL-005",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "TL-005",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TL-005",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-005",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "TL-005",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "TL-005",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "trace_length",
+   "target": "TL-006",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "dielectric_constant",
+   "target": "TL-006",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-006",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-006",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "TL-007",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "dielectric_constant",
+   "target": "TL-007",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-007",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-007",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "TL-008",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-008",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-008",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "TL-009",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-009",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-009",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "TL-009",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "TL-009",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-006",
+   "target": "TL-009",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-007",
+   "target": "TL-009",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "trace_width",
+   "target": "TL-010",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "TL-010",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "dielectric_constant",
+   "target": "TL-010",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TL-010",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-010",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "TL-010",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "TL-010",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "via_count",
+   "target": "TL-011",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "TL-011",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-011",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-011",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "TL-011",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "TL-011",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-006",
+   "target": "TL-011",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-007",
+   "target": "TL-011",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "via_count",
+   "target": "TL-012",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_width",
+   "target": "TL-012",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TL-012",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-012",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "TL-012",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "TL-012",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-006",
+   "target": "TL-012",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-007",
+   "target": "TL-012",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "stub_length",
+   "target": "TL-013",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "TL-013",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-013",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "TL-013",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "TL-013",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-006",
+   "target": "TL-013",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-007",
+   "target": "TL-013",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "trace_width",
+   "target": "TL-014",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TL-014",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "TL-014",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "TL-014",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "component_distance",
+   "target": "TL-015",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "stub_length",
+   "target": "TL-015",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-015",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "TL-015",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "TL-015",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "stub_length",
+   "target": "TL-016",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-016",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-016",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "TL-016",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "TL-016",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "component_distance",
+   "target": "TL-017",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-017",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "TL-017",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "TL-017",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TL-018",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TL-018",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TL-019",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "TL-019",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-019",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "TL-020",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_width",
+   "target": "TL-020",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-020",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-020",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "parallel_run_length",
+   "target": "TL-021",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "TL-021",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-021",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TL-022",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "parallel_run_length",
+   "target": "TL-022",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-022",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "parallel_run_length",
+   "target": "TL-023",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-023",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TL-024",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TL-024",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TL-025",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TL-025",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-025",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TL-026",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TL-026",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-026",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "length_mismatch",
+   "target": "TL-027",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-027",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-027",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "length_mismatch",
+   "target": "TL-028",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-028",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "length_mismatch",
+   "target": "TL-029",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-029",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-029",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "TL-030",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TL-030",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "TL-030",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TL-030",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-030",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-004",
+   "target": "TL-030",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-005",
+   "target": "TL-030",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "trace_length",
+   "target": "TL-031",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "TL-031",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-031",
+   "target": "ac_loss",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-031",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-031",
+   "target": "wirelength",
+   "relation": "affects"
+  },
+  {
+   "source": "length_mismatch",
+   "target": "TL-032",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-032",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-032",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TL-033",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "length_mismatch",
+   "target": "TL-033",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-033",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-033",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-033",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "bend_angle",
+   "target": "TL-034",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TL-034",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-034",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-034",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "TL-035",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "loop_area",
+   "target": "TL-035",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-035",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-035",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-035",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-035",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "TL-036",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "edge_clearance",
+   "target": "TL-036",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TL-036",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-036",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "edge_clearance",
+   "target": "TL-037",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TL-037",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-037",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "TL-038",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "TL-038",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-038",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-038",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-038",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "TL-039",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "loop_area",
+   "target": "TL-039",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-039",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-039",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-039",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-039",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "TL-040",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "TL-040",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TL-040",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-040",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "stub_length",
+   "target": "TL-041",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_length",
+   "target": "TL-041",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-041",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-041",
+   "target": "ac_loss",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-041",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "stub_length",
+   "target": "TL-042",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-042",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-042",
+   "target": "ac_loss",
+   "relation": "affects"
+  },
+  {
+   "source": "antipad_size",
+   "target": "TL-043",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "pad_size",
+   "target": "TL-043",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-043",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-043",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-043",
+   "target": "ac_loss",
+   "relation": "affects"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "TL-044",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "loop_area",
+   "target": "TL-044",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-044",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-044",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-044",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "TL-045",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-045",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-045",
+   "target": "ac_loss",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "TL-046",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "length_mismatch",
+   "target": "TL-046",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-046",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-046",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-046",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "TL-047",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "TL-047",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-047",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-047",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "TL-048",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "TL-048",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "pad_size",
+   "target": "TL-048",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-048",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-048",
+   "target": "ac_loss",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-048",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "bend_angle",
+   "target": "TL-049",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TL-049",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-049",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-049",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TL-050",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "bend_angle",
+   "target": "TL-050",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TL-050",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-050",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-050",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "stub_length",
+   "target": "TL-051",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-051",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-051",
+   "target": "ac_loss",
+   "relation": "affects"
+  },
+  {
+   "source": "stub_length",
+   "target": "TL-052",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_count",
+   "target": "TL-052",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-052",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-052",
+   "target": "ac_loss",
+   "relation": "affects"
+  },
+  {
+   "source": "length_mismatch",
+   "target": "TL-053",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-053",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-053",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "length_mismatch",
+   "target": "TL-054",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_count",
+   "target": "TL-054",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-054",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "length_mismatch",
+   "target": "TL-055",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-055",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-006",
+   "target": "TL-055",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-007",
+   "target": "TL-055",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "trace_length",
+   "target": "TL-056",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_count",
+   "target": "TL-056",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-056",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-056",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "TL-057",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_count",
+   "target": "TL-057",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-057",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-057",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "TL-058",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "TL-058",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-058",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-058",
+   "target": "wirelength",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "TL-059",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_width",
+   "target": "TL-059",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_count",
+   "target": "TL-059",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TL-059",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-059",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "TL-060",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "TL-060",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TL-060",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-060",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-060",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "TL-061",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "TL-061",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TL-061",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-061",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "TL-062",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "stub_length",
+   "target": "TL-062",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TL-062",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-062",
+   "target": "ac_loss",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-062",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "TL-063",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "edge_clearance",
+   "target": "TL-063",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TL-063",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-063",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-063",
+   "target": "oscillator_stability",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "TL-064",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TL-064",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-064",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "EMC-001",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-001",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-001",
+   "target": "wirelength",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-008",
+   "target": "EMC-001",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "trace_length",
+   "target": "EMC-002",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-002",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "EMC-003",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_width",
+   "target": "EMC-003",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-003",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-003",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-003",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "EMC-005",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_count",
+   "target": "EMC-005",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "EMC-005",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-005",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-005",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "EMC-007",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-007",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-007",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-007",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-007",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "EMC-008",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-008",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-008",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-008",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-009",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-009",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-009",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-009",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-009",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-010",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-010",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "rise_time",
+   "target": "EMC-010",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-010",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-010",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-011",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-011",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "EMC-011",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-011",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-011",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-011",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "parallel_run_length",
+   "target": "EMC-012",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-012",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-012",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-012",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-012",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-013",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "board_area",
+   "target": "EMC-013",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-013",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-013",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-014",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-014",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-014",
+   "target": "oscillator_stability",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-014",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-014",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "EMC-015",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "EMC-015",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-015",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-015",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-015",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "parallel_run_length",
+   "target": "EMC-016",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "EMC-016",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-016",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "EMC-017",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-017",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-017",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-018",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-018",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-018",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-018",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-018",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-019",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_width",
+   "target": "EMC-019",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "copper_area",
+   "target": "EMC-019",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-019",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-019",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-019",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-020",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-021",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "rise_time",
+   "target": "EMC-021",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-021",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "rise_time",
+   "target": "EMC-022",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-022",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "EMC-023",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-023",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "layer_count",
+   "target": "EMC-023",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "EMC-023",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-023",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-023",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-023",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "EMC-024",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-024",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-024",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-024",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-025",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-025",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-025",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-025",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-025",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "EMC-026",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-026",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-026",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-026",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-027",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-028",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "EMC-028",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_width",
+   "target": "EMC-028",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-028",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-028",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-028",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "EMC-029",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-029",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-029",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-029",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-029",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-008",
+   "target": "EMC-029",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-030",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-030",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-030",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-030",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-031",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-031",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-031",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-031",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-031",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "EMC-032",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-032",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-032",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-032",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "EMC-033",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "parallel_run_length",
+   "target": "EMC-033",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-033",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-033",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-034",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "copper_area",
+   "target": "EMC-034",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "EMC-034",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-034",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "EMC-035",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "copper_area",
+   "target": "EMC-035",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-035",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-035",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-037",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-037",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-037",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-037",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-037",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "EMC-038",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_length",
+   "target": "EMC-038",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-038",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-038",
+   "target": "dc_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-038",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-038",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-040",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-041",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-041",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-041",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "EMC-042",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "layer_count",
+   "target": "EMC-042",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-042",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-042",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-042",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-043",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-043",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-043",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-044",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-044",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-044",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-044",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "EMC-045",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_width",
+   "target": "EMC-045",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "EMC-045",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-045",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-045",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "EMC-046",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "EMC-046",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "dielectric_constant",
+   "target": "EMC-046",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-046",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-046",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-046",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "EMC-046",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "EMC-046",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "copper_area",
+   "target": "EMC-047",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "EMC-047",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "dielectric_constant",
+   "target": "EMC-047",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-047",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "via_length",
+   "target": "EMC-048",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_diameter",
+   "target": "EMC-048",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_count",
+   "target": "EMC-048",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-048",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-048",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "antipad_size",
+   "target": "EMC-049",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "pad_size",
+   "target": "EMC-049",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_count",
+   "target": "EMC-049",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-049",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-049",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-049",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "EMC-050",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "EMC-050",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-050",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-050",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-050",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-051",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-051",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "EMC-051",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-051",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-051",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-051",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-052",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "decap_count",
+   "target": "EMC-052",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-052",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-052",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "EMC-056",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_count",
+   "target": "EMC-056",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-056",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-056",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-056",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-056",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-059",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-059",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_width",
+   "target": "EMC-059",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-059",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-059",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-059",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "EMC-060",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "loop_area",
+   "target": "EMC-060",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-060",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-060",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "EMC-061",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "EMC-061",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_width",
+   "target": "EMC-061",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-061",
+   "target": "oscillator_stability",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "EMC-062",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "EMC-062",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "EMC-062",
+   "target": "oscillator_stability",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-062",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "EMC-063",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "EMC-063",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "EMC-063",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "EMC-063",
+   "target": "oscillator_stability",
+   "relation": "affects"
+  },
+  {
+   "source": "decap_count",
+   "target": "AMD-001",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "AMD-001",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "AMD-001",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "AMD-001",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-001",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-002",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-002",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-001",
+   "target": "AMD-002",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "AMD-003",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-003",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "decap_count",
+   "target": "AMD-004",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "AMD-004",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-004",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-004",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "decap_count",
+   "target": "AMD-005",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "board_area",
+   "target": "AMD-005",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-005",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-005",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-006",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "AMD-007",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "loop_area",
+   "target": "AMD-007",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "board_area",
+   "target": "AMD-007",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-007",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-007",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "decap_count",
+   "target": "AMD-008",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "AMD-008",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-008",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "via_length",
+   "target": "AMD-009",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "loop_area",
+   "target": "AMD-009",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-009",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-009",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-048",
+   "target": "AMD-009",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "AMD-010",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-010",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-001",
+   "target": "AMD-010",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "component_distance",
+   "target": "AMD-011",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "AMD-011",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-011",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-011",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-009",
+   "target": "AMD-011",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-008",
+   "target": "AMD-011",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "component_distance",
+   "target": "AMD-012",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-012",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-012",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "AMD-013",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-013",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-013",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "AMD-014",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "AMD-014",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-014",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "decap_count",
+   "target": "AMD-015",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "component_distance",
+   "target": "AMD-015",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-015",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "AMD-016",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_width",
+   "target": "AMD-016",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "loop_area",
+   "target": "AMD-016",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-016",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-016",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "AMD-017",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_count",
+   "target": "AMD-017",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "AMD-017",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-017",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "EMC-048",
+   "target": "AMD-017",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "via_count",
+   "target": "AMD-018",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "decap_count",
+   "target": "AMD-018",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-018",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-018",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "AMD-019",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "AMD-019",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_length",
+   "target": "AMD-019",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "AMD-019",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-019",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-019",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "AMD-020",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-020",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-020",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-020",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "AMD-021",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "AMD-021",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-021",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "via_length",
+   "target": "AMD-023",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-023",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-023",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "via_length",
+   "target": "AMD-024",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "loop_area",
+   "target": "AMD-024",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-024",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-024",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "AMD-025",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-025",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-025",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-029",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-029",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "stub_length",
+   "target": "AMD-031",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "AMD-031",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-031",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-031",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "stub_length",
+   "target": "AMD-032",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-032",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "AMD-036",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "dielectric_constant",
+   "target": "AMD-036",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-036",
+   "target": "ac_loss",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-036",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "AMD-037",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_length",
+   "target": "AMD-037",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-037",
+   "target": "ac_loss",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-037",
+   "target": "dc_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-037",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "AMD-037",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "AMD-037",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "trace_width",
+   "target": "AMD-038",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "AMD-038",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-038",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-038",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "AMD-039",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "AMD-039",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "AMD-039",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-039",
+   "target": "ac_loss",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-039",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-004",
+   "target": "AMD-039",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-005",
+   "target": "AMD-039",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "length_mismatch",
+   "target": "AMD-040",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_length",
+   "target": "AMD-040",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "AMD-040",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-040",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "AMD-041",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_count",
+   "target": "AMD-041",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-041",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-041",
+   "target": "ac_loss",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-041",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "stub_length",
+   "target": "AMD-042",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "AMD-042",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-042",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-042",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "length_mismatch",
+   "target": "AMD-044",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-044",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-044",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "AMD-045",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-045",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-045",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-045",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "AMD-046",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "pad_size",
+   "target": "AMD-046",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "AMD-046",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-046",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "AMD-046",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "AMD-046",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "via_diameter",
+   "target": "AMD-047",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "antipad_size",
+   "target": "AMD-047",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "pad_size",
+   "target": "AMD-047",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "via_count",
+   "target": "AMD-047",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "AMD-047",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-047",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-047",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-050",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-050",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "AMD-050",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "AMD-050",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "pad_size",
+   "target": "AMD-051",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "antipad_size",
+   "target": "AMD-051",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "AMD-051",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "AMD-052",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "AMD-052",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-052",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-052",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-052",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "TH-001",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_count",
+   "target": "TH-001",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-001",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-001",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "board_area",
+   "target": "TH-002",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "copper_area",
+   "target": "TH-002",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-002",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-002",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "board_area",
+   "target": "TH-003",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "copper_area",
+   "target": "TH-003",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-003",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-003",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "via_diameter",
+   "target": "TH-004",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_length",
+   "target": "TH-004",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-004",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-004",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "TH-005",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-005",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-005",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-004",
+   "target": "TH-005",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "copper_area",
+   "target": "TH-006",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_thickness",
+   "target": "TH-006",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_width",
+   "target": "TH-006",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-006",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-006",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_thickness",
+   "target": "TH-007",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-007",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-007",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-007",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "TH-008",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "copper_area",
+   "target": "TH-008",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-008",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-008",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "TH-009",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "copper_area",
+   "target": "TH-009",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-009",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-009",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "board_area",
+   "target": "TH-010",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "copper_area",
+   "target": "TH-010",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-010",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-010",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "TH-011",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-011",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-011",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-004",
+   "target": "TH-011",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "component_distance",
+   "target": "TH-012",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-012",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-012",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "TH-013",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_count",
+   "target": "TH-013",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "TH-013",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-013",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-013",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-004",
+   "target": "TH-013",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TH-006",
+   "target": "TH-013",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TH-009",
+   "target": "TH-013",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TH-010",
+   "target": "TH-013",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "board_area",
+   "target": "TH-014",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TH-014",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-014",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "board_area",
+   "target": "TH-015",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TH-015",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-015",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "layer_count",
+   "target": "TH-016",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "copper_area",
+   "target": "TH-016",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "TH-016",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-016",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-016",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-016",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "TH-017",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "board_area",
+   "target": "TH-017",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-017",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-017",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "TH-018",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-018",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-018",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-010",
+   "target": "TH-018",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TH-019",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-019",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-020",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "TH-021",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "pad_size",
+   "target": "TH-021",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "solder_mask_opening",
+   "target": "TH-021",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TH-021",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-021",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-021",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "TH-022",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-022",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-022",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-022",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "via_diameter",
+   "target": "TH-023",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-023",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-023",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "solder_mask_opening",
+   "target": "TH-024",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-024",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-024",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "TH-025",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "TH-025",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-025",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-025",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "TH-026",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TH-026",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-026",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "TH-027",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TH-027",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-027",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-027",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "solder_mask_opening",
+   "target": "TH-028",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-028",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "TH-029",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-029",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "TH-030",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TH-030",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-030",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TH-031",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-031",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "TH-032",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TH-032",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-032",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "TH-033",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-033",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "TH-034",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-034",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "TH-035",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TH-035",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-035",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "TH-036",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "TH-036",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "edge_clearance",
+   "target": "TH-037",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-037",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-037",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "TH-043",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_width",
+   "target": "TH-043",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_length",
+   "target": "TH-043",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_count",
+   "target": "TH-043",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-043",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-043",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-043",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "TH-044",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_diameter",
+   "target": "TH-044",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-044",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-044",
+   "target": "dc_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-044",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "TH-045",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_length",
+   "target": "TH-045",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-045",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-045",
+   "target": "dc_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "loop_area",
+   "target": "TH-046",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TH-046",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "TH-046",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-046",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-046",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "TH-047",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_count",
+   "target": "TH-047",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-047",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-047",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "TH-051",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_width",
+   "target": "TH-051",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "component_distance",
+   "target": "TH-051",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-051",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-051",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TH-052",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "loop_area",
+   "target": "TH-052",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-052",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-052",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "TH-053",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "TH-053",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-053",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-053",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-053",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "TH-054",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "stub_length",
+   "target": "TH-054",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_count",
+   "target": "TH-054",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "TH-054",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-054",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "TH-055",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "TH-055",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-055",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-055",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-055",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "stub_length",
+   "target": "TH-056",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-056",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-056",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "TH-057",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "parallel_run_length",
+   "target": "TH-057",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-057",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-057",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "bend_angle",
+   "target": "TH-058",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-058",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-058",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-058",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "TH-059",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "stub_length",
+   "target": "TH-059",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-059",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-059",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "TH-060",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "TH-060",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "TH-060",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "TH-060",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-060",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-060",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "via_diameter",
+   "target": "TH-061",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_count",
+   "target": "TH-061",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "antipad_size",
+   "target": "TH-061",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-061",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-061",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "TH-062",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "TH-062",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "TH-062",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "ECSS-001",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "ECSS-001",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_thickness",
+   "target": "ECSS-001",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "ECSS-001",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-001",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-001",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "ECSS-002",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "ECSS-002",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-002",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-002",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-002",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "ECSS-003",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "ECSS-003",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-003",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-003",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-003",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "ECSS-004",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "bend_angle",
+   "target": "ECSS-004",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "ECSS-004",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "ECSS-005",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-005",
+   "target": "drill_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-005",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "ECSS-006",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-006",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-006",
+   "target": "drill_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "ECSS-007",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-007",
+   "target": "drill_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-007",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "ECSS-008",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-008",
+   "target": "fatigue_life",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-008",
+   "target": "mechanical_stress",
+   "relation": "affects"
+  },
+  {
+   "source": "via_diameter",
+   "target": "ECSS-009",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_length",
+   "target": "ECSS-009",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "board_thickness",
+   "target": "ECSS-009",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "ECSS-009",
+   "target": "drill_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-009",
+   "target": "fatigue_life",
+   "relation": "affects"
+  },
+  {
+   "source": "board_thickness",
+   "target": "ECSS-010",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "layer_count",
+   "target": "ECSS-010",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "ECSS-010",
+   "target": "fatigue_life",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-010",
+   "target": "drill_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-010",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "ECSS-011",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "trace_thickness",
+   "target": "ECSS-011",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "ECSS-011",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "ECSS-011",
+   "target": "mechanical_stress",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-011",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "ECSS-012",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-012",
+   "target": "mechanical_stress",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-012",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-012",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "ECSS-013",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-013",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-013",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "ECSS-014",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-014",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_thickness",
+   "target": "ECSS-015",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-015",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-015",
+   "target": "dc_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-015",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "ECSS-016",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "ECSS-016",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "ECSS-016",
+   "target": "dc_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-016",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-016",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-016",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "ECSS-017",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "ECSS-017",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-017",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-017",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "ECSS-018",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-018",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "ECSS-019",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-019",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "ECSS-020",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-020",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "antipad_size",
+   "target": "ECSS-021",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "edge_clearance",
+   "target": "ECSS-021",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-021",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-021",
+   "target": "drill_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "antipad_size",
+   "target": "ECSS-022",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-022",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-022",
+   "target": "drill_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-022",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "ECSS-023",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "antipad_size",
+   "target": "ECSS-023",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-023",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "ECSS-024",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-024",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "ECSS-025",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "ECSS-025",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "ECSS-026",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_thickness",
+   "target": "ECSS-026",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-026",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-026",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "ECSS-027",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_thickness",
+   "target": "ECSS-027",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-027",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-027",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-027",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "ECSS-028",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-028",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-028",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-027",
+   "target": "ECSS-028",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "ECSS-029",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_width",
+   "target": "ECSS-029",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-029",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-029",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "ECSS-030",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_diameter",
+   "target": "ECSS-030",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-030",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-030",
+   "target": "dc_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-030",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "ECSS-031",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_width",
+   "target": "ECSS-031",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "ECSS-031",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-031",
+   "target": "junction_temperature",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-027",
+   "target": "ECSS-031",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "trace_thickness",
+   "target": "ECSS-032",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-032",
+   "target": "dc_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-032",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-032",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "ECSS-033",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-033",
+   "target": "fatigue_life",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-033",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "ECSS-034",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "ECSS-034",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-034",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "ECSS-036",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "ECSS-036",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-036",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-036",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "ECSS-037",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "ECSS-037",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "ECSS-037",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-037",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-037",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "ECSS-041",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "ECSS-041",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "ECSS-041",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-041",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-041",
+   "target": "wirelength",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "ECSS-042",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "parallel_run_length",
+   "target": "ECSS-042",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_count",
+   "target": "ECSS-042",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-042",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-042",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-042",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "edge_clearance",
+   "target": "ECSS-044",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-044",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-044",
+   "target": "mechanical_stress",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "ECSS-045",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-045",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-045",
+   "target": "mechanical_stress",
+   "relation": "affects"
+  },
+  {
+   "source": "component_edge_distance",
+   "target": "ECSS-046",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-046",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "ECSS-047",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "ECSS-047",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-047",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-047",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "ECSS-048",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_width",
+   "target": "ECSS-048",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "ECSS-048",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "ECSS-049",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "ECSS-049",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-049",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-049",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "ECSS-050",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "ECSS-050",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-050",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-050",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "ECSS-051",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-051",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-051",
+   "target": "fatigue_life",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "ECSS-052",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-052",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-052",
+   "target": "fatigue_life",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-052",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "board_thickness",
+   "target": "ECSS-053",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "ECSS-053",
+   "target": "mechanical_stress",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-053",
+   "target": "fatigue_life",
+   "relation": "affects"
+  },
+  {
+   "source": "bend_angle",
+   "target": "ECSS-054",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_count",
+   "target": "ECSS-054",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "ECSS-054",
+   "target": "mechanical_stress",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-054",
+   "target": "fatigue_life",
+   "relation": "affects"
+  },
+  {
+   "source": "edge_clearance",
+   "target": "ECSS-055",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-055",
+   "target": "mechanical_stress",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "ECSS-056",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "ECSS-056",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-056",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "ECSS-057",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-057",
+   "target": "drill_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-057",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "edge_clearance",
+   "target": "ECSS-058",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "trace_thickness",
+   "target": "ECSS-058",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "ECSS-058",
+   "target": "mechanical_stress",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-058",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-058",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "via_diameter",
+   "target": "ECSS-059",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_length",
+   "target": "ECSS-059",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "pad_size",
+   "target": "ECSS-059",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "ECSS-059",
+   "target": "fatigue_life",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-059",
+   "target": "drill_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "ECSS-060",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "ECSS-060",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "ECSS-060",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-001",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_count",
+   "target": "MIX-001",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-001",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-001",
+   "target": "wirelength",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-002",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "MIX-002",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-002",
+   "target": "wirelength",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-002",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-002",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-003",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "MIX-003",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "MIX-003",
+   "target": "wirelength",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-003",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-004",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_count",
+   "target": "MIX-004",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-004",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-004",
+   "target": "wirelength",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "MIX-005",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "MIX-005",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-005",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "MIX-006",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-006",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-006",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-006",
+   "target": "wirelength",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-007",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-007",
+   "target": "wirelength",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-007",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "MIX-008",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "MIX-008",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-008",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-009",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-009",
+   "target": "wirelength",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-009",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "MIX-010",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-010",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-010",
+   "target": "wirelength",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-010",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-010",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-011",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "MIX-011",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-011",
+   "target": "wirelength",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-011",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "decap_count",
+   "target": "MIX-012",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-012",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-012",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-001",
+   "target": "MIX-012",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "decap_count",
+   "target": "MIX-013",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-013",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-013",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "decap_count",
+   "target": "MIX-014",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "MIX-014",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "AMD-009",
+   "target": "MIX-014",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-015",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "component_distance",
+   "target": "MIX-015",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-015",
+   "target": "oscillator_stability",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "MIX-016",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-016",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-016",
+   "target": "oscillator_stability",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-017",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-017",
+   "target": "oscillator_stability",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "MIX-018",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-018",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "length_mismatch",
+   "target": "MIX-018",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-018",
+   "target": "oscillator_stability",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-018",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "MIX-019",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "MIX-019",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "MIX-019",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-019",
+   "target": "oscillator_stability",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-019",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "MIX-020",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "copper_area",
+   "target": "MIX-020",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "MIX-020",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-020",
+   "target": "oscillator_stability",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-020",
+   "target": "common_mode_noise",
+   "relation": "affects"
+  },
+  {
+   "source": "decap_count",
+   "target": "MIX-021",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "component_distance",
+   "target": "MIX-021",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-021",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-021",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-021",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "decap_count",
+   "target": "MIX-022",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "component_distance",
+   "target": "MIX-022",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-022",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-022",
+   "target": "voltage_drop",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-023",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "stub_length",
+   "target": "MIX-023",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-023",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-023",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "length_mismatch",
+   "target": "MIX-024",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-024",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-024",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "MIX-026",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_count",
+   "target": "MIX-026",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-026",
+   "target": "crosstalk",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-026",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "layer_count",
+   "target": "MIX-027",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "plane_continuity",
+   "target": "MIX-027",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "dielectric_height",
+   "target": "MIX-027",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-027",
+   "target": "radiated_emission",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-027",
+   "target": "pdn_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-027",
+   "target": "loop_inductance",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-027",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_width",
+   "target": "MIX-028",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "MIX-028",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "layer_count",
+   "target": "MIX-028",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "MIX-028",
+   "target": "routability",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-028",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-031",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-031",
+   "target": "reflection",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-031",
+   "target": "characteristic_impedance",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-001",
+   "target": "MIX-031",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "TL-002",
+   "target": "MIX-031",
+   "relation": "provides_input_to"
+  },
+  {
+   "source": "length_mismatch",
+   "target": "MIX-048",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_length",
+   "target": "MIX-048",
+   "relation": "constrained_by",
+   "direction": "fix"
+  },
+  {
+   "source": "MIX-048",
+   "target": "propagation_delay",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-048",
+   "target": "skew",
+   "relation": "affects"
+  },
+  {
+   "source": "pad_size",
+   "target": "MIX-049",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "via_diameter",
+   "target": "MIX-049",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "MIX-049",
+   "target": "drill_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-049",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "solder_mask_opening",
+   "target": "MIX-050",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "MIX-050",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "MIX-050",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "edge_clearance",
+   "target": "MIX-051",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "component_edge_distance",
+   "target": "MIX-051",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "MIX-051",
+   "target": "mechanical_stress",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-051",
+   "target": "fabrication_cost",
+   "relation": "affects"
+  },
+  {
+   "source": "via_count",
+   "target": "MIX-052",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "via_diameter",
+   "target": "MIX-052",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "MIX-052",
+   "target": "drill_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-052",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "trace_spacing",
+   "target": "MIX-053",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "component_distance",
+   "target": "MIX-053",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "board_area",
+   "target": "MIX-053",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "MIX-053",
+   "target": "insulation_breakdown",
+   "relation": "affects"
+  },
+  {
+   "source": "copper_area",
+   "target": "MIX-054",
+   "relation": "constrained_by",
+   "direction": "decrease"
+  },
+  {
+   "source": "trace_width",
+   "target": "MIX-054",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "MIX-054",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-054",
+   "target": "thermal_resistance",
+   "relation": "affects"
+  },
+  {
+   "source": "MIX-054",
+   "target": "current_capacity",
+   "relation": "affects"
+  },
+  {
+   "source": "component_distance",
+   "target": "MIX-055",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "board_area",
+   "target": "MIX-055",
+   "relation": "constrained_by",
+   "direction": "increase"
+  },
+  {
+   "source": "MIX-055",
+   "target": "solder_yield",
+   "relation": "affects"
+  },
+  {
+   "source": "TL-018",
+   "target": "TL-021",
+   "relation": "conflicts_with",
+   "variable": "trace_spacing"
+  },
+  {
+   "source": "TL-018",
+   "target": "ECSS-041",
+   "relation": "conflicts_with",
+   "variable": "trace_length"
+  },
+  {
+   "source": "TL-024",
+   "target": "MIX-002",
+   "relation": "conflicts_with",
+   "variable": "trace_spacing"
+  },
+  {
+   "source": "TL-019",
+   "target": "MIX-005",
+   "relation": "conflicts_with",
+   "variable": "trace_spacing"
+  },
+  {
+   "source": "TL-018",
+   "target": "TL-019",
+   "relation": "conflicts_with",
+   "variable": "trace_spacing"
+  },
+  {
+   "source": "TL-062",
+   "target": "AMD-042",
+   "relation": "conflicts_with",
+   "variable": "layer_choice"
+  },
+  {
+   "source": "TL-039",
+   "target": "TL-045",
+   "relation": "conflicts_with",
+   "variable": "via_count"
+  },
+  {
+   "source": "TL-039",
+   "target": "TL-044",
+   "relation": "conflicts_with",
+   "variable": "via_count"
+  },
+  {
+   "source": "AMD-017",
+   "target": "TL-044",
+   "relation": "conflicts_with",
+   "variable": "via_count"
+  },
+  {
+   "source": "TL-043",
+   "target": "TL-044",
+   "relation": "conflicts_with",
+   "variable": "antipad_size"
+  },
+  {
+   "source": "TL-043",
+   "target": "TH-061",
+   "relation": "conflicts_with",
+   "variable": "antipad_size"
+  },
+  {
+   "source": "TH-023",
+   "target": "TH-004",
+   "relation": "conflicts_with",
+   "variable": "via_diameter"
+  },
+  {
+   "source": "TH-023",
+   "target": "TH-061",
+   "relation": "conflicts_with",
+   "variable": "via_diameter"
+  },
+  {
+   "source": "TH-023",
+   "target": "ECSS-009",
+   "relation": "conflicts_with",
+   "variable": "via_diameter"
+  },
+  {
+   "source": "AMD-024",
+   "target": "ECSS-009",
+   "relation": "conflicts_with",
+   "variable": "via_length"
+  },
+  {
+   "source": "EMC-029",
+   "target": "TH-007",
+   "relation": "conflicts_with",
+   "variable": "copper_area"
+  },
+  {
+   "source": "EMC-029",
+   "target": "TH-051",
+   "relation": "conflicts_with",
+   "variable": "copper_area"
+  },
+  {
+   "source": "TH-003",
+   "target": "TL-060",
+   "relation": "conflicts_with",
+   "variable": "board_area"
+  },
+  {
+   "source": "TH-012",
+   "target": "EMC-011",
+   "relation": "conflicts_with",
+   "variable": "component_distance"
+  },
+  {
+   "source": "TH-012",
+   "target": "MIX-002",
+   "relation": "conflicts_with",
+   "variable": "component_distance"
+  },
+  {
+   "source": "EMC-041",
+   "target": "EMC-028",
+   "relation": "conflicts_with",
+   "variable": "component_distance"
+  },
+  {
+   "source": "EMC-035",
+   "target": "EMC-005",
+   "relation": "conflicts_with",
+   "variable": "plane_continuity"
+  },
+  {
+   "source": "EMC-007",
+   "target": "TL-035",
+   "relation": "conflicts_with",
+   "variable": "plane_continuity"
+  },
+  {
+   "source": "ECSS-016",
+   "target": "TL-035",
+   "relation": "conflicts_with",
+   "variable": "plane_continuity"
+  },
+  {
+   "source": "ECSS-050",
+   "target": "TH-025",
+   "relation": "conflicts_with",
+   "variable": "plane_continuity"
+  },
+  {
+   "source": "MIX-054",
+   "target": "TH-025",
+   "relation": "conflicts_with",
+   "variable": "plane_continuity"
+  },
+  {
+   "source": "TH-026",
+   "target": "TH-035",
+   "relation": "conflicts_with",
+   "variable": "solder_volume"
+  },
+  {
+   "source": "ECSS-008",
+   "target": "TL-043",
+   "relation": "conflicts_with",
+   "variable": "pad_size"
+  },
+  {
+   "source": "ECSS-005",
+   "target": "TL-028",
+   "relation": "conflicts_with",
+   "variable": "pad_size"
+  },
+  {
+   "source": "ECSS-005",
+   "target": "MIX-028",
+   "relation": "conflicts_with",
+   "variable": "pad_size"
+  },
+  {
+   "source": "AMD-037",
+   "target": "MIX-028",
+   "relation": "conflicts_with",
+   "variable": "trace_width"
+  },
+  {
+   "source": "EMC-038",
+   "target": "MIX-005",
+   "relation": "conflicts_with",
+   "variable": "trace_width"
+  },
+  {
+   "source": "TL-020",
+   "target": "AMD-037",
+   "relation": "conflicts_with",
+   "variable": "dielectric_height"
+  },
+  {
+   "source": "TL-061",
+   "target": "ECSS-020",
+   "relation": "conflicts_with",
+   "variable": "dielectric_height"
+  },
+  {
+   "source": "AMD-020",
+   "target": "ECSS-013",
+   "relation": "conflicts_with",
+   "variable": "dielectric_height"
+  },
+  {
+   "source": "AMD-008",
+   "target": "MIX-012",
+   "relation": "conflicts_with",
+   "variable": "decap_count"
+  },
+  {
+   "source": "AMD-010",
+   "target": "AMD-009",
+   "relation": "conflicts_with",
+   "variable": "decap_values"
+  },
+  {
+   "source": "AMD-014",
+   "target": "AMD-019",
+   "relation": "conflicts_with",
+   "variable": "component_distance"
+  },
+  {
+   "source": "EMC-059",
+   "target": "MIX-055",
+   "relation": "conflicts_with",
+   "variable": "component_distance"
+  },
+  {
+   "source": "TL-050",
+   "target": "TL-018",
+   "relation": "conflicts_with",
+   "variable": "trace_length"
+  },
+  {
+   "source": "TL-027",
+   "target": "TL-033",
+   "relation": "conflicts_with",
+   "variable": "trace_length"
+  },
+  {
+   "source": "EMC-022",
+   "target": "TL-056",
+   "relation": "conflicts_with",
+   "variable": "rise_time"
+  },
+  {
+   "source": "EMC-027",
+   "target": "TL-049",
+   "relation": "conflicts_with",
+   "variable": "bend_angle"
+  },
+  {
+   "source": "MIX-012",
+   "target": "AMD-018",
+   "relation": "conflicts_with",
+   "variable": "decap_count"
+  }
+ ]
+}

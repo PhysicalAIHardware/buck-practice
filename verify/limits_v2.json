@@ -1,0 +1,22 @@
+{
+ "locked": "2026-12-24, before any training on the wider range",
+ "vout_tolerance": 0.015,
+ "ripple_fraction_of_vout": 0.01,
+ "chip_rating": [
+  {
+   "input_up_to_V": 12,
+   "spike_max_V": 22
+  },
+  {
+   "input_up_to_V": 15,
+   "spike_max_V": 30
+  }
+ ],
+ "note": "At 12 V in and 3.3 V out these equal the first exam's limits (limits.json).",
+ "mesh_sizes_mm": [
+  1.0,
+  0.8,
+  0.6
+ ],
+ "mesh_note": "Every board is graded at all three mesh sizes and the worst result counts, because the wobble figure depends on the mesh. At least two of the three must give a valid answer, otherwise there is no pass."
+}

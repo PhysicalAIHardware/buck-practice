@@ -1,0 +1,807 @@
+[
+ {
+  "key": "bogatin_spi",
+  "type": "textbook",
+  "title": "Signal and Power Integrity - Simplified",
+  "authors": [
+   "Eric Bogatin"
+  ],
+  "edition": "3rd",
+  "publisher": "Pearson",
+  "year": 2018,
+  "isbn_or_number": "978-0-13-451341-6",
+  "url": "https://www.informit.com/store/signal-and-power-integrity-simplified-9780134513416",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "InformIT and Pearson product pages; the online contents list cuts off in chapter 4, so titles of later chapters are unavailable. Pearson+ eText of the same edition carries copyright 2022. Book text not read.",
+  "relevant_chapters": [
+   "1 Signal Integrity Is in Your Future",
+   "2 Time and Frequency Domains",
+   "3 Impedance and Electrical Models",
+   "4 The Physical Basis of Resistance"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: physical reasoning behind impedance and interconnect rules; candidate source for rule rationales.",
+  "rank_score_1_to_5": 5,
+  "rank_reason": "Directly on PCB signal and power integrity; current edition in print. Only 4 chapter titles could be confirmed."
+ },
+ {
+  "key": "johnson_hsdd",
+  "type": "textbook",
+  "title": "High-Speed Digital Design: A Handbook of Black Magic",
+  "authors": [
+   "Howard W. Johnson",
+   "Martin Graham"
+  ],
+  "edition": "1st",
+  "publisher": "Prentice Hall",
+  "year": 1993,
+  "isbn_or_number": "0-13-395724-1",
+  "url": "https://www.sigcon.com/books/bookHSDD.html",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Author's page (chapter summaries) and the contents list at klabs.org. Book text not read.",
+  "relevant_chapters": [
+   "4 Transmission Lines",
+   "5 Ground Planes and Layer Stacking",
+   "6 Terminations",
+   "7 Vias",
+   "8 Power Systems",
+   "9 Connectors",
+   "11 Clock Distribution",
+   "Appendix A (checklist of key ideas from each section)",
+   "Appendix C (formulas for resistance, capacitance and inductance of physical structures)"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: chapters map onto layout decisions; the checklist and formula appendices look well suited to turning into rules and calculators.",
+  "rank_score_1_to_5": 5,
+  "rank_reason": "Contents align closely with layout tasks; 1993 date means logic-family data and speeds are dated."
+ },
+ {
+  "key": "ritchey_rtft",
+  "type": "textbook",
+  "title": "Right the First Time: A Practical Handbook on High-Speed PCB and System Design (Volumes 1 and 2)",
+  "authors": [
+   "Lee W. Ritchey",
+   "John Zasio (with)",
+   "Kella Knack (editor)"
+  ],
+  "edition": "Vol. 1 and Vol. 2",
+  "publisher": "Speeding Edge",
+  "year": "Vol. 1: 2003; Vol. 2: unavailable",
+  "isbn_or_number": "unavailable (a 2003 review prints 2003109272 for Vol. 1, which looks like a Library of Congress number, not an ISBN)",
+  "url": "https://speedingedge.com/products/right-first-time/",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Author's product, category and Vol. 1 order pages. PAID, not free: each volume is a download after purchase, USD 25 (reduced from 45) on 2026-12-23; no licence terms stated beyond site copyright. A Vol. 2 contents PDF is linked but was not opened. Book text not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: publisher describes coverage of transmission lines, signal integrity, power subsystem design, PCB materials and EMI control (Vol. 1), and fabrication, blind/buried vias and differential signalling (Vol. 2).",
+  "rank_score_1_to_5": 4,
+  "rank_reason": "Practitioner design-process focus covering stackup, materials and fabrication; self-published and chapter list not verified."
+ },
+ {
+  "key": "paul_emc",
+  "type": "textbook",
+  "title": "Introduction to Electromagnetic Compatibility",
+  "authors": [
+   "Clayton R. Paul",
+   "Robert C. Scully",
+   "Mark A. Steffka"
+  ],
+  "edition": "3rd",
+  "publisher": "Wiley",
+  "year": 2022,
+  "isbn_or_number": "978-1-119-40436-1 (e-book, page opened); print 978-1-119-40434-7 (from search listings)",
+  "url": "https://www.schweitzer-online.de/en/ebook/Paul/Introduction-Electromagnetic-Compatibility/9781119404361/A62298520/",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Bookseller page with full chapter list; no Wiley page opened. Book text not read.",
+  "relevant_chapters": [
+   "2 EMC Requirements for Electronic Systems",
+   "3 Signal Spectra--the Relationship between the Time Domain and the Frequency Domain",
+   "4 Transmission Lines and Signal Integrity",
+   "5 Nonideal Behavior of Components",
+   "6 Conducted Emissions and Susceptibility",
+   "8 Radiated Emissions and Susceptibility",
+   "9 Crosstalk",
+   "11 System Design for EMC",
+   "Appendix C Computer Codes for Calculating the Per-Unit-Length (PUL) Parameters and Crosstalk of Multiconductor Transmission Lines"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: analytical basis for emission and crosstalk checks; Appendix C indicates computable models.",
+  "rank_score_1_to_5": 4,
+  "rank_reason": "Strong quantitative EMC coverage, though broader than PCB layout."
+ },
+ {
+  "key": "miano_tl",
+  "type": "textbook",
+  "title": "Transmission Lines and Lumped Circuits: Fundamentals and Applications",
+  "authors": [
+   "Giovanni Miano",
+   "Antonio Maffucci"
+  ],
+  "edition": "1st",
+  "publisher": "Academic Press (Elsevier)",
+  "year": 2001,
+  "isbn_or_number": "978-0-12-189710-9",
+  "url": "https://shop.elsevier.com/books/transmission-lines-and-lumped-circuits/miano/978-0-12-189710-9",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Elsevier shop page with full chapter list. Book text not read.",
+  "relevant_chapters": [
+   "1 Transmission Line Equations and Properties",
+   "2 Ideal Two-Conductor Transmission Lines Connected to Lumped Circuits",
+   "3 Ideal Multiconductor Transmission Lines",
+   "4 Lossy Two-Conductor Transmission Lines",
+   "5 Lossy Two-Conductor Transmission Lines with Frequency-Dependent Parameters",
+   "6 Lossy Multiconductor Transmission Lines",
+   "9 Lumped Nonlinear Networks Interconnected by Transmission Lines"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: rigorous models of interconnect joined to circuits; useful for simulator validation, not layout rules.",
+  "rank_score_1_to_5": 2,
+  "rank_reason": "Theory of line/circuit models; no layout-oriented chapter in the contents."
+ },
+ {
+  "key": "ott_emce",
+  "type": "textbook",
+  "title": "Electromagnetic Compatibility Engineering",
+  "authors": [
+   "Henry W. Ott"
+  ],
+  "edition": "1st under this title (revision of Noise Reduction Techniques in Electronic Systems, per search listing)",
+  "publisher": "Wiley",
+  "year": 2009,
+  "isbn_or_number": "978-0-470-18930-6",
+  "url": "https://ewh.ieee.org/soc/emcs/acstrial/newsletters/spring10/BookReview.html",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "IEEE EMC Society book review summarising each chapter, plus Perlego listing (parts and appendix titles). Exact chapter titles unavailable; entries below are the review's topics, not verbatim titles. Wiley contents page redirects away. Book text not read.",
+  "relevant_chapters": [
+   "3 (topic) Grounding",
+   "5 (topic) Passive components and transmission line theory",
+   "10 (topic) Digital circuit grounding",
+   "11 (topic) Digital circuit power distribution",
+   "12 (topic) Digital circuit radiation",
+   "16-17 (topic) PCB layout, stackup and mixed-signal design",
+   "Appendix B: The Ten Best Ways to Maximize the Emission from Your Product",
+   "Appendix E: Partial Inductance"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: grounding, decoupling, stackup and mixed-signal partitioning are the areas where rule rationale is most contested.",
+  "rank_score_1_to_5": 5,
+  "rank_reason": "Dedicated PCB layout/stackup and mixed-signal chapters plus a list of common design mistakes."
+ },
+ {
+  "key": "hall_heck",
+  "type": "textbook",
+  "title": "Advanced Signal Integrity for High-Speed Digital Designs",
+  "authors": [
+   "Stephen H. Hall",
+   "Howard L. Heck"
+  ],
+  "edition": "1st",
+  "publisher": "Wiley-IEEE Press",
+  "year": 2009,
+  "isbn_or_number": "978-0-470-19235-1",
+  "url": "https://www.wiley-vch.de/en/areas-interest/engineering/advanced-signal-integrity-for-high-speed-digital-designs-978-0-470-19235-1",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Publisher (Wiley-VCH) page with full chapter list. Book text not read.",
+  "relevant_chapters": [
+   "3 Ideal Transmission Line Fundamentals",
+   "4 Crosstalk",
+   "5 Non-ideal conductor models for transmission lines",
+   "6 Electrical properties of dielectrics",
+   "7 Differential signaling",
+   "9 Network Analysis for Digital Engineers",
+   "10 Topics in High-Speed Channel Modeling",
+   "13 Modeling and Budgeting of Timing Jitter and Noise",
+   "14 System Analysis Using Response Surface Modeling"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: loss, crosstalk and budget models; response-surface chapter is relevant to surrogate models in optimisation.",
+  "rank_score_1_to_5": 4,
+  "rank_reason": "Strong modelling coverage for multi-gigabit channels; less on general layout."
+ },
+ {
+  "key": "pozar_mw",
+  "type": "textbook",
+  "title": "Microwave Engineering",
+  "authors": [
+   "David M. Pozar"
+  ],
+  "edition": "4th",
+  "publisher": "Wiley",
+  "year": 2011,
+  "isbn_or_number": "978-0-470-63155-3",
+  "url": "https://www.schweitzer-online.de/en/buch/Pozar/Microwave-Engineering/9780470631553/B378435/",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Bookseller page with chapter list; titles of chapters 11-14 are garbled there and are omitted here. Book text not read.",
+  "relevant_chapters": [
+   "2 Transmission Line Theory",
+   "3 Transmission Lines and Waveguides",
+   "4 Microwave Network Analysis",
+   "5 Impedance Matching and Tuning"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: reference theory for impedance, S-parameters and RF matching.",
+  "rank_score_1_to_5": 3,
+  "rank_reason": "Fundamental for RF sections, but not about board layout."
+ },
+ {
+  "key": "smith_bogatin_pdn",
+  "type": "textbook",
+  "title": "Principles of Power Integrity for PDN Design--Simplified: Robust and Cost Effective Design for High Speed Digital Products",
+  "authors": [
+   "Larry D. Smith",
+   "Eric Bogatin"
+  ],
+  "edition": "1st",
+  "publisher": "Pearson",
+  "year": 2017,
+  "isbn_or_number": "978-0-13-273555-1",
+  "url": "https://www.informit.com/store/principles-of-power-integrity-for-pdn-design-simplified-9780132735551",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Publisher (InformIT) page with full chapter list. Book text not read.",
+  "relevant_chapters": [
+   "1 Engineering the Power Delivery Network",
+   "2 Essential Principles of Impedance for PDN Design",
+   "4 Inductance and PDN Design",
+   "5 Practical Multi-Layer Ceramic Chip Capacitor Integration",
+   "6 Properties of Planes and Capacitors",
+   "7 Taming Signal Integrity Problems When Signals Change Return Planes",
+   "8 The PDN Ecology",
+   "9 Transient Currents and PDN Voltage Noise",
+   "10 Putting It All Together: A Practical Approach to PDN Design"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: decoupling selection, mounting inductance and return-plane changes can be framed as computable objectives.",
+  "rank_score_1_to_5": 5,
+  "rank_reason": "Every chapter bears on PDN design decisions an automated tool must make."
+ },
+ {
+  "key": "swaminathan_pi",
+  "type": "textbook",
+  "title": "Power Integrity Modeling and Design for Semiconductors and Systems",
+  "authors": [
+   "Madhavan Swaminathan",
+   "A. Ege Engin"
+  ],
+  "edition": "1st",
+  "publisher": "Prentice Hall (Pearson)",
+  "year": 2008,
+  "isbn_or_number": "978-0-13-615206-4",
+  "url": "https://www.informit.com/store/power-integrity-modeling-and-design-for-semiconductors-9780136152064",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Publisher (InformIT) page and bookseller contents. Book text not read.",
+  "relevant_chapters": [
+   "1 Basic Concepts",
+   "2 Modeling of Planes",
+   "3 Simultaneous Switching Noise",
+   "4 Time-Domain Simulation Methods",
+   "5 Applications"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: plane and switching-noise modelling for PDN evaluators.",
+  "rank_score_1_to_5": 3,
+  "rank_reason": "Useful for building solvers; narrower and more model-centred than a layout guide."
+ },
+ {
+  "key": "wadell_tldh",
+  "type": "textbook",
+  "title": "Transmission Line Design Handbook",
+  "authors": [
+   "Brian C. Wadell"
+  ],
+  "edition": "unavailable",
+  "publisher": "Artech House",
+  "year": 1991,
+  "isbn_or_number": "978-0-89006-436-8",
+  "url": "https://www.tenlong.com.tw/products/9780890064368",
+  "access": "catalogue_only",
+  "what_was_actually_read": "Search-result listings only; every bookseller page tried refused access, so the contents were not confirmed first-hand and the cited page was not opened. Book text not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: seller descriptions seen in search results call it a compilation of design equations for many line geometries, i.e. closed-form impedance calculators.",
+  "rank_score_1_to_5": 4,
+  "rank_reason": "Potentially the best formula source for impedance calculators, but verified only from search listings."
+ },
+ {
+  "key": "johnson_hssp",
+  "type": "textbook",
+  "title": "High-Speed Signal Propagation: Advanced Black Magic",
+  "authors": [
+   "Howard W. Johnson",
+   "Martin Graham"
+  ],
+  "edition": "1st",
+  "publisher": "Prentice Hall (Pearson)",
+  "year": 2003,
+  "isbn_or_number": "978-0-13-084408-8",
+  "url": "https://www.informit.com/store/high-speed-signal-propagation-advanced-black-magic-9780130844088",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Publisher (InformIT) page; contents cut off in chapter 13, so later material is unavailable. Book text not read.",
+  "relevant_chapters": [
+   "2 Transmission Line Parameters",
+   "3 Performance Regions",
+   "4 Frequency-Domain Modeling",
+   "5 Pcb (printed-circuit board) Traces",
+   "6 Differential Signaling",
+   "12 Clock Distribution",
+   "13 Time-Domain Simulation Tools and Methods"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: trace loss and differential-pair modelling.",
+  "rank_score_1_to_5": 4,
+  "rank_reason": "PCB trace and differential chapters are relevant; five of the 13 visible chapters concern cabling."
+ },
+ {
+  "key": "paul_mtl",
+  "type": "textbook",
+  "title": "Analysis of Multiconductor Transmission Lines",
+  "authors": [
+   "Clayton R. Paul"
+  ],
+  "edition": "2nd",
+  "publisher": "Wiley-IEEE Press",
+  "year": 2007,
+  "isbn_or_number": "978-0-470-13154-1",
+  "url": "https://www.schweitzer-online.de/en/buch/Paul/Analysis-Multiconductor-Transmission-Lines/9780470131541/B377862/",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Bookseller page with full chapter list. Book text not read.",
+  "relevant_chapters": [
+   "3 The Transmission-Line Equations for Multiconductor Lines",
+   "5 The Per-Unit-Length Parameters for Multiconductor Lines",
+   "7 Frequency-Domain Analysis of Multiconductor Lines",
+   "9 Time-Domain Analysis of Multiconductor Lines",
+   "10 Literal (Symbolic) Solutions for Three-Conductor Lines",
+   "Appendix A: Description of Computer Software"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: basis for crosstalk solvers; symbolic three-conductor solutions could give fast estimates.",
+  "rank_score_1_to_5": 3,
+  "rank_reason": "Reference for crosstalk evaluators, not for design rules."
+ },
+ {
+  "key": "paul_ind",
+  "type": "textbook",
+  "title": "Inductance: Loop and Partial",
+  "authors": [
+   "Clayton R. Paul"
+  ],
+  "edition": "1st",
+  "publisher": "Wiley-IEEE Press",
+  "year": 2009,
+  "isbn_or_number": "978-0-470-46188-4",
+  "url": "https://www.schweitzer-online.de/buch/Paul/Inductance/9780470461884/B374012/",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Bookseller page with full chapter list. Book text not read.",
+  "relevant_chapters": [
+   "4 The Concept of \"Loop\" Inductance",
+   "5 The Concept of \"Partial\" Inductance",
+   "6 Partial Inductances of Conductors of Rectangular Cross Section",
+   "7 \"Loop\" Inductance vs. \"Partial\" Inductance"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: loop-inductance estimates for decoupling, switching loops and return paths.",
+  "rank_score_1_to_5": 4,
+  "rank_reason": "Focused on the quantity behind many layout rules; rectangular-conductor chapter suits traces."
+ },
+ {
+  "key": "ruehli_peec",
+  "type": "textbook",
+  "title": "Circuit Oriented Electromagnetic Modeling Using the PEEC Techniques",
+  "authors": [
+   "Albert Ruehli",
+   "Giulio Antonini",
+   "Lijun Jiang"
+  ],
+  "edition": "1st",
+  "publisher": "Wiley-IEEE Press",
+  "year": 2017,
+  "isbn_or_number": "978-1-118-43664-6",
+  "url": "https://www.schweitzer-online.de/en/buch/Ruehli/Circuit-Oriented-Electromagnetic-Modeling-Using-PEEC-Techniques/9781118436646/B374191/",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Bookseller page with full chapter list. Book text not read.",
+  "relevant_chapters": [
+   "2 Circuit Analysis for PEEC Methods",
+   "4 Capacitance Computations",
+   "5 Inductance Computations",
+   "6 Building PEEC Models",
+   "8 Geometrical Description and Meshing",
+   "9 Skin Effect Modeling",
+   "10 PEEC Models for Dielectrics",
+   "Appendix C Computation of Partial Inductances",
+   "Appendix D Computation of Partial Coefficients of Potential"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: method for extracting SPICE-compatible parasitics from layout geometry.",
+  "rank_score_1_to_5": 3,
+  "rank_reason": "Implementation reference for a parasitic extractor; no design guidance in the contents."
+ },
+ {
+  "key": "coombs_pch",
+  "type": "textbook",
+  "title": "Printed Circuits Handbook",
+  "authors": [
+   "Clyde F. Coombs (ed.)",
+   "Happy Holden (ed.)"
+  ],
+  "edition": "7th",
+  "publisher": "McGraw-Hill Education",
+  "year": 2016,
+  "isbn_or_number": "978-0-07-183395-0",
+  "url": "https://www.mheducation.com/highered/mhp/product/printed-circuits-handbook-seventh-edition.html",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Publisher page; contents cut off in chapter 11, so later parts are unavailable. Book text not read.",
+  "relevant_chapters": [
+   "1 Electronic Packaging and High-Density Interconnectivity",
+   "2 Types of Printed Wiring Boards",
+   "4 Design for Manufacturability",
+   "5 Manufacturing Information, Documentation, Formatting, and Exchange",
+   "9 Introduction to Base Materials",
+   "11 Properties of Base Materials"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: manufacturability constraints, materials properties and fabrication data exchange.",
+  "rank_score_1_to_5": 4,
+  "rank_reason": "Broad process and DFM reference; only the first 11 chapter titles confirmed."
+ },
+ {
+  "key": "archambeault_emi",
+  "type": "textbook",
+  "title": "PCB Design for Real-World EMI Control",
+  "authors": [
+   "Bruce R. Archambeault",
+   "James Drewniak (contributor/co-author per listings)"
+  ],
+  "edition": "1st",
+  "publisher": "Kluwer Academic Publishers (now Springer)",
+  "year": 2002,
+  "isbn_or_number": "978-1-4020-7130-0",
+  "url": "https://www.schweitzer-online.de/en/buch/Archambeault/PCB-Design-for-Real-World-EMI-Control/9781402071300/A13250567/",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Bookseller page with full chapter list; Springer page redirected to a login service and was not opened. Book text not read.",
+  "relevant_chapters": [
+   "3 What is Inductance?",
+   "4 The Ground Myth",
+   "5 Return Current Design",
+   "6 Controlling EMI Sources - Intentional Signals",
+   "7 Controlling EMI Sources - Unintentional Signals",
+   "8 Decoupling Power/Ground Planes",
+   "10 Using Signal Integrity Tools for EMC Analysis",
+   "11 Printed Circuit Board Layout"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: return-path, decoupling and layout topics that can be expressed as geometric checks.",
+  "rank_score_1_to_5": 5,
+  "rank_reason": "The most PCB-specific EMI title here, with chapters on return current and layout."
+ },
+ {
+  "key": "novak_pdn",
+  "type": "textbook",
+  "title": "Frequency-Domain Characterization of Power Distribution Networks",
+  "authors": [
+   "Istvan Novak",
+   "Jason R. Miller"
+  ],
+  "edition": "1st",
+  "publisher": "Artech House",
+  "year": 2007,
+  "isbn_or_number": "978-1-59693-200-5",
+  "url": "https://www.schweitzer-online.de/en/buch/Novak/Frequency-domain-Characterization-Power-Distribution-Networks/9781596932005/A15535053/",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Bookseller page with chapter list (run-on text, split at punctuation); Artech House page refused access. Book text not read.",
+  "relevant_chapters": [
+   "2 Simulation Methods and Tools",
+   "3 Modeling of Vias",
+   "4 Modeling of Planes",
+   "8 Modeling of Capacitors",
+   "9 Modeling of Inductors, Converters and Systems"
+  ],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: component and plane models for PDN impedance, plus measurement practice for validation.",
+  "rank_score_1_to_5": 3,
+  "rank_reason": "Good for PDN model building and validation; roughly a third of chapters are measurement."
+ },
+ {
+  "key": "ipc_2221",
+  "type": "standard",
+  "title": "Generic Standard on Printed Board Design",
+  "authors": [
+   "IPC"
+  ],
+  "edition": "Revision C (current per DIN Media)",
+  "publisher": "IPC",
+  "year": 2023,
+  "isbn_or_number": "IPC-2221C",
+  "url": "https://www.dinmedia.de/en/standard/ipc-2221c/377902590",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "DIN Media abstract; states it supersedes IPC-2221B. An official contents PDF exists at https://www.ipc.org/TOC/IPC-2221C-TOC.pdf but was not opened (no downloads). Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: generic requirements, including electrical clearance, impedance tolerance, palletization and back-drilling, that form a baseline rule set.",
+  "rank_score_1_to_5": 5,
+  "rank_reason": "Foundation standard of the IPC-2220 series and natural root of a rule ontology."
+ },
+ {
+  "key": "ipc_2222",
+  "type": "standard",
+  "title": "Sectional Design Standard for Rigid Organic Printed Boards",
+  "authors": [
+   "IPC"
+  ],
+  "edition": "Revision B (current per DIN Media)",
+  "publisher": "IPC",
+  "year": 2020,
+  "isbn_or_number": "IPC-2222B",
+  "url": "https://www.dinmedia.de/en/standard/ipc-2222b/332157026",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "DIN Media abstract. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: rigid-board specifics: laminate, hole aspect ratio, via hole size, nonfunctional lands, edge spacing.",
+  "rank_score_1_to_5": 4,
+  "rank_reason": "Parameterised rigid-board rules; used together with IPC-2221."
+ },
+ {
+  "key": "ipc_2141",
+  "type": "standard",
+  "title": "Design Guide for High-Speed Controlled Impedance Circuit Boards",
+  "authors": [
+   "IPC"
+  ],
+  "edition": "Revision A (errata 2006 per DIN Media)",
+  "publisher": "IPC",
+  "year": 2004,
+  "isbn_or_number": "IPC-2141A",
+  "url": "https://www.dinmedia.de/en/standard/ipc-2141a/139220407",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "DIN Media abstract; still listed as current. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: impedance equations for unbalanced and balanced lines.",
+  "rank_score_1_to_5": 3,
+  "rank_reason": "Relevant equations, but 2004 date; compare closed forms against a field solver before use."
+ },
+ {
+  "key": "ipc_2152",
+  "type": "standard",
+  "title": "Standard for Determining Current Carrying Capacity in Printed Board Design",
+  "authors": [
+   "IPC"
+  ],
+  "edition": "Original",
+  "publisher": "IPC",
+  "year": 2009,
+  "isbn_or_number": "IPC-2152",
+  "url": "https://www.dinmedia.de/en/standard/ipc-2152/139219877",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "DIN Media abstract; still listed as current. Search listings say August 2009, DIN Media 2009-09-16. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: relates current, conductor size and temperature with modifiers for planes, vias and board thickness: a trace-width rule source.",
+  "rank_score_1_to_5": 5,
+  "rank_reason": "Directly computable trace sizing; a search listing says it replaces the IPC-2221 sizing charts."
+ },
+ {
+  "key": "ipc_7351",
+  "type": "standard",
+  "title": "Generic Requirements for Surface Mount Design and Land Pattern Standard",
+  "authors": [
+   "IPC"
+  ],
+  "edition": "Revision B",
+  "publisher": "IPC",
+  "year": 2010,
+  "isbn_or_number": "IPC-7351B",
+  "url": "https://www.dinmedia.de/en/standard/ipc-7351b/139221225",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "DIN Media abstract; page still labels it current. A vendor blog in search results says IPC marks it no longer maintained (unconfirmed). Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: land-pattern geometries at three density levels, naming convention and zero-rotation convention for footprint generation.",
+  "rank_score_1_to_5": 4,
+  "rank_reason": "Highly parametric footprint rules; superseded status unclear, see ipc_7352."
+ },
+ {
+  "key": "ipc_7352",
+  "type": "standard",
+  "title": "Generic Guideline for Land Pattern Design",
+  "authors": [
+   "IPC"
+  ],
+  "edition": "Original",
+  "publisher": "IPC",
+  "year": 2023,
+  "isbn_or_number": "IPC-7352",
+  "url": "https://www.dinmedia.de/en/standard/ipc-7352/371571664",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "DIN Media abstract; page does not state what it replaces, so formal succession to IPC-7351B is unverified. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: newer land-pattern guidance for footprint generation.",
+  "rank_score_1_to_5": 4,
+  "rank_reason": "Newer document on the same subject as IPC-7351; a guideline, not a requirements standard."
+ },
+ {
+  "key": "ipc_6012",
+  "type": "standard",
+  "title": "Qualification and Performance Specification for Rigid Printed Boards",
+  "authors": [
+   "IPC"
+  ],
+  "edition": "Revision F (DIN Media lists FS and FA addenda and Amendment 1, 2026-09)",
+  "publisher": "IPC",
+  "year": 2023,
+  "isbn_or_number": "IPC-6012F",
+  "url": "https://www.dinmedia.de/en/standard/ipc-6012f/375405570",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "DIN Media abstract; supersedes IPC-6012E. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: as-built limits by performance attribute, for deriving manufacturability margins.",
+  "rank_score_1_to_5": 3,
+  "rank_reason": "Governs finished-board acceptance rather than layout; supplies tolerances."
+ },
+ {
+  "key": "ipc_a_600",
+  "type": "standard",
+  "title": "Acceptability of Printed Boards",
+  "authors": [
+   "IPC"
+  ],
+  "edition": "Revision M (current per DIN Media)",
+  "publisher": "IPC",
+  "year": 2025,
+  "isbn_or_number": "IPC-A-600M",
+  "url": "https://www.dinmedia.de/en/standard/ipc-a-600m/392648162",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "DIN Media abstract; supersedes IPC-A-600K. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: visual acceptance criteria; mostly for inspection.",
+  "rank_score_1_to_5": 2,
+  "rank_reason": "Illustrated inspection guide; limited direct use in layout automation."
+ },
+ {
+  "key": "ipc_4761",
+  "type": "standard",
+  "title": "Design Guide for Protection of Printed Board Via Structures",
+  "authors": [
+   "IPC"
+  ],
+  "edition": "Original",
+  "publisher": "IPC",
+  "year": 2006,
+  "isbn_or_number": "IPC-4761",
+  "url": "https://dinmedia.de/en/standard/ipc-4761/139220215",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "DIN Media abstract; still listed as current. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: options for via tenting, plugging, filling and capping: a small, well-bounded decision problem.",
+  "rank_score_1_to_5": 3,
+  "rank_reason": "Narrow but easily formalised, e.g. via-in-pad choices."
+ },
+ {
+  "key": "jesd51_family",
+  "type": "standard",
+  "title": "JESD51 family: thermal measurement of component packages (exact umbrella title unavailable)",
+  "authors": [
+   "JEDEC"
+  ],
+  "edition": "unavailable",
+  "publisher": "JEDEC",
+  "year": "unavailable",
+  "isbn_or_number": "JESD51 series (listed: 51-1, 51-2A, 51-3, 51-4, 51-5, 51-6, 51-7, 51-14)",
+  "url": "https://techweb.rohm.com/know-how/thermal-design/9617",
+  "access": "catalogue_only",
+  "what_was_actually_read": "ROHM technical page listing representative members; no JEDEC page opened. Access: a JEDEC listing seen only in search results describes free download with registration or login; jedec.org refused access, so terms are unconfirmed. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: defines the conditions behind datasheet thermal resistance, so shows when theta-JA should not be applied to a real board.",
+  "rank_score_1_to_5": 4,
+  "rank_reason": "Needed to interpret datasheet thermal data correctly."
+ },
+ {
+  "key": "jesd51_2",
+  "type": "standard",
+  "title": "Integrated Circuits Thermal Test Method Environmental Conditions - Natural Convection (Still Air) (title from search query/listings, unconfirmed)",
+  "authors": [
+   "JEDEC"
+  ],
+  "edition": "Revision A",
+  "publisher": "JEDEC",
+  "year": "unavailable (listings conflict: January 2007 vs 2008)",
+  "isbn_or_number": "JESD51-2A",
+  "url": "https://techweb.rohm.com/know-how/thermal-design/9617",
+  "access": "catalogue_only",
+  "what_was_actually_read": "ROHM page summary (still-air chamber) and search listings; catalogue pages refused access. Access: a JEDEC listing seen only in search results describes free download with registration or login; jedec.org refused access, so terms are unconfirmed. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: still-air boundary condition for theta-JA data.",
+  "rank_score_1_to_5": 3,
+  "rank_reason": "Context for thermal data, not a design rule."
+ },
+ {
+  "key": "jesd51_7",
+  "type": "standard",
+  "title": "High Effective Thermal Conductivity Test Board for Leaded Surface Mount Packages",
+  "authors": [
+   "JEDEC"
+  ],
+  "edition": "Original",
+  "publisher": "JEDEC",
+  "year": 1999,
+  "isbn_or_number": "JESD51-7",
+  "url": "https://techweb.rohm.com/know-how/thermal-design/9617",
+  "access": "catalogue_only",
+  "what_was_actually_read": "ROHM one-line summary and search listings (title, February 1999); catalogue pages refused access. Access: a JEDEC listing seen only in search results describes free download with registration or login; jedec.org refused access, so terms are unconfirmed. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: reference board for theta-JA; helps correct for differing copper area.",
+  "rank_score_1_to_5": 3,
+  "rank_reason": "Context for thermal data, not a design rule."
+ },
+ {
+  "key": "jesd79_4",
+  "type": "standard",
+  "title": "DDR4 SDRAM",
+  "authors": [
+   "JEDEC"
+  ],
+  "edition": "Revision D",
+  "publisher": "JEDEC",
+  "year": 2021,
+  "isbn_or_number": "JESD79-4D",
+  "url": "https://online.standard.no/en/jedec-jesd79-4d-2",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "Standard Norge abstract (published 2021-12-15); a GlobalSpec search listing says July 2021. Whether a later revision exists is unverified. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: AC/DC characteristics, packages and ball assignments for DDR4 timing constraints.",
+  "rank_score_1_to_5": 3,
+  "rank_reason": "Device-side limits; abstract does not mention board routing guidance."
+ },
+ {
+  "key": "jesd79_5",
+  "type": "standard",
+  "title": "DDR5 SDRAM",
+  "authors": [
+   "JEDEC"
+  ],
+  "edition": "Revision D (latest found, unconfirmed)",
+  "publisher": "JEDEC",
+  "year": 2025,
+  "isbn_or_number": "JESD79-5D",
+  "url": "https://shop.standards.ie/en-ie/standards/jedec-jesd79-5d-2025-1450100_saig_jedec_jedec_3780502/",
+  "access": "catalogue_only",
+  "what_was_actually_read": "Search listing only (Standards.ie, dated 01-11-2025, date format ambiguous); page refused access and was not opened. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: AC/DC characteristics, packages and ball assignments for DDR5 timing constraints.",
+  "rank_score_1_to_5": 3,
+  "rank_reason": "Device-side limits; revision status not confirmed at source."
+ },
+ {
+  "key": "iec_60664_1",
+  "type": "standard",
+  "title": "Insulation coordination for equipment within low-voltage supply systems - Part 1: Principles, requirements and tests",
+  "authors": [
+   "IEC TC 109"
+  ],
+  "edition": "3.0 (2020); consolidated 3.1 with AMD1:2025",
+  "publisher": "IEC",
+  "year": "2020; consolidated 2025",
+  "isbn_or_number": "IEC 60664-1:2020+AMD1:2025 CSV; ISBN 978-2-8327-0423-3",
+  "url": "https://webstore.iec.ch/en/publication/107319",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "IEC Webstore pages, including abstract. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: clearance, creepage and solid-insulation criteria up to AC 1000 V / DC 1500 V: a basis for voltage-dependent spacing.",
+  "rank_score_1_to_5": 5,
+  "rank_reason": "Safety-critical spacing with explicit scope limits; well suited to formal constraints."
+ },
+ {
+  "key": "iec_62368_1",
+  "type": "standard",
+  "title": "Audio/video, information and communication technology equipment - Part 1: Safety requirements",
+  "authors": [
+   "IEC TC 108"
+  ],
+  "edition": "4.0 (corrected version 2025-08)",
+  "publisher": "IEC",
+  "year": 2023,
+  "isbn_or_number": "IEC 62368-1:2023; ISBN 978-2-8322-7019-6",
+  "url": "https://webstore.iec.ch/en/publication/69308",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "IEC Webstore page, including abstract. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: energy-source classification and safeguards that decide which insulation requirements apply to a product.",
+  "rank_score_1_to_5": 4,
+  "rank_reason": "Sets product-level safety context; broader than the board."
+ },
+ {
+  "key": "ipc_2581",
+  "type": "standard",
+  "title": "Generic Requirements for Printed Board Assembly Product Manufacturing Description Data and Transfer Methodology",
+  "authors": [
+   "IPC"
+  ],
+  "edition": "Revision C (latest found)",
+  "publisher": "IPC",
+  "year": 2020,
+  "isbn_or_number": "IPC-2581C (IPC-DPMX)",
+  "url": "https://www.electronics.org/news-release/ipc-releases-ipc-2581-revision-c-generic-requirements-printed-board-assembly-products",
+  "access": "toc_or_abstract_only",
+  "what_was_actually_read": "IPC news release and consortium home page. A vendor blog in search results mentions IPC-2581D without a date; unverified. Standard itself not read.",
+  "relevant_chapters": [],
+  "usefulness_for_automated_pcb_design": "Judgement from title/contents, not from reading the text: machine-readable board description with bidirectional DFX feedback; candidate exchange schema.",
+  "rank_score_1_to_5": 4,
+  "rank_reason": "The only entry whose subject is machine-readable design data."
+ }
+]

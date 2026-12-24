@@ -1,0 +1,39 @@
+<!doctype html><meta charset=utf-8><title>Buck converter — live</title>
+<style>
+:root{--bg:#f6f7f5;--ink:#1c2421;--mut:#66716c;--card:#fff;--line:#dfe4e0;--ok:#1d7f4f;--bad:#b83a2e;--acc:#b06a12}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:15px/1.45 -apple-system,system-ui,sans-serif}
+header{padding:14px 18px 6px}h1{font-size:19px;margin:0}#now{color:var(--mut);margin-top:2px;min-height:22px}
+main{display:flex;flex-wrap:wrap;gap:14px;padding:8px 18px 24px}section{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:12px}
+#bw{flex:2 1 440px}#side{flex:1 1 300px;display:flex;flex-direction:column;gap:14px}h2{font-size:14px;margin:0 0 8px}
+canvas{width:100%;display:block}#key{display:flex;flex-wrap:wrap;gap:4px 14px;margin-top:8px;color:var(--mut);font-size:13px}#key i{display:inline-block;width:11px;height:11px;border-radius:2px;margin-right:5px;vertical-align:-1px}
+table{border-collapse:collapse;width:100%;font-variant-numeric:tabular-nums}td,th{padding:4px 4px;border-top:1px solid var(--line);text-align:left;font-weight:400}th{color:var(--mut);font-size:13px}
+.ok{color:var(--ok);font-weight:600}.bad{color:var(--bad);font-weight:600}ol{margin:0;padding:0;list-style:none;max-height:210px;overflow:auto;font-size:14px}li{padding:3px 0;border-top:1px solid var(--line)}li:first-child{border:0;font-weight:600}
+#score{font-size:26px;font-weight:650}
+</style>
+<header><h1 id=title>Buck converter, live</h1><div id=now>Starting…</div></header>
+<main><section id=bw><canvas id=b></canvas><div id=key></div></section>
+<div id=side><section><h2>Does this board work?</h2><div id=score>–</div><table id=spec></table></section>
+<section id=ws hidden><h2 id=wt></h2><canvas id=w></canvas></section>
+<section id=ts hidden><h2>Learning progress</h2><canvas id=t></canvas></section>
+<section id=cs hidden><h2>Comparison</h2><table id=cmp></table></section>
+<section><h2>What just happened</h2><ol id=log></ol></section></div></main>
+<script>
+const $=i=>document.getElementById(i),NC={VIN:'#c8442f',SW:'#e09a1a',VOUT:'#2d7dc4',GND:'#5d6b64',BOOT:'#8d55b8',FB:'#2a9a78',EN:'#7a8f2a',SS:'#b05a86'},NN={VIN:'12 V input',SW:'Switching (noisy)',VOUT:'3.3 V output',GND:'Ground',FB:'Voltage sensing',BOOT:'Driver supply',EN:'Enable',SS:'Soft start'};
+$('key').innerHTML=Object.keys(NN).map(k=>`<span><i style="background:${NC[k]}"></i>${NN[k]}</span>`).join('');
+function fit(c,asp){const w=c.clientWidth||400,h=w*asp,d=devicePixelRatio||1;if(c.width!=Math.round(w*d)||c.height!=Math.round(h*d)){c.width=Math.round(w*d);c.height=Math.round(h*d)}c.style.height=h+'px';const x=c.getContext('2d');x.setTransform(d,0,0,d,0,0);x.clearRect(0,0,w,h);return[x,w,h]}
+function board(B){const[x,w,h]=fit($('b'),(B.H+2)/(B.W+2)),s=w/(B.W+2);x.save();x.scale(s,s);x.translate(1,1);
+x.fillStyle='#e9efe9';x.strokeStyle='#8fa297';x.lineWidth=.15;x.beginPath();x.roundRect(0,0,B.W,B.H,.8);x.fill();x.stroke();
+for(const pass of[1,0])for(const t of B.tracks||[])if(t[5]==pass){x.globalAlpha=pass?.35:.8;x.strokeStyle=NC[t[6]]||'#888';x.lineWidth=t[4];x.lineCap='round';x.setLineDash(pass?[.8,.8]:[]);x.beginPath();x.moveTo(t[0],t[1]);x.lineTo(t[2],t[3]);x.stroke()}
+x.setLineDash([]);x.globalAlpha=1;for(const p of B.parts){x.fillStyle='rgba(40,50,46,.10)';x.strokeStyle='#4b5852';x.lineWidth=.1;x.fillRect(p.x-p.w/2,p.y-p.h/2,p.w,p.h);x.strokeRect(p.x-p.w/2,p.y-p.h/2,p.w,p.h);
+for(const q of p.pads){x.fillStyle=NC[q.net]||'#999';x.fillRect(q.x-q.w/2,q.y-q.h/2,q.w,q.h)}}
+for(const v of B.vias||[]){x.fillStyle='#fff';x.strokeStyle=NC[v[2]];x.lineWidth=.18;x.beginPath();x.arc(v[0],v[1],.22,0,7);x.fill();x.stroke()}
+x.font='600 1px system-ui';x.textAlign='center';x.textBaseline='middle';x.fillStyle='#111';x.strokeStyle='rgba(255,255,255,.85)';x.lineWidth=.3;for(const p of B.parts){x.strokeText(p.ref,p.x,p.y);x.fillText(p.ref,p.x,p.y)}x.restore()}
+function plot(id,S,o={}){const[x,w,h]=fit($(id),.5),L=44,R=8,T=8,Bm=30;let X=[],Y=[];S.forEach(s=>s.d.forEach(p=>{X.push(p[0]);Y.push(p[1])}));if(!X.length)return;let a=Math.min(...X),b=Math.max(...X),c=Math.min(...Y),d=Math.max(...Y);if(d-c<1e-9){d+=1;c-=1}const px=v=>L+(v-a)/((b-a)||1)*(w-L-R),py=v=>h-Bm-(v-c)/(d-c)*(h-T-Bm);
+x.font='12px system-ui';x.fillStyle='#66716c';x.strokeStyle='#dfe4e0';for(let i=0;i<4;i++){const v=c+(d-c)*i/3;x.beginPath();x.moveTo(L,py(v));x.lineTo(w-R,py(v));x.stroke();x.textAlign='right';x.fillText(v.toFixed(Math.abs(d-c)<3?2:0),L-5,py(v)+4)}x.textAlign='center';x.fillText(o.x||'',(L+w)/2,h-6);
+let k=0;S.forEach(s=>{x.strokeStyle=s.c;x.lineWidth=1.8;x.beginPath();s.d.forEach((p,i)=>i?x.lineTo(px(p[0]),py(p[1])):x.moveTo(px(p[0]),py(p[1])));x.stroke();x.fillStyle=s.c;x.textAlign='left';if(s.n)x.fillText(s.n,L+8+110*k++,T+10)})}
+let last='';async function tick(){try{const r=await(await fetch('state.json?'+Date.now())).text();if(r!=last){last=r;const s=JSON.parse(r);$('title').textContent=s.title||'';$('now').textContent=s.now||'';if(s.board)board(s.board);
+$('score').textContent=s.verdict||'–';$('score').className=s.pass===true?'ok':s.pass===false?'bad':'';$('spec').innerHTML=(s.specs||[]).map(q=>`<tr><td>${q[0]}</td><td>${q[1]}</td><td class=${q[2]?'ok':'bad'}>${q[2]?'Pass':'Fail'}</td></tr>`).join('');
+$('ws').hidden=!s.wave;if(s.wave){$('wt').textContent=s.wave.title;plot('w',s.wave.series,{x:s.wave.x})}$('ts').hidden=!s.train;if(s.train)plot('t',s.train,{x:'practice boards completed'});
+$('cs').hidden=!s.cmp;if(s.cmp)$('cmp').innerHTML='<tr>'+s.cmp[0].map(c=>`<th>${c}</th>`).join('')+'</tr>'+s.cmp.slice(1).map(r=>'<tr>'+r.map(c=>`<td>${c}</td>`).join('')+'</tr>').join('');
+$('log').innerHTML=(s.log||[]).slice().reverse().map(l=>`<li>${l}</li>`).join('')}}catch(e){}setTimeout(tick,200)}tick();addEventListener('resize',()=>{last=''});
+</script>

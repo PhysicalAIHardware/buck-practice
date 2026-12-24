@@ -1,0 +1,41 @@
+# PCB layout policy
+
+Type the volts and amps you need, and a trained policy lays out a buck converter board (a circuit that steps a voltage down). Outside tools then check whether it works.
+
+```bash
+.venv/bin/python make_board.py "12 V in, 3.3 V out, 2 A"
+```
+
+You get a KiCad board, a picture, and a pass/fail report in `boards/`. It accepts 9 to 15 V in, 2.5 to 5 V out, and 1 to 2.5 A.
+
+**Simulation only.** No board has been built or reviewed by an engineer, and part values are assumed. Don't order one yet.
+
+## Results
+30 secret requests, drawn after training. Each board was graded by KiCad, FastHenry and ngspice under three operating conditions and at three simulation settings, with the worst result counting.
+
+| Method | Boards that work |
+|---|---|
+| Rule-based designer | 16 of 30 |
+| Search, 64 tries per board | 19 of 30 (1 could not be graded, counted as not working) |
+| **Policy, one try** | **27 of 30** |
+| Policy, best of 64 tries | 27 of 30 |
+
+The exam does not cover heat, sensing noise or current capacity; only the training score checks those. Details: [design document](docs/buck_design.md) and [exam report](verify/exams/20261224-024535/report.json).
+
+## Setup (macOS only)
+Install [KiCad 10](https://www.kicad.org/) into Applications and ngspice (`brew install ngspice`), then:
+
+```bash
+./setup.sh
+```
+
+## What's here
+
+| Folder | Contents |
+|---|---|
+| `buck/` | Board model, router, training score, policy, training |
+| `verify/` | Independent checks and sealed exams. Never used in training |
+| `dataset/`, `REPORT.md` | 304 PCB design principles with sources, and the research report |
+| `experiment/` | Earlier experiment on placing decoupling capacitors |
+| `docs/` | Design notes and the [microcontroller board plan](docs/microcontroller_plan.md) (not built) |
+| `finished_boards/` | Example boards from the first version |

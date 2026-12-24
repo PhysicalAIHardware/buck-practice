@@ -1,0 +1,37 @@
+(version 1)
+# Generated from dataset/principles.json. Interface-scoped vendor limits, not universal rules.
+# TL-024: s_pp >= 5*w  (example: w = 6 mil gives 30 mil)
+# High-Speed Interface Layout Guidelines (SPRAAR7J), PDF p. 9 (printed p. 9)
+(rule "TL-024 Five-width spacing between differential pairs"
+  (condition "A.hasNetclass('HS_USB3') && B.hasNetclass('HS_USB3') && !AB.isCoupledDiffPair() && A.Type == 'Track' && B.Type == 'Track'")
+  (constraint clearance (min 0.762mm)))
+# TL-025: d_any >= 30 mil ; d_periodic >= 50 mil
+# High-Speed Interface Layout Guidelines (SPRAAR7J), PDF p. 9 (printed p. 9)
+(rule "TL-025 Keep-out from other and periodic signals"
+  (condition "A.hasNetclass('HS_USB3') && !B.hasNetclass('HS_USB3') && A.Type == 'Track' && B.Type == 'Track'")
+  (constraint clearance (min 0.762mm)))
+# TL-027: abs(L_P - L_N) <= dL_max ; dL_max = 5 mil (USB3/SATA/PCIe/HDMI/SGMII) or 50 mil (USB2.0)
+# High-Speed Interface Layout Guidelines (SPRAAR7J), PDF p. 16 (printed p. 16)
+(rule "TL-027 Intra-pair length mismatch limit"
+  (condition "A.hasNetclass('HS_USB3')")
+  (constraint skew (max 0.127mm) (within_diff_pairs)))
+# TL-031: L_total <= Lmax ; AM57xx: USB3 3500, SATA 3500, PCIe 4700, HDMI 4000, USB2.0 12000 mil
+# High-Speed Interface Layout Guidelines (SPRAAR7J), PDF p. 16 (printed p. 16)
+(rule "TL-031 Maximum total trace length per serial interface"
+  (condition "A.hasNetclass('HS_USB3')")
+  (constraint length (max 88.90mm)))
+# TL-045: N_via(trace) <= Nmax ; AM57xx: PCIe/SATA/HDMI 0, USB3 2, USB2.0 4
+# High-Speed Interface Layout Guidelines (SPRAAR7J), PDF p. 16 (printed p. 16)
+(rule "TL-045 Via count limits per interface"
+  (condition "A.hasNetclass('HS_USB3')")
+  (constraint via_count (max 2)))
+# TL-049: theta_bend >= 135 deg for every vertex
+# High-Speed Interface Layout Guidelines (SPRAAR7J), PDF p. 13 (printed p. 13)
+(rule "TL-049 Obtuse bends instead of right angles"
+  (condition "A.hasNetclass('HS_USB3')")
+  (constraint track_angle (min 135)))
+# ECSS-044: track-edge >= 0.7 mm; track-mechanical part >= 1.0 mm (rec. 2.0); track-NPTH >= 0.4 mm; via pad-mechanical hole >= 1.0 mm; track-screw >= 0.5 mm; surf
+# Space product assurance - Design rules for printed circuit boards (ECSS-Q-ST-70-12C), PDF p. 116 (printed p. 116)
+(rule "ECSS-044 Surface copper clearance to edges, holes and hardware"
+  (condition "A.Type == 'Track'")
+  (constraint edge_clearance (min 0.7mm)))

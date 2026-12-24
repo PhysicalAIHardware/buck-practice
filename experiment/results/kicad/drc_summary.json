@@ -1,0 +1,117 @@
+{
+ "b0_rule_balanced": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b1_rule_balanced": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b2_rule_balanced": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b0_ppo_std": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b1_ppo_std": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b2_ppo_std": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b0_ppo_mask": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b1_ppo_mask": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b2_ppo_mask": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b0_ppo_knowledge": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b1_ppo_knowledge": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b2_ppo_knowledge": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b0_ppo_physics": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b1_ppo_physics": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b2_ppo_physics": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b0_ppo_proxy": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b1_ppo_proxy": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "b2_ppo_proxy": {
+  "violations": {
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ },
+ "negative_control_cap_inside_ic": {
+  "violations": {
+   "courtyards_overlap": 1,
+   "isolated_copper": 2
+  },
+  "unconnected": 18
+ }
+}

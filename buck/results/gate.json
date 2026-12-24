@@ -1,0 +1,84 @@
+{
+ "table": [
+  [
+   "Board type",
+   "Average score",
+   "Works",
+   "Ranked below the good board"
+  ],
+  [
+   "Good (simple rules)",
+   "0.23",
+   "67%",
+   ""
+  ],
+  [
+   "Input capacitors far from the chip",
+   "-0.31",
+   "2%",
+   "75%"
+  ],
+  [
+   "Diode far from the chip",
+   "-0.36",
+   "3%",
+   "83%"
+  ],
+  [
+   "Voltage sensing beside the noisy switch",
+   "-0.21",
+   "9%",
+   "69%"
+  ],
+  [
+   "Output capacitors far away",
+   "0.19",
+   "67%",
+   "67%"
+  ],
+  [
+   "Heavy parts and capacitors all far",
+   "-0.40",
+   "3%",
+   "83%"
+  ],
+  [
+   "Parts placed at random",
+   "-0.65",
+   "0%",
+   "90%"
+  ]
+ ],
+ "reaction": {
+  "input capacitors far from the chip": [
+   "stress",
+   1.3588292981642662,
+   1.0,
+   87
+  ],
+  "diode far from the chip": [
+   "stress",
+   1.2965498599887404,
+   0.989010989010989,
+   91
+  ],
+  "voltage sensing beside the noisy switch": [
+   "pick",
+   5.0772540139583775,
+   0.9782608695652174,
+   92
+  ],
+  "output capacitors far away": [
+   "ripple",
+   2.3974116904347196,
+   0.7634408602150538,
+   93
+  ],
+  "heavy parts and capacitors all far": [
+   "cu",
+   2.048902749073948,
+   1.0,
+   85
+  ]
+ }
+}

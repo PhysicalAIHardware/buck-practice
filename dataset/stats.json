@@ -1,0 +1,124 @@
+{
+ "raw": 357,
+ "merged_away": 53,
+ "final": 304,
+ "category": {
+  "impedance_control": 12,
+  "differential_pairs": 16,
+  "timing": 12,
+  "transmission_lines": 6,
+  "parasitics": 12,
+  "signal_integrity": 10,
+  "crosstalk": 10,
+  "trace_routing": 18,
+  "grounding_return_paths": 17,
+  "emc": 17,
+  "power_integrity": 10,
+  "via_geometry": 25,
+  "component_placement": 34,
+  "layer_stackup": 19,
+  "decoupling": 20,
+  "mechanical": 6,
+  "manufacturing_assembly": 25,
+  "thermal": 26,
+  "reliability": 9
+ },
+ "principle_type": {
+  "engineering_approximation": 76,
+  "fundamental_physical": 19,
+  "empirical_heuristic": 122,
+  "device_specific": 29,
+  "manufacturing_requirement": 58
+ },
+ "constraint_type": {
+  "analytical_approximation": 40,
+  "geometric_relationship": 23,
+  "inequality_constraint": 124,
+  "optimization_objective": 59,
+  "equality_constraint": 14,
+  "graph_constraint": 22,
+  "empirical_model": 16,
+  "simulation_based": 6
+ },
+ "formula_origin": {
+  "source_rule_formalized": 181,
+  "proposed_proxy": 60,
+  "source_equation": 63
+ },
+ "cost_tier": {
+  "T1": 142,
+  "T0": 130,
+  "T2": 20,
+  "T3": 10,
+  "T4": 2
+ },
+ "rl_role_primary": {
+  "feasibility_constraint": 100,
+  "dense_reward": 92,
+  "action_mask": 26,
+  "planning_heuristic": 31,
+  "observation_feature": 15,
+  "verification_criterion": 36,
+  "terminal_reward": 4
+ },
+ "representation_primary": {
+  "geometric_graph": 53,
+  "continuous_geometry": 98,
+  "layered_graph": 53,
+  "netlist_graph": 45,
+  "circuit_matrix": 27,
+  "heterogeneous_graph": 15,
+  "hybrid": 4,
+  "occupancy_grid": 6,
+  "em_field": 3
+ },
+ "evidence_quality": {
+  "vendor_primary, source gives no derivation": 181,
+  "vendor_primary": 46,
+  "standard, source gives no derivation": 54,
+  "standard": 1,
+  "peer_reviewed": 11,
+  "peer_reviewed, source gives no derivation": 1,
+  "preprint": 1,
+  "preprint, source gives no derivation": 1,
+  "tool_documentation": 1,
+  "tool_documentation, source gives no derivation": 7
+ },
+ "differentiable": {
+  "True": 225,
+  "False": 79
+ },
+ "incremental": {
+  "True": 293,
+  "False": 11
+ },
+ "source": {
+  "Transmission Line RAPIDESIGNER Operation and Applications Guide (AN-905, SNLA035)": 10,
+  "High-Speed Layout Guidelines (SCAA082A)": 7,
+  "High frequency design considerations (AN12298)": 7,
+  "High Speed Layout Design Guidelines (AN2536)": 11,
+  "High-Speed Interface Layout Guidelines (SPRAAR7J)": 29,
+  "PCB Design Guidelines For Reduced EMI (SZZA009)": 18,
+  "AN-2155 Layout Tips for EMI Reduction in DC/DC Converters (SNVA638A)": 7,
+  "Five steps to a great PCB layout for a step-down converter (SLYT614)": 8,
+  "AN-1149 Layout Guidelines for Switching Power Supplies (SNVA021C)": 5,
+  "HEV/EV Traction Inverter Design Guide Using Isolated IGBT and SiC Gate Drivers (SLUA963B)": 2,
+  "High Speed Analog Design and Application Seminar, Section 5: High Speed PCB Layout Techniques (SLYP173)": 14,
+  "7 Series FPGAs PCB Design Guide (UG483)": 41,
+  "AN-2020 Thermal Design By Insight, Not Hindsight (SNVA419C)": 15,
+  "Semiconductor and IC Package Thermal Metrics (SPRA953D)": 5,
+  "PowerPAD Thermally Enhanced Package (SLMA002H)": 7,
+  "QFN and SON PCB Attachment (SLUA271C)": 10,
+  "Best Practices for Board Layout of Motor Drivers (SLVA959B)": 8,
+  "ESD Protection Layout Guide (SLVA680A)": 9,
+  "Space product assurance - Design rules for printed circuit boards (ECSS-Q-ST-70-12C)": 55,
+  "Cypress: VLSI-Inspired PCB Placement with GPU Acceleration": 4,
+  "Net Separation-Oriented Printed Circuit Board Placement via Margin Maximization": 5,
+  "Component Centric Placement Using Deep Reinforcement Learning": 2,
+  "Decoupling Optimization for Complex PDN Structures Using Deep Reinforcement Learning": 3,
+  "AN2867: Guidelines for oscillator design on STM8AF/AL/S and STM32 MCUs/MPUs": 6,
+  "AN4488: Getting started with STM32F4xxxx MCU hardware development": 7,
+  "High-Speed Operational Amplifier Layout Made Easy (SLOA046)": 1,
+  "KiCad PCB Editor manual": 8
+ }
+}

@@ -1,0 +1,874 @@
+{
+ "severity_counts": {
+  "none": 226,
+  "minor": 58,
+  "major": 20
+ },
+ "audited": 304,
+ "records_before": 304,
+ "records_after": 304,
+ "changes": [
+  {
+   "id": "AMD-039",
+   "action": "patched",
+   "fields": [
+    "description",
+    "exceptions",
+    "formula_note",
+    "formula_origin",
+    "mathematical_expression",
+    "name",
+    "physical_basis"
+   ],
+   "reason": "major: 0.4 is a condition threshold in UG483 p.59, not a lower limit on w/s."
+  },
+  {
+   "id": "ECSS-056",
+   "action": "patched",
+   "fields": [
+    "description",
+    "exceptions",
+    "formula_note",
+    "formula_origin",
+    "limitations",
+    "mathematical_expression",
+    "principle_type",
+    "source",
+    "variables"
+   ],
+   "reason": "major: doubled Z distance is one of three permitted methods (13.9.3.1a), not mandatory; clauses are normative requirements."
+  },
+  {
+   "id": "TH-016",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "description",
+    "exceptions",
+    "formula_note",
+    "formula_origin",
+    "limitations",
+    "mathematical_expression",
+    "name",
+    "required_inputs",
+    "units",
+    "variables"
+   ],
+   "reason": "major: plane-count minimum and pad-to-board-edge advice are not on the cited page, and the 50% was expressed on the wrong base."
+  },
+  {
+   "id": "AMD-045",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "formula_note",
+    "formula_origin",
+    "limitations",
+    "mathematical_expression"
+   ],
+   "reason": "major: 65 fF is a simulated example result, not a target; condition on not widening the jog-out was missing."
+  },
+  {
+   "id": "TL-021",
+   "action": "patched",
+   "fields": [
+    "description",
+    "formula_note",
+    "formula_origin",
+    "limitations",
+    "mathematical_expression"
+   ],
+   "reason": "minor: linear law is the extractor's fit, so origin is proposed_proxy; 'per 1 V' could not be found in the source text."
+  },
+  {
+   "id": "TL-052",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "formula_origin",
+    "limitations",
+    "mathematical_expression"
+   ],
+   "reason": "minor: stub term was applied to surface-mount parts as well."
+  },
+  {
+   "id": "TL-050",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "description",
+    "design_variables",
+    "limitations",
+    "name",
+    "variables"
+   ],
+   "reason": "Section 3.11 and Figure 3-10 concern bends in high-speed differential signals, not tuning structures."
+  },
+  {
+   "id": "ECSS-027",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "limitations",
+    "source"
+   ],
+   "reason": "Omitted mandatory amendments and validity limits of 13.6.3c and 13.6.4.2a-b (PDF p. 92-93)."
+  },
+  {
+   "id": "ECSS-022",
+   "action": "patched",
+   "fields": [
+    "description",
+    "limitations",
+    "mathematical_expression",
+    "required_inputs",
+    "source",
+    "units",
+    "variables"
+   ],
+   "reason": "Record covered only standard insulation and extended the hole-to-hole drawing allowance to heat sinks."
+  },
+  {
+   "id": "ECSS-003",
+   "action": "patched",
+   "fields": [
+    "description",
+    "exceptions",
+    "mathematical_expression",
+    "proxy_metrics",
+    "required_inputs",
+    "units",
+    "variables"
+   ],
+   "reason": "Normal-pitch-outside-footprint (7.4.5e) and the impedance-control permission (7.4.5c) are internal-layer rules; external layers follow 7.4.3g. Review Item omitted."
+  },
+  {
+   "id": "MIX-054",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "description",
+    "evaluation_method",
+    "exceptions",
+    "formula_note",
+    "formula_origin",
+    "limitations",
+    "mathematical_expression",
+    "name",
+    "physical_basis",
+    "principle_type",
+    "proxy_metrics",
+    "required_inputs",
+    "source",
+    "units",
+    "variables"
+   ],
+   "reason": "Current-based width and high-current exception are not in the source; count and heatsink rules are user-set custom-rule examples; not a manufacturing requirement."
+  },
+  {
+   "id": "AMD-046",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "limitations",
+    "mathematical_expression"
+   ],
+   "reason": "3D verification condition omitted; no-routing limitation is not in the cited pages."
+  },
+  {
+   "id": "MIX-027",
+   "action": "patched",
+   "fields": [
+    "description",
+    "limitations",
+    "principle_type"
+   ],
+   "reason": "Source presents these stack-ups as examples and a starting point; qualitative recommendation."
+  },
+  {
+   "id": "TH-025",
+   "action": "patched",
+   "fields": [
+    "principle_type"
+   ],
+   "reason": "Qualitative recommendation, not an approximation model."
+  },
+  {
+   "id": "EMC-001",
+   "action": "patched",
+   "fields": [
+    "limitations",
+    "variables"
+   ],
+   "reason": "The variable note claimed free-space speed reproduces the source numbers; lambda/50 does not reproduce the 4 in example."
+  },
+  {
+   "id": "ECSS-013",
+   "action": "patched",
+   "fields": [
+    "mathematical_expression",
+    "units",
+    "variables"
+   ],
+   "reason": "Finished-insulation verification and Review Item conditions of 7.1.3f.4-5 and g.3-4 were missing from an 'only if' expression."
+  },
+  {
+   "id": "ECSS-016",
+   "action": "patched",
+   "fields": [
+    "evaluation_method",
+    "formula_note",
+    "limitations",
+    "mathematical_expression",
+    "units",
+    "variables"
+   ],
+   "reason": "10 cm2 appears as an enforced trigger for gridding, but 7.6a recommends openings in copper planes generally and gives 10 cm2 only in a 'for example' note; the offset between layers (7.6b) is missing from the expression."
+  },
+  {
+   "id": "ECSS-030",
+   "action": "patched",
+   "fields": [
+    "description",
+    "evaluation_method",
+    "exceptions",
+    "formula_note",
+    "formula_origin",
+    "limitations",
+    "mathematical_expression",
+    "required_inputs",
+    "units",
+    "variables"
+   ],
+   "reason": "N_via >= ceil(A_track/A_via) is enforced as mandatory, but 13.6.3f only requires a via to be rated with the temperature rise of a track of equal cross-section; its note says multiple vias CAN be used to match the track section. The barrel-area formula is also the extractor's own."
+  },
+  {
+   "id": "ECSS-001",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "mathematical_expression",
+    "units",
+    "variables"
+   ],
+   "reason": "Fine-pitch limits are offered without their conditions (7.4.3g, 7.4.5c-g): <= 30 V, 17 um base copper, restricted purpose, <= 20 mm length and conformal coating on external layers, review recording."
+  },
+  {
+   "id": "ECSS-006",
+   "action": "patched",
+   "fields": [
+    "mathematical_expression"
+   ],
+   "reason": "Pad-over-hole allowances are \"should\" recommendations (7.5.2d, f) but are written like the mandatory ring limits, and the 0.8 mm value applies to component holes only."
+  },
+  {
+   "id": "ECSS-007",
+   "action": "patched",
+   "fields": [
+    "limitations",
+    "mathematical_expression",
+    "rl_role",
+    "units",
+    "variables"
+   ],
+   "reason": "Informative example for one manufacturer is tagged as a feasibility constraint, and its 150/100 um drill allowances read as general constants."
+  },
+  {
+   "id": "ECSS-019",
+   "action": "patched",
+   "fields": [
+    "limitations"
+   ],
+   "reason": "The coated 120 um floor is given for all external layers, but Table 13-7 and Table 7-4 allow it only for fine pitch; normal pitch needs 160 um (240 um above 70 um copper). This override is not mentioned."
+  },
+  {
+   "id": "ECSS-024",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "mathematical_expression"
+   ],
+   "reason": "Method 3 (no overlap) omits the condition that the single-insulation Z distance is still maintained (13.9.3.1a.3), and method 2 omits its two permitted constructions."
+  },
+  {
+   "id": "ECSS-029",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "formula_origin",
+    "mathematical_expression"
+   ],
+   "reason": "The simple summation of areas and currents is the extractor's reading; the source only names an equivalent cross-section and equivalent current and defers to IPC-2152."
+  },
+  {
+   "id": "ECSS-032",
+   "action": "patched",
+   "fields": [
+    "mathematical_expression"
+   ],
+   "reason": "13.4e is a recommendation (should), but the expression states the 35 um minimum as an unqualified limit."
+  },
+  {
+   "id": "ECSS-046",
+   "action": "patched",
+   "fields": [
+    "mathematical_expression"
+   ],
+   "reason": "14.3.2c is a recommendation (should) and 14.3.2d allows a narrower strip after consultation, but the expression is an unqualified limit."
+  },
+  {
+   "id": "ECSS-051",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "mathematical_expression"
+   ],
+   "reason": "The specified fillet allowances (M1, M2, M3), needed to evaluate the equations, are omitted, as is their dependence on package type."
+  },
+  {
+   "id": "MIX-050",
+   "action": "patched",
+   "fields": [
+    "physical_basis"
+   ],
+   "reason": "The claim that narrow mask strips peel or fail to print is not in the manual and is not marked as an analyst note."
+  },
+  {
+   "id": "MIX-052",
+   "action": "patched",
+   "fields": [
+    "assumptions",
+    "exceptions",
+    "physical_basis"
+   ],
+   "reason": "Exception is too broad: pairs are skipped only when neither hole is mechanically drilled; a microvia next to a drilled hole is checked (p. 180). The \"weakens the material\" rationale is not in the manual."
+  },
+  {
+   "id": "MIX-053",
+   "action": "patched",
+   "fields": [
+    "exceptions",
+    "physical_basis"
+   ],
+   "reason": "The same-insulation-domain exception and the contamination rationale are not in the manual and are not marked as analyst notes."
+  },
+  {
+   "id": "MIX-024",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "description",
+    "formula_note",
+    "limitations",
+    "mathematical_expression",
+    "variables"
+   ],
+   "reason": "The clock-match limit is applied to Quad-SPI, but section 8.4.3 (PDF p. 40) only states matching within the data group (+/-10 mm); data-to-clock matching is stated only for SDMMC (p. 38) and FMC (p. 39). A tool would enforce a Quad-SPI clock match the source does not give. SRAM is also not named in the FMC layout list, which is written around SDCLK."
+  },
+  {
+   "id": "TH-024",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "assumptions",
+    "description",
+    "evaluation_method",
+    "exceptions",
+    "formula_note",
+    "mathematical_expression",
+    "name",
+    "rl_role",
+    "variables"
+   ],
+   "reason": "A component-side cap is made mandatory for every unplugged via. The source introduces it as an alternative to a small via drill (0.33 mm or less, which it says works well), and its own Figure 11 pattern shows 0.33 mm vias in the soldered area. As a feasibility constraint this rejects a layout the source accepts; only the cap size, when a cap is used, is a stated minimum."
+  },
+  {
+   "id": "TH-060",
+   "action": "patched",
+   "fields": [
+    "constraint_type",
+    "formula_note",
+    "limitations",
+    "mathematical_expression",
+    "rl_role"
+   ],
+   "reason": "n_stitch >= 4 is an invented limit: the source only describes the Figure 2-8 example as having four stitching vias and gives no minimum count. The record concedes this in its limitations but still enforces 4 as a feasibility constraint."
+  },
+  {
+   "id": "TH-021",
+   "action": "patched",
+   "fields": [
+    "mathematical_expression"
+   ],
+   "reason": "The body-minus-2.0 mm limit is stated for TQFP only but the expression is unconditional. The example lands of Figure 10 for other families would violate it (e.g. 24-pin PWP land 8.43 mm long)."
+  },
+  {
+   "id": "TH-022",
+   "action": "patched",
+   "fields": [
+    "evaluation_method",
+    "formula_note",
+    "limitations",
+    "mathematical_expression",
+    "rl_role"
+   ],
+   "reason": "Five to nine vias is stated as adequate for most small-die applications, not as a window, and fewer vias are explicitly allowed; about 1% barrel copper is a property of the example patterns in Figure 10, not a target. The expression and evaluation method present both as conditions to meet."
+  },
+  {
+   "id": "TH-028",
+   "action": "patched",
+   "fields": [
+    "description",
+    "evaluation_method",
+    "formula_note",
+    "mathematical_expression",
+    "rl_role"
+   ],
+   "reason": "The 0.1 to 0.14 mm oversize is given as what openings typically are, subject to the fabricator, and is not tied to pitch >= 0.65 mm; the expression makes it a hard window with that pitch condition. NSMD is recommended, while SMD is also acceptable (section 3.1)."
+  },
+  {
+   "id": "TH-037",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "limitations"
+   ],
+   "reason": "The record says the keep-out size is not stated, but Figure 3-5 on the cited page labels an example pin 1 via keep-out area of 0.72 mm square."
+  },
+  {
+   "id": "TH-054",
+   "action": "patched",
+   "fields": [
+    "constraint_type",
+    "evaluation_method",
+    "formula_note",
+    "limitations",
+    "mathematical_expression",
+    "required_inputs",
+    "rl_role",
+    "units",
+    "variables"
+   ],
+   "reason": "Labelled source_equation, but the enforceable part of the expression, \"<= V_IC_max\", is not printed in the source; only the equation for V_ESD is."
+  },
+  {
+   "id": "EMC-061",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "description",
+    "exceptions",
+    "formula_note",
+    "limitations",
+    "mathematical_expression",
+    "name"
+   ],
+   "reason": "Labelled source_equation, but 'keep f_zero above the open-loop intersection' is not printed or stated; the source goal is a closure rate as close as possible to 20 dB/decade (PDF p. 28). C_comp is joined as a mandatory equality although p. 28 lists it as one of several alternative remedies, and with it fitted f_zero need not lie above the intersection. 1 pF is an illustrative value, not a limit, so the name misleads."
+  },
+  {
+   "id": "EMC-063",
+   "action": "patched",
+   "fields": [
+    "description",
+    "exceptions",
+    "formula_note",
+    "limitations",
+    "mathematical_expression",
+    "name"
+   ],
+   "reason": "Labelled source_equation, but the enforceable part 'keep f_pole above the loop crossover' is the extractor's own. The source only asks for a closure rate near 20 dB/decade and accepts a series resistor, higher gain or noise gain, or feedback compensation instead (PDF p. 29-30), so the inequality would reject layouts the source allows."
+  },
+  {
+   "id": "EMC-059",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "description",
+    "exceptions",
+    "formula_note",
+    "mathematical_expression",
+    "name",
+    "variables"
+   ],
+   "reason": "Expression applies < 5 mm and same-layer to every bypass capacitor as a feasibility constraint. The same source (PDF p. 35) deliberately places only the 100 pF high-frequency capacitors next to the amplifier and the larger ones farther away behind ferrite chips; same-layer mounting is advised 'for best results', not required."
+  },
+  {
+   "id": "EMC-042",
+   "action": "patched",
+   "fields": [
+    "constraint_type",
+    "description",
+    "exceptions",
+    "formula_note",
+    "limitations",
+    "mathematical_expression",
+    "rl_role"
+   ],
+   "reason": "Source says that on boards with more than two layers a ground plane 'can be used' to separate power and signal planes for improved performance; the record makes it a mandatory existence constraint with a feasibility role."
+  },
+  {
+   "id": "EMC-028",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "formula_origin",
+    "limitations"
+   ],
+   "reason": "Only V = L*dI/dt is a printed equation; the enforceable part, minimum distance subject to manufacturing spacing, is stated in words, so source_equation is not the right origin."
+  },
+  {
+   "id": "EMC-052",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "limitations",
+    "mathematical_expression"
+   ],
+   "reason": "Exact zero asymmetry is stricter than the source, which says the capacitors should optimally be symmetrical and paths kept as symmetrical as possible (PDF p. 9-10)."
+  },
+  {
+   "id": "EMC-032",
+   "action": "patched",
+   "fields": [
+    "physical_basis"
+   ],
+   "reason": "Physical basis calls switch-node vias harmless. The source says their inductance is not critical but that they create additional EMI through the longer routing (PDF p. 4)."
+  },
+  {
+   "id": "EMC-035",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "limitations",
+    "mathematical_expression"
+   ],
+   "reason": "Source wording is qualified: the thermal pad is 'typically' the tie point and vias from quiet grounds to the system plane are 'not generally recommended'. The expression makes both absolute."
+  },
+  {
+   "id": "EMC-041",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "description",
+    "limitations"
+   ],
+   "reason": "Omits the source condition that open-core inductors are acceptable only if they also have low EMI characteristics, and its remark that stick cores are usually the noisiest."
+  },
+  {
+   "id": "TL-009",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "mathematical_expression",
+    "units"
+   ],
+   "reason": "Printed equation is L0 = Z0*Td x 1e-3 nH/cm. The expression omits the factor and hides it in the units entry, so evaluating it as written is wrong by 1000."
+  },
+  {
+   "id": "TH-005",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "limitations",
+    "mathematical_expression"
+   ],
+   "reason": "261 degC/W is given for a 65 mil (0.165 cm) long via (Table 1, PDF p. 4); the expression states only drill size and plating, so it would be misapplied to other board thicknesses."
+  },
+  {
+   "id": "TH-010",
+   "action": "patched",
+   "fields": [
+    "mathematical_expression",
+    "units",
+    "variables"
+   ],
+   "reason": "'1000 degC/W per cm2' has the wrong dimension and implies resistance growing with area; the source gives 1000 degC*cm2/W, i.e. 1000 degC/W for a 1 cm2 patch."
+  },
+  {
+   "id": "TH-015",
+   "action": "patched",
+   "fields": [
+    "description",
+    "limitations"
+   ],
+   "reason": "Description says the velocity yields a still-air coefficient, but the source notes that this gives convection only (7.484 W/m2K in the example), needs radiation added, and suggests 0.5 m/s as a starting value to lump radiation in."
+  },
+  {
+   "id": "TL-043",
+   "action": "patched",
+   "fields": [
+    "constraint_type",
+    "description",
+    "formula_note",
+    "limitations",
+    "mathematical_expression",
+    "proxy_metrics",
+    "rl_role"
+   ],
+   "reason": "Guide value was enforced as a hard minimum."
+  },
+  {
+   "id": "EMC-010",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "exceptions",
+    "formula_note",
+    "mathematical_expression"
+   ],
+   "reason": "Remove invented upper limits on series resistance and restore the stated allowance for higher values."
+  },
+  {
+   "id": "EMC-019",
+   "action": "patched",
+   "fields": [
+    "mathematical_expression"
+   ],
+   "reason": "Mark the screw count as a preference, as in the source."
+  },
+  {
+   "id": "EMC-023",
+   "action": "patched",
+   "fields": [
+    "description",
+    "limitations"
+   ],
+   "reason": "Move the inferred condition to an analyst note and state the formula correctly in the description."
+  },
+  {
+   "id": "EMC-025",
+   "action": "patched",
+   "fields": [
+    "formula_origin",
+    "mathematical_expression"
+   ],
+   "reason": "Fit coefficients are not in the source."
+  },
+  {
+   "id": "EMC-027",
+   "action": "patched",
+   "fields": [
+    "formula_origin",
+    "mathematical_expression"
+   ],
+   "reason": "Weight relation is not in the source."
+  },
+  {
+   "id": "EMC-002",
+   "action": "patched",
+   "fields": [
+    "description",
+    "exceptions"
+   ],
+   "reason": "Restore the stated hand-routing exception."
+  },
+  {
+   "id": "EMC-017",
+   "action": "patched",
+   "fields": [
+    "exceptions"
+   ],
+   "reason": "Add the stated shorter length for FM-band noise."
+  },
+  {
+   "id": "TH-018",
+   "action": "patched",
+   "fields": [
+    "exceptions"
+   ],
+   "reason": "Add the missing heat sink condition of Equation 5."
+  },
+  {
+   "id": "TL-034",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "mathematical_expression"
+   ],
+   "reason": "Make the window conditional on the chosen mitigation method."
+  },
+  {
+   "id": "TL-040",
+   "action": "patched",
+   "fields": [
+    "description",
+    "evaluation_method",
+    "limitations"
+   ],
+   "reason": "Remove the adjacency restriction that the source does not state."
+  },
+  {
+   "id": "TL-025",
+   "action": "patched",
+   "fields": [
+    "exceptions",
+    "limitations"
+   ],
+   "reason": "Align the exemption with section 3.4 and mention the 5W condition."
+  },
+  {
+   "id": "TL-064",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "mathematical_expression",
+    "units",
+    "variables"
+   ],
+   "reason": "Keep only the part of the expression the source states."
+  },
+  {
+   "id": "TL-023",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "mathematical_expression"
+   ],
+   "reason": "Keep only the stated rule in the expression; the score stays in proxy_metrics."
+  },
+  {
+   "id": "TL-030",
+   "action": "patched",
+   "fields": [
+    "exceptions"
+   ],
+   "reason": "Label the unsupported exemption as an analyst note."
+  },
+  {
+   "id": "AMD-020",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "formula_note",
+    "formula_origin",
+    "limitations",
+    "mathematical_expression",
+    "rl_role"
+   ],
+   "reason": "The guide says 50 or 75 um is sufficient for 7 series and that thinner than 50 um brings little benefit (PDF p. 31); it sets no permitted range. 'choose 50 um <= h <= 75 um' makes a sufficiency remark a two-sided limit that would reject thinner or thicker dielectrics. The 1.275 coefficient is the extractor's fit."
+  },
+  {
+   "id": "AMD-005",
+   "action": "patched",
+   "fields": [
+    "assumptions",
+    "formula_note",
+    "limitations",
+    "mathematical_expression",
+    "required_inputs",
+    "units",
+    "variables"
+   ],
+   "reason": "C_new >= N*C_0 is not in the source: PDF p. 24 conditions consolidation only on ESR and ESL equal to those of the parallel combination and says merely that the fewer parts are 'larger value'. The extra inequality would be enforced as a source rule."
+  },
+  {
+   "id": "AMD-038",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "constraint_type",
+    "description",
+    "formula_note",
+    "limitations",
+    "mathematical_expression",
+    "principle_type",
+    "rl_role",
+    "units",
+    "variables"
+   ],
+   "reason": "PDF p. 60 says +/-10% on Z0_odd is typical and can provide adequate performance, and that tighter is better at added cost. It is not a requirement, but the expression has 'require ... <= 0.10'. The actual rule is that wider traces reduce percentage variation (PDF p. 59), which is not a manufacturing requirement."
+  },
+  {
+   "id": "AMD-007",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "mathematical_expression",
+    "units",
+    "variables"
+   ],
+   "reason": "The expression does not encode the stated rule. Minimising |Z_c(f)| at one frequency can prefer a smaller C near its series resonance, whereas PDF p. 27 says to take the highest value in a given package and the smallest package for a given value."
+  },
+  {
+   "id": "AMD-047",
+   "action": "patched",
+   "fields": [
+    "limitations",
+    "mathematical_expression",
+    "rl_role",
+    "variables"
+   ],
+   "reason": "Figure 5-13 is labelled a design example, with antipads given as approximately 55 x 95 mil, and PDF p. 71 calls it a good starting point. The expression presents the ratios as an exact equality and the record lists a feasibility role."
+  },
+  {
+   "id": "AMD-004",
+   "action": "patched",
+   "fields": [
+    "exceptions",
+    "variables"
+   ],
+   "reason": "Tables 2-2 to 2-4 list a separate 47 uF capacitor for VCCO bank 0 and attach the four-bank sharing note only to the 'all other banks' column. Counting bank 0 in N_banks can understate the required number for Artix-7, Kintex-7 and Virtex-7."
+  },
+  {
+   "id": "AMD-009",
+   "action": "patched",
+   "fields": [
+    "applicability_conditions",
+    "limitations"
+   ],
+   "reason": "The applicability condition 'Via range quoted for full-stack vias on a 1.524 mm board' refers to a via inductance range that appears nowhere in the record, and it does not limit the resonance formula."
+  },
+  {
+   "id": "AMD-011",
+   "action": "patched",
+   "fields": [
+    "description",
+    "limitations",
+    "rl_role"
+   ],
+   "reason": "PDF p. 36 calls one tenth of a quarter wavelength 'a good target for most practical applications'. The record presents it as a feasibility limit without that qualifier."
+  },
+  {
+   "id": "AMD-031",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "mathematical_expression",
+    "units",
+    "variables"
+   ],
+   "reason": "The strongest statement on PDF p. 50, that driver series termination or a controlled impedance driver must never be used here, is missing from the expression, while 'no node with degree > 3' is the extractor's stand-in for avoiding a star."
+  },
+  {
+   "id": "TL-056",
+   "action": "patched",
+   "fields": [
+    "mathematical_expression",
+    "proxy_metrics",
+    "required_inputs",
+    "units",
+    "variables"
+   ],
+   "reason": "The impedance conditions in the same bullets on PDF p. 23 (less than 65 ohm at 3.0 V, less than 55 ohm at 1.8 V) are missing from the expression."
+  },
+  {
+   "id": "TL-058",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "mathematical_expression",
+    "proxy_metrics"
+   ],
+   "reason": "The expression includes penalty = sum(t_su*L), which is the extractor's own scoring form, although the origin is source_rule_formalized. Only the ordering is stated on PDF p. 15."
+  },
+  {
+   "id": "MIX-004",
+   "action": "patched",
+   "fields": [
+    "formula_note",
+    "mathematical_expression"
+   ],
+   "reason": "PDF p. 7 defines routability only as a ratio, and PDF p. 8 says higher is better. 'target RB = 1' is not stated as a criterion."
+  }
+ ]
+}

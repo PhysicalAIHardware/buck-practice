@@ -1,0 +1,119 @@
+{
+ "trace_width": {
+  "fix": 11,
+  "decrease": 8,
+  "increase": 23
+ },
+ "dielectric_height": {
+  "fix": 8,
+  "decrease": 14,
+  "increase": 7
+ },
+ "trace_thickness": {
+  "fix": 3,
+  "increase": 6,
+  "decrease": 2
+ },
+ "dielectric_constant": {
+  "fix": 3,
+  "decrease": 4,
+  "increase": 1
+ },
+ "trace_spacing": {
+  "fix": 7,
+  "increase": 28,
+  "decrease": 3
+ },
+ "trace_length": {
+  "decrease": 58,
+  "increase": 2,
+  "fix": 1
+ },
+ "via_count": {
+  "decrease": 23,
+  "increase": 21,
+  "fix": 1
+ },
+ "stub_length": {
+  "decrease": 15
+ },
+ "component_distance": {
+  "decrease": 41,
+  "increase": 12,
+  "fix": 1
+ },
+ "parallel_run_length": {
+  "decrease": 8
+ },
+ "length_mismatch": {
+  "decrease": 14
+ },
+ "bend_angle": {
+  "fix": 2,
+  "increase": 3,
+  "decrease": 1
+ },
+ "plane_continuity": {
+  "increase": 20,
+  "fix": 1,
+  "decrease": 4
+ },
+ "loop_area": {
+  "decrease": 38
+ },
+ "edge_clearance": {
+  "increase": 9
+ },
+ "copper_area": {
+  "decrease": 12,
+  "increase": 21,
+  "fix": 2
+ },
+ "via_length": {
+  "decrease": 9,
+  "fix": 1
+ },
+ "antipad_size": {
+  "increase": 6,
+  "fix": 1,
+  "decrease": 1
+ },
+ "pad_size": {
+  "decrease": 6,
+  "fix": 8,
+  "increase": 13
+ },
+ "rise_time": {
+  "increase": 3
+ },
+ "board_area": {
+  "increase": 7,
+  "decrease": 2,
+  "fix": 2
+ },
+ "layer_count": {
+  "increase": 5,
+  "decrease": 1
+ },
+ "via_diameter": {
+  "increase": 8,
+  "fix": 1,
+  "decrease": 2
+ },
+ "decap_count": {
+  "increase": 7,
+  "fix": 1,
+  "decrease": 4
+ },
+ "solder_mask_opening": {
+  "fix": 1,
+  "decrease": 2,
+  "increase": 1
+ },
+ "board_thickness": {
+  "decrease": 3
+ },
+ "component_edge_distance": {
+  "increase": 2
+ }
+}

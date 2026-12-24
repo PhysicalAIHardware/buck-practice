@@ -1,0 +1,55 @@
+{
+ "locked": "2026-12-24, before any training",
+ "gates": [
+  "parts placed legally",
+  "every connection made",
+  "works electrically"
+ ],
+ "milestones": [
+  0.1,
+  0.2,
+  0.2
+ ],
+ "efficiency_share": 0.5,
+ "efficiency_weights": {
+  "cool": 0.25,
+  "low_copper_loss": 0.25,
+  "small": 0.2,
+  "short": 0.2,
+  "few_vias": 0.1
+ },
+ "training_limits": {
+  "vout_V": [
+   3.2505,
+   3.3495
+  ],
+  "ripple_mV": 28,
+  "spike_V": 21.3,
+  "temp_C": 125,
+  "sensing_noise_mV": 60,
+  "current_share_of_guideline": 1
+ },
+ "note": "Current check and stricter wobble/spike limits added before any training, after the comparison with the outside tools.",
+ "version_2": {
+  "locked": "2026-12-24, before any training on the wider range",
+  "request_range": {
+   "input_V": [
+    9,
+    15
+   ],
+   "output_V": [
+    2.5,
+    5
+   ],
+   "load_A": [
+    1,
+    2.5
+   ]
+  },
+  "wobble_limit": "28 mV x output/3.3 V",
+  "spike_limit_V": "21.3 up to 12 V in (22 V chip), 29 above (30 V chip)",
+  "vout": "within 1.5%",
+  "unchanged": "gates, milestones, efficiency weights, heat, sensing noise, current",
+  "mesh": "wobble and spikes: worst of two ground-layer mesh sizes (1.4 and 1.0 mm)"
+ }
+}

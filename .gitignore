@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.DS_Store
+# built by setup.sh
+verify/outside/
+buck/core.dylib
+# training scratch state (large, only needed to resume a run)
+opt.pt
