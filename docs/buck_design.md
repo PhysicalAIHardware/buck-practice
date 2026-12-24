@@ -82,3 +82,16 @@ Requests cover 9 to 15 V in, 2.5 to 5 V out and 1 to 2.5 A. The policy continued
 | Policy, best of 64 | 27/30 |
 
 One-try policy against search: 8 boards only the policy solved, 0 only the search solved (two-sided p = 0.008). All three policy failures were output wobble.
+
+## First exam regraded (24 December 2026)
+The same first-exam boards, graded at three FastHenry settings with the worst counting. Random placement and the policy's best of 64 were not regraded. Data: `verify/exams/20261224-015045/regrade_three_meshes.json`.
+
+| Method | One setting | Three settings |
+|---|---|---|
+| Rule-based designer | 13/30 | 7/30 (1 without a verdict, counted as not working) |
+| Simulated annealing, 64 tries | 18/30 | 12/30 |
+| Policy, one try | 26/30 | 25/30 |
+
+One-try policy against search: 14 boards only the policy solved, 1 only the search solved (two-sided p = 0.001). The board the policy lost reached 41.5 mV at the finest setting, against a 33 mV limit.
+
+The version 2 check that the resistors set the asked voltage within 0.5% is recorded but not counted here: version 1's resistors give 3.328 V, 0.85% high. The verifier also gave up on a board when FastHenry returned an empty answer at one setting, instead of using the other two. That is fixed, and the three boards affected across both exams were graded again. No total changed.

@@ -84,6 +84,7 @@ def fasthenry(board, tmp, grid=1.0):
     M = {}
     for q in re.split(r"Impedance matrix for frequency = ", f.read_text())[1:]:
         h, *rows = q.strip().split("\n"); num = [[complex(float(a), float(b)) for a, b in re.findall(r"(\S+)\s+([+-]\S+)j", w)] for w in rows[:len(P)]]; M[float(h.split()[0])] = np.array(num)
+    if not M: raise RuntimeError("FastHenry gave no answer")
     lo, hi = min(M), max(M); R, X = M[lo].real, M[hi].imag/(2*math.pi*hi); R, X = (R+R.T)/2, (X+X.T)/2
     if np.linalg.eigvalsh(X).min() <= 0 or np.linalg.eigvalsh(R).min() <= 0: raise RuntimeError("FastHenry result is not physical (negative energy); no verdict")
     return P, R, X

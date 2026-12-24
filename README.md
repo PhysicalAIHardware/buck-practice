@@ -22,7 +22,7 @@ You get a KiCad board, a picture, and a pass/fail report in `boards/`. It accept
 
 The search could change the routing as well as the placement. In one try, the policy solved 8 boards the search didn't, and the search solved none the policy missed (p = 0.008). All three policy failures were too much output wobble.
 
-An earlier exam, on 12 V to 3.3 V boards only, gave the first policy 26 of 30. It used a single simulation setting, which may have been too generous, so it is being regraded at three.
+An earlier exam used 12 V to 3.3 V boards only. Regraded at three simulation settings instead of one, the first policy went from 26 to 25 of 30, search from 18 to 12, and the rule-based designer from 13 to 7. Search could not change the routing in that exam.
 
 The exam does not cover heat, sensing noise or current capacity; only the training score checks those. Details: [design document](docs/buck_design.md) and [exam report](verify/exams/20261224-024535/report.json).
 
