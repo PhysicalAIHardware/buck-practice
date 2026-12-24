@@ -20,6 +20,10 @@ You get a KiCad board, a picture, and a pass/fail report in `boards/`. It accept
 | **Policy, one try** | **27 of 30** |
 | Policy, best of 64 tries | 27 of 30 |
 
+The search could change the routing as well as the placement. In one try, the policy solved 8 boards the search didn't, and the search solved none the policy missed (p = 0.008). All three policy failures were too much output wobble.
+
+An earlier exam, on 12 V to 3.3 V boards only, gave the first policy 26 of 30. It used a single simulation setting, which may have been too generous, so it is being regraded at three.
+
 The exam does not cover heat, sensing noise or current capacity; only the training score checks those. Details: [design document](docs/buck_design.md) and [exam report](verify/exams/20261224-024535/report.json).
 
 ## Setup (macOS only)
