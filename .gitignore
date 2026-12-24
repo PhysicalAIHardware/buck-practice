@@ -8,3 +8,4 @@ buck/core.dylib
 # training scratch state (large, only needed to resume a run)
 opt.pt
 *.lck
+boards/live/

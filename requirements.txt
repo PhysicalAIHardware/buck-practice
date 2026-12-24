@@ -9,3 +9,5 @@ jsonschema==4.26.0
 pypdf==7.4.2
 pytest==9.2.0
 pillow==13.0.0
+kicad-python==0.9.3
+mcp==2.4.1

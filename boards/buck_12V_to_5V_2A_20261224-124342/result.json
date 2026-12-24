@@ -1,0 +1,20 @@
+{
+ "asked": {
+  "input_V": 12.0,
+  "output_V": 5.0,
+  "load_A": 2.0
+ },
+ "works": true,
+ "outside_works": true,
+ "own_checks_pass": true,
+ "training_score": 0.8220699975776242,
+ "layout_s": 9.7,
+ "check_s": 24.4,
+ "efficiency": {
+  "cool": 0.4814119910239581,
+  "low_copper_loss": 0.588735644641655,
+  "small": 0.75596875,
+  "short": 0.7770466811942259,
+  "few_vias": 0.7
+ }
+}

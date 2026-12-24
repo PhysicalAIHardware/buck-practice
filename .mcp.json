@@ -1,0 +1,5 @@
+{
+  "mcpServers": {
+    "pcb-layout-policy": { "command": ".venv/bin/python", "args": ["mcp_server.py"] }
+  }
+}

@@ -33,11 +33,23 @@ Install [KiCad 10](https://www.kicad.org/) into Applications and ngspice (`brew 
 ./setup.sh
 ```
 
+## Watch it in KiCad
+```bash
+.venv/bin/python make_board.py "12 V in, 5 V out, 2 A" --watch
+```
+
+KiCad opens and replays the board: parts one by one, then the tracks, then the ground layer. The layout is worked out first, so this is a replay of the policy's result, not its thinking. First turn on **Preferences > Plugins > Enable KiCad API** in KiCad and restart it. That setting lets any program on your Mac control an open KiCad, so turn it off when you don't need it.
+
+**From an AI assistant:** `mcp_server.py` is an MCP server with five tools: make, watch, list and check boards, and see whether KiCad is ready. `.mcp.json` sets it up for assistants that read that file from this folder.
+
+**Safeguards:** the live view only writes to its own copies in `boards/live/`, and refuses to act if KiCad has another board open. The outside tools check the original file, which the live view never changes.
+
 ## What's here
 
 | Folder | Contents |
 |---|---|
 | `buck/` | Board model, router, training score, policy, training |
+| `kicad_live/`, `mcp_server.py` | Live KiCad view and the MCP server |
 | `verify/` | Independent checks and sealed exams. Never used in training |
 | `dataset/`, `REPORT.md` | 304 PCB design principles with sources, and the research report |
 | `experiment/` | Earlier experiment on placing decoupling capacitors |
